@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Life English Learning Gateway</title>
+<meta name="description" content="Kostenloses Lernportal für Englisch rund um Second Life: Themenpool von den ersten Schritten bis zum Skripten, mit Aufgaben, Grammatik, Lerntools und Unterrichtsnotizen.">
+<meta name="theme-color" content="#0A0B0D">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Englischtrainer Online">
+<meta property="og:title" content="Second Life English Learning Gateway">
+<meta property="og:description" content="Englisch lernen rund um Second Life: Themenpool, Aufgaben, Grammatik und Lerntools.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0B0D'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%2300BFFF'%3ESL%3C/text%3E%3C/svg%3E">
+<style>
+/* Self-hosted fonts (SIL OFL 1.1): no requests to third-party servers. */
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300 500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+:where(button,input,select,textarea){font-family:inherit}:where(code,kbd,samp,pre){font-family:'IBM Plex Mono',ui-monospace,monospace}
+
+/* Palette: colors read from secondlife.com (cyan #00BFFF, magenta #BF00FF, off-white #F9FAFC, neutral greys), on a dark neutral ground. */
+:root{
+  --bg:#0A0B0D; --surface:#131518; --surface2:#1B1E22; --line:#2C3036;
+  --text:#F9FAFC; --muted:#A3A7AF; --accent:#00BFFF; --accent-ink:#00131C; --cta:#BF00FF; --cta-ink:#FFFFFF; --ok:#3DDC97;
+  --grad-top:#101215; --hover:#171A1D; --key-line:#12566F; --strike:#7A7E86;
+  --placeholder:#8D9199; --off:#7F838B; --mark:rgba(0,191,255,.28); --glow:rgba(0,191,255,.25); --yt:#FF4E45;
+  --display:'Outfit',system-ui,sans-serif;
+  --body:'Outfit',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+@supports (color:color-mix(in srgb,red 10%,blue)){:root{--mark:color-mix(in srgb,var(--accent) 28%,transparent)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--body);overflow-x:hidden}
+[hidden]{display:none!important}
+a{color:var(--accent)}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+mark{background:var(--mark);color:var(--text);border-radius:3px;padding:0 1px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[id]{scroll-margin-top:72px}
+
+/* Navigation */
+nav.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);min-height:56px}
+nav.site .wrap{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;min-height:56px}
+.brand{font:700 18px/1.2 var(--display);color:var(--text);text-decoration:none;padding:8px 0}
+.brand span{color:var(--accent)}
+.menu{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:thin;max-width:100%}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:14.5px;color:var(--muted);text-decoration:none;border-radius:999px;white-space:nowrap}
+.menu a:hover{color:var(--text)}
+.menu a[aria-current=page]{background:var(--accent);color:var(--accent-ink);font-weight:600}
+
+/* Page header */
+.ph{padding:36px 0 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--grad-top) 0%,var(--bg) 100%)}
+.phin{display:flex;gap:28px;align-items:center;justify-content:space-between}
+.phin .txt{min-width:0;flex:1}
+h1{font:700 clamp(28px,5vw,44px)/1.1 var(--display);letter-spacing:-.01em;text-wrap:balance;margin:0 0 14px}
+h1 span{color:var(--accent)}
+.disc{border-left:3px solid var(--accent);padding:8px 0 8px 12px;font-size:14px;color:var(--muted);max-width:62ch;margin:0 0 10px}
+.disc b{color:var(--text)}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 12px}
+.upd{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13.5px;color:var(--muted);margin:6px 0 0}
+.upd::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.upd time{color:var(--text);font-weight:600}
+.side{flex:none}
+.side img.hero{width:clamp(150px,20vw,230px);height:auto;aspect-ratio:1/1;border-radius:50%;display:block;object-fit:cover;border:1px solid var(--line);transition:transform .2s}
+.side a:hover img.hero{transform:scale(1.03)}
+.body{padding-bottom:40px}
+h2.sec{font:600 14px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:30px 0 12px}
+.hint{color:var(--muted);font-size:14px;max-width:80ch;margin:12px 0}
+.stat{color:var(--muted);font-size:14px;margin:10px 0}
+.empty{padding:22px;color:var(--muted);text-align:center}
+
+/* Search + filters */
+.search{position:relative;display:block;margin:20px 0 12px}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.search input{width:100%;padding:16px 18px 16px 48px;font:18px var(--body);color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.search input::placeholder{color:var(--placeholder)}
+.search input:hover{border-color:var(--accent)}
+.frow{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:12px 0}
+.frow .fl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.frow .fl>span{font-size:13px;color:var(--muted)}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--surface);border-radius:10px;padding:3px;gap:2px;border:1px solid var(--line)}
+.seg button{font:500 14px var(--body);color:var(--muted);background:transparent;border:0;border-radius:8px;padding:6px 12px;min-height:32px;cursor:pointer}
+.seg button:hover{color:var(--text)}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.frow label.ck{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer}
+.frow label.ck input{accent-color:var(--accent);width:16px;height:16px;margin:0}
+
+/* Legend */
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:14px 0}
+.legend>div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;color:var(--muted)}
+.legend b{display:block;font:600 15px var(--display);color:var(--text);margin-bottom:2px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:6px 11px;font:500 13px var(--body);color:var(--text);background:var(--surface2);border:1px solid var(--line);border-radius:8px;min-height:32px;white-space:nowrap;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.key{border-color:var(--key-line)}
+.btn.off{border-style:dashed;background:transparent;color:var(--off);cursor:default;pointer-events:none}
+.gw{display:inline-flex;align-items:center;padding:10px 16px;border:1px solid var(--cta);background:var(--cta);color:var(--cta-ink);border-radius:999px;font-weight:600;text-decoration:none;margin:6px 10px 6px 0}
+.gw:hover{background:transparent;border-color:var(--accent);color:var(--accent)}
+.totop{display:inline-flex;align-items:center;padding:4px 12px;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;text-decoration:none;white-space:nowrap}
+.totop:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:16px 0}
+.tile{display:flex;flex-direction:column;gap:4px;min-height:132px;padding:14px 16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:var(--text);text-align:left;cursor:pointer;font:inherit}
+.tile:hover{border-color:var(--accent)}
+.tile[aria-current=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;background:var(--surface2)}
+.tile .idl{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tile .id{font:500 20px var(--mono);color:var(--accent)}
+.tile .tt{font-weight:600;font-size:15px}
+.tile .tr{font-size:.82em;opacity:.7}
+.tile .meta{margin-top:auto;display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok)}
+.badge{display:inline-block;font:500 11.5px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;white-space:nowrap}
+
+/* Group head */
+.lfhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:30px 0 8px}
+.lfhead .gid{font:500 30px var(--mono);color:var(--accent)}
+.lfhead h3{font:600 clamp(20px,3vw,26px)/1.2 var(--display);margin:0}
+.lfhead .tr{flex:0 0 100%;font-size:.82em;opacity:.7;margin:-4px 0 0;order:3}
+.lfhead .totop{margin-left:auto;order:2}
+h4.sg{font:600 15px var(--display);margin:20px 0 8px}
+h4.sg small{font:500 12px var(--mono);color:var(--muted);margin-left:8px}
+.gnote{color:var(--muted);font-size:14px;max-width:80ch;margin:6px 0 10px}
+.pres{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;color:var(--muted);font-size:14px}
+.pres .pl{font:600 13px var(--display);letter-spacing:.1em;text-transform:uppercase;margin-right:10px}
+.pres .lv{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.pres .lv b{font:500 12.5px var(--mono);color:var(--text);min-width:56px}
+
+/* Lists and rows */
+.list{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:32px 28px 34px 1fr auto;gap:10px 12px;align-items:center;padding:11px 14px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row:hover{background:var(--hover)}
+.yt{width:32px;height:32px;display:grid;place-items:center;background:var(--surface2);border-radius:8px;color:var(--yt)}
+.yt svg{width:16px;height:16px;fill:currentColor}
+.row input[type=checkbox],.drow input[type=checkbox]{width:18px;height:18px;accent-color:var(--ok);margin:0}
+.row .no{font:500 13px var(--mono);color:var(--muted);text-align:right}
+.row .ti{font-weight:500;color:var(--text);text-decoration:none;overflow-wrap:anywhere}
+.row .ti:hover{color:var(--accent)}
+.row.done .ti{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--strike)}
+.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.matl{color:var(--muted);font-size:13px}
+.row.gram{grid-template-columns:26px 48px 1fr auto}
+.row.trow{grid-template-columns:26px 1fr;align-items:start}
+.row.trow label{cursor:pointer;display:block}
+.row.trow .tt{display:block;font-weight:500}
+.row.trow .td{display:block;color:var(--muted);font-size:14px}
+.row.trow input{margin-top:3px}
+
+/* Cards, info rows */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;min-height:160px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:var(--text);text-decoration:none}
+.card:hover{border-color:var(--accent);background:var(--surface2)}
+.card .k{font:500 12px var(--mono);text-transform:uppercase;color:var(--accent);letter-spacing:.06em}
+.card .t{font:600 19px var(--display);margin:6px 0}
+.card .d{color:var(--muted);font-size:14.5px}
+.card .s{margin-top:auto;padding-top:10px;font-size:13.5px;color:var(--text)}
+.irows{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.irow{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;border-top:1px solid var(--line)}
+.irow:first-child{border-top:0}
+.irow svg.ic{flex:none;width:28px;height:28px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.irow b{display:block;font:700 17px var(--display)}
+.irow p{margin:2px 0 0;color:var(--muted);font-size:14.5px}
+.irow details{margin-top:8px;font-size:14px;color:var(--muted)}
+.irow summary{cursor:pointer;color:var(--accent)}
+.irow ul{margin:8px 0 0;padding-left:18px}
+.irow li{margin:4px 0}
+
+/* Accordions */
+details.course{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+details.course>summary{display:flex;align-items:center;gap:10px;padding:14px 16px;font:600 16px var(--display);cursor:pointer;list-style:none}
+details.course>summary::-webkit-details-marker{display:none}
+details.course>summary::before{content:"▸";color:var(--accent);transition:transform .15s}
+details.course[open]>summary::before{transform:rotate(90deg)}
+details.course>summary .badge{margin-left:auto}
+details.course .list{border:0;border-radius:0;border-top:1px solid var(--line)}
+.drow{display:grid;grid-template-columns:26px 1fr auto;gap:10px 12px;align-items:center;padding:11px 14px;border-top:1px solid var(--line)}
+.drow:first-child{border-top:0}
+.drow .dl b{font-weight:600}
+.drow .dl span{display:block;color:var(--muted);font-size:14px}
+
+/* Progress */
+.progbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.progbox h3{font:600 18px var(--display);margin:0 0 6px}
+.progbox p{color:var(--muted);font-size:14.5px;margin:6px 0}
+.progbox ul{list-style:none;margin:10px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.progbox li{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--muted)}
+.progbox li b{color:var(--text);font-family:var(--mono);font-weight:500}
+.progbar{margin:14px 0}
+.pbrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pbrow .pl{font-size:13px;color:var(--muted)}
+.pst{font-size:13.5px;color:var(--text);margin:8px 0 0;min-height:1em}
+.pnote{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+.bpanel{margin-top:10px}
+.bpanel textarea{width:100%;min-height:96px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:12.5px var(--mono);margin-bottom:8px}
+
+/* Lerntools */
+.ltchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ltchips a{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;font-size:13.5px;text-decoration:none}
+.ltchips a:hover{border-color:var(--accent);color:var(--accent)}
+.ltcat{margin:26px 0 8px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ltcat h3{font:600 20px var(--display);margin:0}
+.lrow{display:flex;align-items:center;gap:14px;padding:12px 16px;border-top:1px solid var(--line);color:var(--text);text-decoration:none}
+.lrow:first-child{border-top:0}
+.lrow:hover{background:var(--hover)}
+.lrow .lt{flex:1;min-width:0}
+.lrow .lt b{font-weight:500;display:block}
+.lrow .lt span{display:block;color:var(--muted);font-size:13.5px}
+.lrow .src{font:500 12.5px var(--mono);color:var(--muted);text-align:right;overflow-wrap:anywhere}
+.lrow .ar{color:var(--accent);font-weight:600}
+.tips{margin:12px 0;padding-left:22px;max-width:80ch}
+.tips li{margin:12px 0}
+
+/* Prompts */
+.prompts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pcard b{font:600 16px var(--display);display:block}
+.pcard .tag{font:500 12px var(--mono);color:var(--muted);display:block;margin:2px 0 10px}
+.pcard .pb{display:flex;flex-wrap:wrap;gap:6px}
+
+/* Footer and back-to-top */
+footer.foot{border-top:1px solid var(--line);padding:22px 0 80px;color:var(--muted);font-size:13px}
+footer.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px}
+footer.foot p{margin:0;flex:1 1 280px}
+footer.foot a{color:var(--accent);text-decoration:underline}
+.toTopBtn{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:52px;height:52px;border-radius:50%;background:var(--surface);border:1.5px solid var(--accent);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.45),0 0 14px var(--glow);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30;padding:0}
+.toTopBtn.show{opacity:1;pointer-events:auto}
+.toTopBtn svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+@media(min-width:721px){.menu a{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.side a:hover img.hero{transform:none}}
+@media(max-width:720px){
+  .menu{order:3;flex:0 0 100%;margin-left:0}
+  .phin{flex-direction:column;align-items:flex-start;gap:18px}
+  .side img.hero{width:150px}
+  .row{grid-template-columns:32px 26px 1fr}
+  .row .no{display:none}
+  [id]{scroll-margin-top:116px}
+  .acts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .acts.matl{display:block;text-align:left}
+  .acts .btn{padding:6px 2px;font-size:12px;min-width:0;overflow:hidden}
+  .row.gram{grid-template-columns:26px 44px 1fr}
+  .row.gram .acts{grid-column:1/-1}
+  .row.trow{grid-template-columns:26px 1fr}
+  .drow{grid-template-columns:26px 1fr}
+  .drow .acts{grid-column:1/-1}
+  .lrow{flex-wrap:wrap}
+  .lrow .src{text-align:left}
+}
+</style>
+<script src="gwlook-sub.js" data-part="gw"></script>
+</head>
+<body>
+
+<nav class="site" aria-label="Hauptmenü">
+  <div class="wrap">
+    <a class="brand" href="https://www.englischtraineronline.com" target="_blank" rel="noopener">Second Life English <span>Learning Gateway</span></a>
+    <div class="menu" id="menu"></div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ STARTSEITE ============ -->
+<section id="page-start" class="page" hidden>
+  <header class="ph" id="hdr-start"></header>
+  <div class="wrap body">
+    <h2 class="sec">Wohin möchtest du?</h2>
+    <div class="cards" id="homeCards"></div>
+    <h2 class="sec">Dein Fortschritt</h2>
+    <div class="progbox" id="homeProg"></div>
+  </div>
+</section>
+
+<!-- ============ AKTUELLER KURS (plain HTML: edit freely) ============ -->
+<section id="page-kurs" class="page" hidden>
+  <header class="ph" id="hdr-kurs"></header>
+  <div class="wrap body">
+    <h2 class="sec">Das Wichtigste auf einen Blick</h2>
+    <div class="irows">
+      <!-- Text hier einfach anpassen -->
+      <div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Pausen und Selbstlernzeiten</b><p>Die Zeiten für Pausen und Selbstlernphasen deines Kurses trägst du hier ein oder erfährst sie von deinem Trainer.</p></div></div>
+      <div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><div><b>Quiz nach den Pausen</b><p>Nach den Pausen wiederholen wir kurz mit einem Quiz, was ihr vorher gelernt habt.</p></div></div>
+      <div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14c2.5 0 4 1.8 4 4.5"/></svg><div><b>Mitmachen, wie es für dich passt</b><p>Sprich so viel, wie du möchtest. Fehler sind erlaubt. Hilf anderen, wenn du kannst, und frag nach, wenn du etwas nicht verstehst.</p></div></div>
+      <div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div><b>Dieses Gateway bleibt online</b><p>Du kannst auch nach dem Kurs jederzeit weiterlernen. Alles ist kostenlos und ohne Anmeldung nutzbar.</p></div></div>
+      <div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><div><b>Kontakt zum Trainer</b><p>Fragen oder Wünsche zum Kurs? Schreib an englischtraineronline@startmail.com.</p></div></div>
+    </div>
+    <p style="margin-top:22px"><a class="gw" href="#notizen">Zu den Notizen →</a><a class="gw" href="#pool">Zum Themenpool →</a></p>
+  </div>
+</section>
+
+<!-- ============ AUFGABEN ============ -->
+<section id="page-aufgaben" class="page" hidden>
+  <header class="ph" id="hdr-aufgaben"></header>
+  <div class="wrap body">
+    <div class="irows" style="margin-top:20px"><div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><div><b>Gestalte deinen Kurs mit!</b><p>Du darfst Aufgaben und Themen vorschlagen und so mitbestimmen, was ihr in deinem Kurs übt. Kurze Aufgaben zum Selbstlernen folgen nach und nach.</p></div></div></div>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="aSearch" type="search" placeholder="Aufgabe suchen, z. B. profile, directions, caption" aria-label="Aufgaben durchsuchen" autocomplete="off"></label>
+    <div class="frow"><label class="ck"><input type="checkbox" id="aHide"> Erledigte ausblenden</label></div>
+    <p class="stat" id="aStat" aria-live="polite"></p>
+    <div id="aList"></div>
+    <div id="aBar"></div>
+  </div>
+</section>
+
+<!-- ============ GRAMMATIK ============ -->
+<section id="page-grammatik" class="page" hidden>
+  <header class="ph" id="hdr-grammatik"></header>
+  <div class="wrap body">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gSearch" type="search" placeholder="Nummer oder Thema, z. B. 003 oder imperatives" aria-label="Grammatikeinheiten durchsuchen" autocomplete="off"></label>
+    <div class="frow" id="gFilters"></div>
+    <p class="stat" id="gStat" aria-live="polite"></p>
+    <div class="legend"><div><b>Dokument</b>Erklärung und Übungen als Online-Dokument</div><div><b>Quiz</b>Übungsquiz zur Einheit</div><div><b>Quiz folgt</b>Das Quiz wird noch ergänzt</div></div>
+    <div class="list" id="gList"></div>
+    <div id="gBar"></div>
+  </div>
+</section>
+
+<!-- ============ LERNTOOLS ============ -->
+<section id="page-lerntools" class="page" hidden>
+  <header class="ph" id="hdr-lerntools"></header>
+  <div class="wrap body">
+    <div class="frow" id="ltFilters"></div>
+    <label class="search" id="ltSearchWrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="ltSearch" type="search" placeholder="Tool suchen, z. B. Wörterbuch, Quizlet, Aussprache" aria-label="Lerntools durchsuchen" autocomplete="off"></label>
+    <div class="ltchips" id="ltChips"></div>
+    <div id="ltBody"></div>
+  </div>
+</section>
+
+<!-- ============ THEMENPOOL ============ -->
+<section id="page-pool" class="page" hidden>
+  <header class="ph" id="hdr-pool"></header>
+  <div class="wrap body">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="pSearch" type="search" placeholder="Thema suchen, z. B. teleport, Marketplace, voice chat" aria-label="Themenpool durchsuchen" autocomplete="off"></label>
+    <div class="frow" id="pFilters"></div>
+    <div class="irows" id="pBasis"></div>
+    <div class="legend">
+      <div><b>Flashcards</b>Collocation-Lernkarten (Quizlet-Set + Dokument)</div>
+      <div><b>Keywords</b>100 Fachbegriffe zum Thema</div>
+      <div><b>Mini-Lesson</b>Prompt zum Kopieren für ein KI-Tool: kurze zweisprachige Lektion</div>
+      <div><b>Questions</b>100 Gesprächsfragen zum Sprechen üben</div>
+      <div><b>Quiz</b>Übungsquiz (Gimkit, practice mode)</div>
+      <div><b>Roadmap</b>Lernpfad als PDF (kommt nach und nach)</div>
+      <div><b>Rotes Symbol</b>Öffnet eine YouTube-Suche zum Thema</div>
+      <div><b>Gestrichelter Button</b>Dieses Material folgt noch</div>
+    </div>
+    <p class="hint">Setze einen Haken, wenn du ein Thema genug bearbeitet hast. Du kannst ihn jederzeit wieder entfernen. Die Haken sind nur für dich sichtbar und nur in diesem Browser auf diesem Gerät gespeichert.</p>
+    <div id="pBar"></div>
+    <div class="tiles" id="pTiles"></div>
+    <div id="pOpen"></div>
+    <h2 class="sec" id="prompts">Prompts &amp; More</h2>
+    <p class="hint">Kopierbare Prompts für KI-Tools: für Dialoge, Mini-Lektionen, Gesprächsfragen und Wortschatz. Die Links kommen nach und nach.</p>
+    <div class="prompts" id="pPrompts"></div>
+  </div>
+</section>
+
+<!-- ============ UNTERRICHTSNOTIZEN ============ -->
+<section id="page-notizen" class="page" hidden>
+  <header class="ph" id="hdr-notizen"></header>
+  <div class="wrap body">
+    <div class="legend"><div><b>Notizen</b>Online-Dokument mit den Notizen des Tages</div><div><b>Lernkarteien</b>Flashcards zum Tag</div><div><b>Quiz</b>Übungsquiz zum Tag</div></div>
+    <h2 class="sec">Dein aktueller Kurs</h2>
+    <div id="nCurrent"></div>
+    <h2 class="sec">Frühere Kurse</h2>
+    <div id="nPast"></div>
+    <div id="nBar"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝 Mehr auf <a href="https://www.englischtraineronline.com" target="_blank" rel="noopener">🖥️ www.englischtraineronline.com</a></p>
+    <p>Das Second Life English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern.</p>
+    <p>Du hast einen Verbesserungsvorschlag oder einen Fehler gefunden? Schreib mir gern an <a href="mailto:englischtraineronline@startmail.com">englischtraineronline@startmail.com</a>. Danke für deine Hilfe!</p>
+    <p>Second Life ist eine Marke von Linden Research, Inc. Dieses Gateway ist ein unabhängiges Lernangebot. Es wird weder von Linden Lab unterstützt noch steht es in Verbindung mit dem Unternehmen.</p>
+  </div>
+</footer>
+
+<button type="button" class="toTopBtn" id="toTop" aria-label="Nach oben"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+(function(){
+"use strict";
+
+/* ======================= CONFIG ======================= */
+var SLUG="second-life-english", UPDATED="2026-12-24", BRAND="Second Life English Learning Gateway";
+var PAGES=[
+  {id:"start",label:"Startseite"},{id:"kurs",label:"Aktueller Kurs"},{id:"aufgaben",label:"Aufgaben"},
+  {id:"grammatik",label:"Grammatik"},{id:"lerntools",label:"Lerntools"},{id:"pool",label:"Themenpool"},{id:"notizen",label:"Unterrichtsnotizen"}
+];
+var LEVELS=["A1-A2","B1-B2","C1-C2"];
+var ACTIONS=[["f","Flashcards",true],["k","Keywords",true],["m","Mini-Lesson",true],["q","Questions",true],["g","Quiz",true],["r","Roadmap",false]];
+var TRACKS=[["all","Alle"],["core","Kernthemen"],["extra","Zusatzthemen"],["history","Geschichte"]];
+var SUBORDER=["core","extra","history"];
+var HERO="sl-island.svg", HERO_ALT="Schwebende Insel mit leuchtenden Türmen unter einem Sternenhimmel";
+
+/* Aufgaben: [groupTitle,[[title,description,format],...]]. Einfach weitere Einträge anhängen. */
+var G=[
+ ["Warm-Ups",[
+  ["Introduce Your Avatar","Stelle deinen Avatar in drei Sätzen vor: Name, Aussehen, Lieblingsort.","Plenum"],
+  ["Two Truths And A Lie About Second Life","Nenne zwei wahre und eine falsche Aussage über deine Erfahrungen. Die anderen raten.","Plenum"],
+  ["First Impressions Word Collection","Sammle fünf englische Wörter, die dir zu Second Life als Erstes einfallen.","Einzelarbeit"]]],
+ ["Speaking And Discussion",[
+  ["Describe A Place You Visited","Beschreibe einen besuchten Ort in einer Minute: Aussehen, Stimmung, Aktivitäten.","Partnerarbeit"],
+  ["Real Life Vs Virtual Life","Diskutiere Vor- und Nachteile virtueller Welten im Vergleich zum echten Leben.","Plenum"],
+  ["Plan A Virtual Meet-Up","Plane mit einer Partnerin oder einem Partner ein Treffen: Ort, Zeit, Programm.","Partnerarbeit"]]],
+ ["Listening And Pronunciation",[
+  ["Watch A Short Event Video","Sieh dir ein kurzes öffentliches Event-Video an und notiere fünf neue Wörter.","Einzelarbeit"],
+  ["Practice Place Names Out Loud","Sprich Orts- und Markennamen laut nach und vergleiche sie mit einer Aussprachequelle.","Einzelarbeit"]]],
+ ["Reading And Research",[
+  ["Read A Destination Guide Entry","Lies einen Eintrag im Destination Guide und fasse ihn in zwei Sätzen zusammen.","Einzelarbeit"],
+  ["Explain A Knowledge Base Article","Finde einen Hilfeartikel und erkläre die Schritte mit eigenen Worten.","Partnerarbeit"],
+  ["Compare Two Region Reviews","Vergleiche zwei Blogbeiträge über Regionen: Gemeinsamkeiten und Unterschiede.","Einzelarbeit"]]],
+ ["Writing And Documentation",[
+  ["Write A Profile Text","Schreibe einen kurzen englischen Profiltext mit Interessen und Lieblingsorten.","Einzelarbeit"],
+  ["Write A Photo Caption","Schreibe zu einem eigenen Snapshot eine Bildunterschrift mit zwei bis drei Sätzen.","Einzelarbeit"],
+  ["Document A How-To Guide","Erkläre in nummerierten Schritten, wie man etwas macht, z. B. ein Landmark speichern.","Einzelarbeit"]]],
+ ["Communication In-World",[
+  ["Greet And Introduce Yourself In Chat","Übe Begrüßung, Vorstellung und Verabschiedung im lokalen Chat.","Partnerarbeit"],
+  ["Ask For And Give Directions","Frage nach dem Weg zu einem Ort und beschreibe selbst einen Weg.","Partnerarbeit"],
+  ["Write A Group Notice","Verfasse eine kurze Gruppenmitteilung zu einem Event.","Einzelarbeit"]]],
+ ["Explaining And Problem Solving",[
+  ["Report A Technical Problem","Beschreibe ein Problem, z. B. Lag, so klar, dass der Support es versteht.","Partnerarbeit"],
+  ["Explain Safety Rules To A Newcomer","Erkläre einem Neuling drei Sicherheits- und Höflichkeitsregeln.","Partnerarbeit"]]],
+ ["Presenting And Applying",[
+  ["Present Your Favorite Region","Halte eine zweiminütige Präsentation über deinen Lieblingsort.","Plenum"],
+  ["Pitch A Small Virtual Shop","Stelle eine Geschäftsidee in drei Sätzen vor: Produkt, Kundschaft, Preis.","Partnerarbeit"]]],
+ ["Vocabulary And Grammar",[
+  ["Build A Glossary Of Ten Terms","Erstelle ein Mini-Glossar mit zehn Begriffen und je einem Beispielsatz.","Einzelarbeit"],
+  ["Describe Avatars With Adjectives And Prepositions","Beschreibe Kleidung und Position eines Avatars mit Adjektiven und Präpositionen.","Partnerarbeit"]]],
+ ["Self-Study And Digital Tools",[
+  ["Make A Flashcard Set","Erstelle ein Lernkartenset mit 20 Begriffen aus einem Thema des Themenpools.","Einzelarbeit"],
+  ["Keep A Learning Log","Notiere nach jeder Session drei neue Wörter und einen Satz dazu.","Einzelarbeit"]]]
+];
+
+/* Grammatik: [number,title,docUrl,quizUrl]. Links leer lassen = "folgt". */
+var U=[
+ [1,"Present Simple: Describing Your Avatar","",""],
+ [2,"Imperatives: Giving Directions In-World","",""],
+ [3,"Can And Could: Asking For Help","",""],
+ [4,"Prepositions Of Place: Describing Regions","",""],
+ [5,"Past Simple: Telling Stories About Visits","",""],
+ [6,"Comparatives And Superlatives: Choosing Products","",""]
+];
+
+/* Unterrichtsnotizen: aktueller Kurs + frühere Kurse. days: [label,desc,notesUrl,cardsUrl,quizUrl] */
+var COURSES={
+ current:{title:"Kurs 1 (Beispiel)",badge:"2 Tage",days:[
+  ["Tag 1","Erste Schritte in Second Life","","",""],
+  ["Tag 2","Navigation und Kommunikation","","",""]]},
+ past:[]
+};
+
+/* ======================= HELPERS ======================= */
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function norm(s){return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:""}
+function hl(text,q){
+  if(!q) return esc(text);
+  var n=norm(text); if(n.length!==text.length) return esc(text);
+  var out="",pos=0,i;
+  while((i=n.indexOf(q,pos))>=0){out+=esc(text.slice(pos,i))+"<mark>"+esc(text.slice(i,i+q.length))+"</mark>";pos=i+q.length}
+  return out+esc(text.slice(pos));
+}
+var MONTHS=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+function fmtDate(iso){var p=iso.split("-");return (+p[2])+". "+MONTHS[+p[1]-1]+" "+p[0]}
+function pad3(n){return String(n).padStart(3,"0")}
+
+/* ======================= STORAGE ======================= */
+var KEYS={pool:"gw-"+SLUG+"-pool-done",grammar:"gw-"+SLUG+"-grammar-done",aufgaben:"gw-"+SLUG+"-aufgaben-done",notizen:"gw-"+SLUG+"-notizen-done"};
+var DONE={};
+function loadKey(k){
+  try{var r=localStorage.getItem(KEYS[k]);var o=r?JSON.parse(r):{};return (o&&typeof o==="object"&&!Array.isArray(o))?o:{}}catch(e){return {}}
+}
+function saveKey(k){try{localStorage.setItem(KEYS[k],JSON.stringify(DONE[k]))}catch(e){}}
+Object.keys(KEYS).forEach(function(k){DONE[k]=loadKey(k)});
+function setDone(k,id,v){if(v)DONE[k][id]=true;else delete DONE[k][id];saveKey(k)}
+function countDone(k,ids){var n=0;ids.forEach(function(i){if(DONE[k][i])n++});return n}
+
+/* ======================= HEADERS ======================= */
+var HEADERS={
+ start:["Second Life <span>English</span>","<b>Englisch lernen rund um Second Life? No problem!</b> Hier findest du Wortschatz, Fragen und Aufgaben für alles, was in der virtuellen Welt passiert.","Alles bleibt auch nach dem Kurs online. Du musst nicht alles machen: Such dir aus, was zu dir passt."],
+ kurs:["Aktueller <span>Kurs</span>","<b>Kurzinfo</b> zu deinem aktuellen Kurs: Zeiten, Regeln und Kontakt.","Diese Seite gilt nur für den laufenden Kurs und wird für jeden Kurs neu ausgefüllt."],
+ aufgaben:["Second Life <span>Aufgaben</span>","<b>Aufgabenpool:</b> Hake Aufgaben ab, wenn du sie gemacht hast. Such dir die aus, die zu dir und deinem Niveau passen.",""],
+ grammatik:["Second Life <span>Grammatik</span>","<b>Hinweis:</b> Die Grammatikeinheiten und ihre Quizzes werden Schritt für Schritt ergänzt. Fehlende Links erscheinen gestrichelt.",""],
+ lerntools:["Second Life <span>Lerntools</span>","<b>Werkzeuge und Tipps</b> für das Lernen von Englisch rund um Second Life: offizielle Seiten, Wörterbücher und Übungsplattformen.",""],
+ pool:["Second Life <span>Themenpool</span>","<b>Zweck:</b> Der Themenpool bietet viele Einstiege in die Welt von Second Life. Inhalt und Aufbau folgen Fachbüchern, offiziellen Seiten und Community-Seiten, bilden aber nicht genau ab, was im Kurs behandelt wird.","Es gibt keinen offiziellen Lehrplan für Second Life. Die Gruppen entstehen aus Inhaltsverzeichnissen von Guidebooks, dem Destination Guide und Community-Bereichen."],
+ notizen:["Unterrichts<span>notizen</span>","<b>Notizen, Lernkarteien und Quizzes</b> zu jedem Kurstag. Auch frühere Kurse bleiben sichtbar, weil sie für alle Gruppen nützlich sind.",""]
+};
+function buildHeaders(){
+  Object.keys(HEADERS).forEach(function(id){
+    var h=HEADERS[id];
+    var target=id==="start"?"#pool":"#start";
+    var label=id==="start"?"Zum Themenpool":"Zur Startseite";
+    $("#hdr-"+id).innerHTML='<div class="wrap phin"><div class="txt"><h1>'+h[0]+'</h1><p class="disc">'+h[1]+'</p>'+(h[2]?'<p class="sub">'+h[2]+'</p>':'')+
+      '<p class="upd">Zuletzt aktualisiert: <time datetime="'+UPDATED+'">'+fmtDate(UPDATED)+'</time></p></div>'+
+      '<div class="side"><a href="'+target+'" aria-label="'+label+'"><img class="hero" src="'+HERO+'" alt="'+esc(HERO_ALT)+'" width="230" height="230"></a></div></div>';
+  });
+}
+
+/* ======================= PROGRESS BAR (Sichern / Laden) ======================= */
+function progBarHTML(){
+  return '<div class="progbar"><div class="pbrow"><span class="pl">Haken sichern:</span>'+
+  '<button type="button" class="btn" data-act="save">Sichern</button>'+
+  '<button type="button" class="btn" data-act="load">Laden</button>'+
+  '<button type="button" class="btn" data-act="paste">Aus Text laden</button>'+
+  '<input type="file" class="vh" accept=".json,application/json" data-act="file" tabindex="-1" aria-hidden="true"></div>'+
+  '<p class="pst" role="status" aria-live="polite"></p>'+
+  '<div class="bpanel" hidden><textarea spellcheck="false" aria-label="Fortschrittsdaten"></textarea><div class="pbrow"><button type="button" class="btn" data-act="copy">Kopieren</button><button type="button" class="btn" data-act="apply">Einlesen</button></div></div>'+
+  '<p class="pnote">Die Datei enthält nur Haken, keine persönlichen Daten. Haken werden nur in diesem Browser auf diesem Gerät gespeichert. Sichern speichert die Haken aller Seiten.</p></div>';
+}
+function exportData(){
+  var d={};Object.keys(DONE).forEach(function(k){d[k]=DONE[k]});
+  return {app:SLUG,version:1,exported:new Date().toISOString(),data:d};
+}
+function importData(text){
+  if(text.length>1048576) throw new Error("Die Datei ist zu groß (über 1 MB).");
+  var o;try{o=JSON.parse(text)}catch(e){throw new Error("Die Datei ist keine gültige Sicherung (kein lesbares JSON).")}
+  if(!o||typeof o!=="object"||o.app!==SLUG||!o.data||typeof o.data!=="object") throw new Error("Diese Datei gehört nicht zu diesem Gateway.");
+  var n=0;
+  Object.keys(KEYS).forEach(function(k){
+    var src=o.data[k];if(!src||typeof src!=="object")return;
+    Object.keys(src).forEach(function(id){
+      if(src[id]===true&&id.length<=300&&!DONE[k][id]){DONE[k][id]=true;n++}
+    });
+    saveKey(k);
+  });
+  return n;
+}
+function barSay(bar,msg){$(".pst",bar).textContent=msg}
+function panel(bar,mode,text){
+  var p=$(".bpanel",bar),ta=$("textarea",p);
+  p.hidden=false;ta.value=text||"";ta.readOnly=mode==="save";
+  $('[data-act="copy"]',p).hidden=mode!=="save";
+  $('[data-act="apply"]',p).hidden=mode!=="paste";
+  if(mode==="paste")ta.focus();
+}
+function handleBarClick(e){
+  var b=e.target.closest("[data-act]");if(!b||b.tagName==="INPUT")return;
+  var bar=b.closest(".progbar");if(!bar)return;
+  var act=b.getAttribute("data-act");
+  if(act==="save"){
+    var json=JSON.stringify(exportData(),null,1);
+    var name=SLUG+"-fortschritt-"+new Date().toISOString().slice(0,10)+".json";
+    try{var url=URL.createObjectURL(new Blob([json],{type:"application/json"}));var a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},1500)}catch(err){}
+    panel(bar,"save",json);
+    barSay(bar,"Sicherung erstellt ("+name+"). Startet kein Download, kopiere den Text unten und speichere ihn selbst in eine Datei.");
+  }else if(act==="load"){$('input[data-act="file"]',bar).click()}
+  else if(act==="paste"){panel(bar,"paste","");barSay(bar,"Füge den Text deiner Sicherung ein und klicke auf Einlesen.")}
+  else if(act==="copy"){
+    var ta=$("textarea",bar);ta.select();
+    var done=function(){barSay(bar,"Text kopiert.")};
+    try{navigator.clipboard.writeText(ta.value).then(done,function(){barSay(bar,"Kopieren nicht möglich. Der Text ist markiert: drücke Strg+C.")})}catch(err){barSay(bar,"Kopieren nicht möglich. Der Text ist markiert: drücke Strg+C.")}
+  }else if(act==="apply"){
+    try{var n=importData($("textarea",bar).value);barSay(bar,n+" Haken übernommen.");refreshAll()}catch(err){barSay(bar,err.message)}
+  }
+}
+function handleBarFile(e){
+  var inp=e.target;if(!inp.matches||!inp.matches('input[data-act="file"]'))return;
+  var bar=inp.closest(".progbar"),f=inp.files&&inp.files[0];if(!f)return;
+  if(f.size>1048576){barSay(bar,"Die Datei ist zu groß (über 1 MB).");inp.value="";return}
+  var r=new FileReader();
+  r.onload=function(){try{var n=importData(String(r.result));barSay(bar,n+" Haken übernommen.");refreshAll()}catch(err){barSay(bar,err.message)}inp.value=""};
+  r.onerror=function(){barSay(bar,"Die Datei konnte nicht gelesen werden.");inp.value=""};
+  r.readAsText(f);
+}
+document.addEventListener("click",handleBarClick);
+document.addEventListener("change",handleBarFile);
+
+/* ======================= DATA LOAD ======================= */
+var D=null, DERR=false, LT=null, LTERR=false;
+function fetchJSON(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function prepData(raw){
+  var meta=raw.meta||{},groups=(meta.groups||[]).map(function(g){
+    return {id:g.id,path:g.path||"ALL",track:g.track||"core",note:g.note||"",en:(meta.titles||{})[g.id]||g.id,de:(meta.titlesUI||{})[g.id]||""};
+  });
+  var by={};groups.forEach(function(g){by[g.id]=[]});
+  (raw.topics||[]).forEach(function(t){if(by[t.lf])by[t.lf].push(t)});
+  return {meta:meta,groups:groups,byGroup:by,topics:raw.topics||[]};
+}
+function tid(t){return t.lf+"|"+t.n+"|"+t.t}
+function loadAll(){
+  fetchJSON("topics.json").then(function(raw){D=prepData(raw)}).catch(function(){DERR=true})
+  .then(function(){renderStartStats();if(cur==="pool")renderPool();renderBasis()});
+}
+
+/* ======================= STARTSEITE ======================= */
+var CARDS=[
+ ["kurs","01 · Kurs","Aktueller Kurs","Pausen, Regeln und Kontakt für deinen laufenden Kurs."],
+ ["aufgaben","02 · Aufgaben","Aufgaben","Eine Checkliste mit Sprech-, Schreib- und Rechercheaufgaben rund um Second Life."],
+ ["grammatik","03 · Grammatik","Grammatik","Nummerierte Grammatikeinheiten mit Dokument und Quiz."],
+ ["lerntools","04 · Lerntools","Lerntools","Offizielle Seiten, Wörterbücher, Übungsplattformen und Lerntipps."],
+ ["pool","05 · Themenpool","Themenpool","Alle Themen vom Einstieg bis zum Skripten mit Wortschatz, Fragen und Quiz."],
+ ["notizen","06 · Notizen","Unterrichtsnotizen","Notizen, Lernkarteien und Quizzes zu jedem Kurstag."],
+ ["prompts","07 · Prompts","Prompts & More","Kopierbare KI-Prompts für Dialoge, Mini-Lektionen und Wortschatz."]
+];
+function renderHome(){
+  $("#homeCards").innerHTML=CARDS.map(function(c){
+    return '<a class="card" href="#'+c[0]+'"><span class="k">'+esc(c[1])+'</span><span class="t">'+esc(c[2])+'</span><span class="d">'+esc(c[3])+'</span>'+(c[0]==="pool"?'<span class="s" id="statPool">…</span>':'')+'</a>';
+  }).join("");
+  $("#homeProg").innerHTML='<h3>Dein Fortschritt</h3><p>Hier siehst du, wie viel du schon abgehakt hast. Die Haken sind nur für dich sichtbar und nur in diesem Browser auf diesem Gerät gespeichert.</p><ul id="homeStats"></ul>'+progBarHTML();
+  renderStartStats();
+}
+function allTaskIds(){var a=[];G.forEach(function(g){g[1].forEach(function(t){a.push(g[0]+"|"+t[0])})});return a}
+function renderStartStats(){
+  var s=$("#statPool");
+  if(s){s.textContent=D?D.topics.length+" Themen in "+D.groups.length+" Gruppen":(DERR?"Themen konnten nicht geladen werden":"…")}
+  var ul=$("#homeStats");if(!ul)return;
+  var tasks=allTaskIds(),gr=U.map(function(u){return pad3(u[0])});
+  var poolTxt=D?'<b>'+countDone("pool",D.topics.map(tid))+' / '+D.topics.length+'</b>':'–';
+  ul.innerHTML='<li>Themenpool: '+poolTxt+' Themen</li><li>Aufgaben: <b>'+countDone("aufgaben",tasks)+' / '+tasks.length+'</b></li><li>Grammatik: <b>'+countDone("grammar",gr)+' / '+gr.length+'</b> Einheiten</li>';
+}
+
+/* ======================= AUFGABEN ======================= */
+var A={q:"",hide:false,open:{}};
+function renderAufgaben(focusId){
+  var q=norm(A.q.trim()),html="",total=0,done=0,shown=0;
+  G.forEach(function(g,gi){
+    var all=g[1],rows="",n=0,nd=0;
+    all.forEach(function(t,ti){
+      var id=g[0]+"|"+t[0],isDone=!!DONE.aufgaben[id];
+      total++;if(isDone)done++;
+      var hit=!q||norm(t[0]+" "+t[1]).indexOf(q)>=0;
+      if(!hit)return;
+      n++;if(isDone)nd++;
+      if(A.hide&&isDone)return;
+      shown++;
+      var cid="ta-"+gi+"-"+ti;
+      rows+='<div class="row trow'+(isDone?' done':'')+'"><input type="checkbox" id="'+cid+'" data-id="'+esc(id)+'"'+(isDone?' checked':'')+'><label for="'+cid+'"><span class="tt">'+hl(t[0],q)+'</span><span class="td">'+esc(t[1])+'</span></label></div>';
+    });
+    if(!n)return;
+    var open=(q||A.open[gi])?" open":"";
+    html+='<details class="course" data-gi="'+gi+'"'+open+'><summary>'+esc(g[0])+'<span class="badge">'+nd+'/'+n+'</span></summary><div class="list">'+(rows||'<div class="empty">Alle Aufgaben hier sind erledigt.</div>')+'</div></details>';
+  });
+  $("#aList").innerHTML=html||'<div class="list"><div class="empty">Keine Aufgabe gefunden. Probiere ein anderes Suchwort.</div></div>';
+  $("#aStat").textContent=done+" von "+total+" Aufgaben erledigt";
+  if(focusId){var f=document.getElementById(focusId);if(f)f.focus()}
+}
+
+/* ======================= GRAMMATIK ======================= */
+var Gr={q:"",range:"all",quiz:"all",hide:false};
+function renderGrammarFilters(){
+  var max=U.reduce(function(m,u){return Math.max(m,u[0])},0),opts=[["all","Alle"]];
+  for(var s=1;s<=Math.max(max,1);s+=50){opts.push([String(s),pad3(s)+"–"+pad3(s+49)])}
+  if(opts.length===2)opts=[["all","Alle"]];
+  $("#gFilters").innerHTML=(opts.length>1?'<div class="fl"><span>Bereich</span>'+segHTML("range",opts,Gr.range)+'</div>':'')+
+   '<div class="fl"><span>Quiz</span>'+segHTML("quiz",[["all","Alle"],["with","Mit Quiz"],["without","Ohne Quiz"]],Gr.quiz)+'</div>'+
+   '<label class="ck"><input type="checkbox" id="gHide"'+(Gr.hide?' checked':'')+'> Erledigte ausblenden</label>';
+}
+function segHTML(name,opts,cur){
+  return '<div class="seg" role="group" aria-label="'+esc(name)+'">'+opts.map(function(o){return '<button type="button" data-seg="'+name+'" data-v="'+esc(o[0])+'" aria-pressed="'+(o[0]===cur)+'">'+esc(o[1])+'</button>'}).join("")+'</div>';
+}
+function renderGrammar(focusId){
+  var q=norm(Gr.q.trim()),rows="",total=U.length,done=0,quizzes=0,shown=0;
+  U.forEach(function(u){
+    var id=pad3(u[0]),isDone=!!DONE.grammar[id];
+    if(isDone)done++;if(safeUrl(u[3]))quizzes++;
+    if(q&&norm(id+" "+u[1]).indexOf(q)<0)return;
+    if(Gr.range!=="all"){var s=+Gr.range;if(u[0]<s||u[0]>s+49)return}
+    if(Gr.quiz==="with"&&!safeUrl(u[3]))return;
+    if(Gr.quiz==="without"&&safeUrl(u[3]))return;
+    if(Gr.hide&&isDone)return;
+    shown++;
+    var doc=safeUrl(u[2]),qz=safeUrl(u[3]);
+    rows+='<div class="row gram'+(isDone?' done':'')+'"><input type="checkbox" data-id="'+id+'" id="g-'+id+'" aria-label="Einheit '+id+' erledigt"'+(isDone?' checked':'')+'><span class="no" style="text-align:left">'+id+'</span><span class="ti">'+hl(u[1],q)+'</span><span class="acts">'+
+     (doc?'<a class="btn key" href="'+esc(doc)+'" target="_blank" rel="noopener">Dokument</a>':'<span class="btn off key" title="Dokument folgt">Dokument</span>')+
+     (qz?'<a class="btn key" href="'+esc(qz)+'" target="_blank" rel="noopener">Quiz</a>':'<span class="btn off" title="Quiz folgt">Quiz folgt</span>')+'</span></div>';
+  });
+  $("#gList").innerHTML=rows||'<div class="empty">Keine Einheit gefunden.</div>';
+  $("#gStat").textContent=done+" von "+total+" erledigt · "+quizzes+" Quizzes online";
+  if(focusId){var f=document.getElementById(focusId);if(f)f.focus()}
+}
+
+/* ======================= LERNTOOLS ======================= */
+var L={tab:"tools",lang:"en",q:""};
+function renderLtFilters(){
+  $("#ltFilters").innerHTML='<div class="fl">'+segHTML("lttab",[["tools","Tools"],["tips","Lerntipps"]],L.tab)+'</div>'+
+   '<div class="fl"><span>Sprache</span>'+segHTML("ltlang",[["en","EN"],["de","DE"]],L.lang)+'</div>';
+}
+function renderLerntools(){
+  renderLtFilters();
+  var body=$("#ltBody"),chips=$("#ltChips"),sw=$("#ltSearchWrap");
+  if(LTERR||!LT){chips.innerHTML="";sw.hidden=true;body.innerHTML='<div class="list"><div class="empty">'+(LTERR?'Die Lerntools konnten nicht geladen werden. Bitte lade die Seite neu.':'Lerntools werden geladen …')+'</div></div>';return}
+  if(L.tab==="tips"){
+    chips.innerHTML="";sw.hidden=true;
+    var tips=(LT.tips&&LT.tips[L.lang])||[];
+    body.innerHTML='<ul class="tips">'+tips.map(function(t){return '<li>'+esc(t)+'</li>'}).join("")+'</ul>';return;
+  }
+  sw.hidden=false;
+  var q=norm(L.q.trim()),cats=(LT.tools&&LT.tools[L.lang])||[],html="",ch="";
+  cats.forEach(function(c,i){
+    var items=(c.items||[]).filter(function(it){return !q||norm(it.title+" "+(it.desc||"")+" "+(it.source||"")).indexOf(q)>=0});
+    if(!items.length)return;
+    var id="ltc-"+i;
+    ch+='<a href="#'+id+'" data-jump="'+id+'">'+esc(c.category)+'</a>';
+    html+='<div class="ltcat" id="'+id+'"><h3>'+esc(c.category)+'</h3><a class="totop" href="#lerntools" data-jump="top">↑ Nach oben</a></div><div class="list">'+
+      items.map(function(it){var u=safeUrl(it.url);return '<a class="lrow" href="'+esc(u)+'" target="_blank" rel="noopener"><span class="lt"><b>'+hl(it.title,q)+'</b>'+(it.desc?'<span>'+esc(it.desc)+'</span>':'')+'</span><span class="src">'+esc(it.source||"")+'</span><span class="ar" aria-hidden="true">→</span></a>'}).join("")+'</div>';
+  });
+  chips.innerHTML=ch;
+  body.innerHTML=html||'<div class="list"><div class="empty">Kein Tool gefunden. Probiere ein anderes Suchwort.</div></div>';
+}
+function loadLerntools(){
+  if(LT||LTERR)return renderLerntools();
+  renderLerntools();
+  fetchJSON("lerntools.json").then(function(j){LT=j}).catch(function(){LTERR=true}).then(renderLerntools);
+}
+
+/* ======================= THEMENPOOL ======================= */
+var P={q:"",track:"all",path:"ALL",hide:false,road:false,open:null};
+function renderPoolFilters(){
+  var labels=(D&&D.meta.pathLabels)||{ALL:"Alle Wege"};
+  var popts=Object.keys(labels).map(function(k){return [k,labels[k]]});
+  $("#pFilters").innerHTML='<div class="fl"><span>Themen</span>'+segHTML("track",TRACKS,P.track)+'</div>'+
+   (popts.length>1?'<div class="fl"><span>Weg</span>'+segHTML("path",popts,P.path)+'</div>':'')+
+   '<label class="ck"><input type="checkbox" id="pRoad"'+(P.road?' checked':'')+'> Nur mit Roadmap</label>'+
+   '<label class="ck"><input type="checkbox" id="pHide"'+(P.hide?' checked':'')+'> Erledigte ausblenden</label>';
+}
+function renderBasis(){
+  var el=$("#pBasis");if(!el)return;
+  if(!D){el.innerHTML="";return}
+  var src=D.meta.curriculumSources||[];
+  el.innerHTML='<div class="irow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v15H5.5A1.5 1.5 0 0 0 4 20.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v15h5.5a1.5 1.5 0 0 1 1.5 1.5z"/></svg><div><b>Grundlage</b><p>Die Gruppen folgen den Inhalten von Guidebooks, dem offiziellen Destination Guide, dem Second Life Wiki und Community-Bereichen. Es gibt keinen amtlichen Lehrplan. Alle Materialien sind eigene Texte, keine Prüfungsfragen und nicht von Linden Lab geprüft.</p>'+
+   '<details><summary>'+src.length+' gelesene Quellen anzeigen</summary><ul>'+src.map(function(s){var u=safeUrl(s.url);return '<li>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>':esc(s.title))+' <span class="badge">'+esc(s.issuer)+(s.year?', '+esc(s.year):'')+'</span></li>'}).join("")+'</ul></details></div></div>';
+}
+function groupVisible(g){return P.path==="ALL"||g.path==="ALL"||g.path===P.path}
+function topicItems(g,q){
+  var gm=q&&norm(g.id+" "+g.en+" "+g.de).indexOf(q)>=0;
+  return D.byGroup[g.id].filter(function(t){
+    if(P.track!=="all"&&t.s!==P.track)return false;
+    if(P.road&&!t.r)return false;
+    if(q&&!gm&&norm(t.t).indexOf(q)<0)return false;
+    return true;
+  });
+}
+function rowHTML(t,q){
+  var id=tid(t),done=!!DONE.pool[id],any=false;
+  var btns=ACTIONS.map(function(a){
+    var u=safeUrl(t[a[0]]);if(u)any=true;
+    return u?'<a class="btn'+(a[2]?' key':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener">'+a[1]+'</a>':'<span class="btn off" title="'+a[1]+' folgt">'+a[1]+'</span>';
+  }).join("");
+  var term=encodeURIComponent(t.t+" Second Life");
+  return '<div class="row'+(done?' done':'')+'">'+
+   '<a class="yt" href="https://www.youtube.com/results?search_query='+term+'" target="_blank" rel="noopener" aria-label="YouTube-Suche zu '+esc(t.t)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a>'+
+   '<input type="checkbox" data-id="'+esc(id)+'" id="p-'+esc(t.lf)+'-'+t.n+'" aria-label="Thema erledigt: '+esc(t.t)+'"'+(done?' checked':'')+'>'+
+   '<span class="no">'+t.n+'</span>'+
+   '<a class="ti" href="https://www.google.com/search?q='+term+'" target="_blank" rel="noopener">'+hl(t.t,q)+'</a>'+
+   (any?'<span class="acts">'+btns+'</span>':'<span class="acts matl">Material folgt</span>')+'</div>';
+}
+function presHTML(g){
+  var list=(D.meta.pres||{})[g.id];
+  if(!list||!list.length)return '<div class="pres">Präsentationen für diese Gruppe folgen.</div>';
+  var kinds=["Doc","PowerPoint","Site"];
+  return '<div class="pres"><span class="pl">Präsentation</span>'+LEVELS.map(function(lv,li){
+    return '<div class="lv"><b>'+lv+'</b>'+kinds.map(function(k,ki){var e=list[li*3+ki],u=e&&safeUrl(e.u);return u?'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">'+k+'</a>':'<span class="btn off" title="folgt">'+k+'</span>'}).join("")+'</div>';
+  }).join("")+'</div>';
+}
+function headHTML(g,small){
+  var badge=g.path!=="ALL"?'<span class="badge">'+esc(D.meta.pathLabels[g.path]||g.path)+'</span>':'';
+  return '<div class="lfhead" id="grp-'+g.id+'"><span class="gid">'+g.id+'</span><h3>'+esc(g.en)+'</h3>'+badge+(g.de?'<span class="tr">'+esc(g.de)+'</span>':'')+'<a class="totop" href="#pool" data-jump="top">↑ Nach oben</a></div>';
+}
+function listsHTML(g,items,q){
+  var out="";
+  SUBORDER.forEach(function(s){
+    var sub=items.filter(function(t){return t.s===s});
+    if(!sub.length)return;
+    var shown=P.hide?sub.filter(function(t){return !DONE.pool[tid(t)]}):sub;
+    out+='<h4 class="sg">'+esc((D.meta.subgroups||{})[s]||s)+'<small>'+s+' · '+sub.length+'</small></h4><div class="list">'+(shown.length?shown.map(function(t){return rowHTML(t,q)}).join(""):'<div class="empty">Alle Themen hier sind erledigt.</div>')+'</div>';
+  });
+  return out;
+}
+function renderPool(focusId){
+  renderPoolFilters();
+  var tiles=$("#pTiles"),openEl=$("#pOpen");
+  renderPrompts();
+  if(DERR){tiles.innerHTML="";openEl.innerHTML='<div class="list"><div class="empty">Der Themenpool konnte nicht geladen werden. Bitte lade die Seite neu.</div></div>';return}
+  if(!D){tiles.innerHTML="";openEl.innerHTML='<div class="list"><div class="empty">Themenpool wird geladen …</div></div>';return}
+  var q=norm(P.q.trim());
+  var vis=D.groups.filter(groupVisible);
+  if(q){
+    tiles.hidden=true;
+    var html="",n=0;
+    vis.forEach(function(g){
+      var items=topicItems(g,q);
+      if(P.hide)items=items.filter(function(t){return !DONE.pool[tid(t)]});
+      if(!items.length)return;n+=items.length;
+      html+=headHTML(g)+'<div class="list">'+items.map(function(t){return rowHTML(t,q)}).join("")+'</div>';
+    });
+    openEl.innerHTML=html?'<p class="stat">'+n+' Treffer</p>'+html:'<div class="list"><div class="empty">Keine Treffer. Probiere ein anderes Suchwort oder setze die Filter zurück.</div></div>';
+  }else{
+    tiles.hidden=false;
+    tiles.innerHTML=vis.map(function(g){
+      var items=topicItems(g,"");if(!items.length)return"";
+      var d=countDone("pool",items.map(tid)),pct=Math.round(d/items.length*100);
+      var badge=g.path!=="ALL"?'<span class="badge">'+esc(D.meta.pathLabels[g.path]||g.path)+'</span>':'';
+      return '<button type="button" class="tile" data-gid="'+g.id+'" aria-current="'+(P.open===g.id)+'"><span class="idl"><span class="id">'+g.id+'</span>'+badge+'</span><span class="tt">'+esc(g.en)+'</span>'+(g.de?'<span class="tr">'+esc(g.de)+'</span>':'')+
+        '<span class="meta"><span>'+items.length+' Themen</span><span>'+d+'/'+items.length+' erledigt</span></span><span class="bar"><i style="width:'+pct+'%"></i></span></button>';
+    }).join("")||'<div class="list" style="grid-column:1/-1"><div class="empty">Keine Gruppen für diese Filter.</div></div>';
+    var og=P.open&&vis.filter(function(g){return g.id===P.open})[0];
+    if(og){
+      var items=topicItems(og,"");
+      openEl.innerHTML=headHTML(og)+(og.note?'<p class="gnote">'+esc(og.note)+'</p>':'')+presHTML(og)+(items.length?listsHTML(og,items,""):'<div class="list"><div class="empty">Keine Themen für diese Filter.</div></div>');
+    }else openEl.innerHTML='<p class="hint">Wähle oben eine Gruppe, um ihre Themen zu sehen, oder nutze die Suche.</p>';
+  }
+  if(focusId){var f=document.getElementById(focusId);if(f)f.focus()}
+}
+function renderPrompts(){
+  var pr=(D&&D.meta.prompts)||[];
+  $("#pPrompts").innerHTML=pr.length?pr.map(function(p){
+    return '<div class="pcard"><b>'+esc(p.label)+'</b><span class="tag">'+LEVELS.join(" · ")+'</span><div class="pb">'+(p.links||[]).map(function(l){var u=safeUrl(l.u);return u?'<a class="btn key" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>':'<span class="btn off" title="folgt">'+esc(l.t)+'</span>'}).join("")+'</div></div>';
+  }).join(""):'<div class="list" style="grid-column:1/-1"><div class="empty">'+(DERR?'Die Prompts konnten nicht geladen werden. Bitte lade die Seite neu.':'Prompts folgen.')+'</div></div>';
+}
+
+/* ======================= NOTIZEN ======================= */
+function courseHTML(c,open,idx){
+  var ids=c.days.map(function(d){return c.title+"|"+d[0]}),nd=countDone("notizen",ids);
+  var rows=c.days.map(function(d,i){
+    var id=c.title+"|"+d[0],isDone=!!DONE.notizen[id];
+    function b(url,label,key){var u=safeUrl(url);return u?'<a class="btn'+(key?' key':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener">'+label+'</a>':'<span class="btn off" title="folgt">'+label+'</span>'}
+    return '<div class="drow"><input type="checkbox" data-id="'+esc(id)+'" id="n-'+idx+'-'+i+'" aria-label="'+esc(d[0])+' erledigt"'+(isDone?' checked':'')+'><label class="dl" for="n-'+idx+'-'+i+'"><b>'+esc(d[0])+'</b>'+(d[1]?'<span>'+esc(d[1])+'</span>':'')+'</label><span class="acts">'+b(d[2],"Notizen",true)+b(d[3],"Lernkarteien",true)+b(d[4],"Quiz",true)+'</span></div>';
+  }).join("");
+  return '<details class="course"'+(open?' open':'')+'><summary>'+esc(c.title)+'<span class="badge">'+esc(c.badge||"")+' · '+nd+'/'+c.days.length+'</span></summary><div class="list">'+rows+'</div></details>';
+}
+function renderNotizen(focusId){
+  $("#nCurrent").innerHTML=COURSES.current?courseHTML(COURSES.current,true,"c"):'<div class="list"><div class="empty">Noch kein aktueller Kurs eingetragen.</div></div>';
+  $("#nPast").innerHTML=COURSES.past.length?COURSES.past.map(function(c,i){return courseHTML(c,false,"p"+i)}).join(""):'<div class="list"><div class="empty">Noch keine früheren Kurse.</div></div>';
+  if(focusId){var f=document.getElementById(focusId);if(f)f.focus()}
+}
+
+/* ======================= EVENTS ======================= */
+function bindOnce(){
+  $("#menu").innerHTML=PAGES.map(function(p){return '<a href="#'+p.id+'" data-p="'+p.id+'">'+p.label+'</a>'}).join("");
+  $("#aSearch").addEventListener("input",function(e){A.q=e.target.value;renderAufgaben()});
+  $("#aHide").addEventListener("change",function(e){A.hide=e.target.checked;renderAufgaben()});
+  $("#aList").addEventListener("toggle",function(e){var d=e.target;if(d.tagName==="DETAILS"&&d.dataset.gi!==undefined&&!A.q)A.open[d.dataset.gi]=d.open},true);
+  $("#aList").addEventListener("change",function(e){var c=e.target;if(c.type!=="checkbox")return;setDone("aufgaben",c.getAttribute("data-id"),c.checked);renderAufgaben(c.id);renderStartStats()});
+  $("#gSearch").addEventListener("input",function(e){Gr.q=e.target.value;renderGrammar()});
+  $("#gFilters").addEventListener("click",function(e){var b=e.target.closest("[data-seg]");if(!b)return;Gr[b.getAttribute("data-seg")]=b.getAttribute("data-v");renderGrammarFilters();renderGrammar()});
+  $("#gFilters").addEventListener("change",function(e){if(e.target.id==="gHide"){Gr.hide=e.target.checked;renderGrammar()}});
+  $("#gList").addEventListener("change",function(e){var c=e.target;if(c.type!=="checkbox")return;setDone("grammar",c.getAttribute("data-id"),c.checked);renderGrammar(c.id);renderStartStats()});
+  $("#ltFilters").addEventListener("click",function(e){var b=e.target.closest("[data-seg]");if(!b)return;var k=b.getAttribute("data-seg");if(k==="lttab")L.tab=b.getAttribute("data-v");if(k==="ltlang")L.lang=b.getAttribute("data-v");renderLerntools()});
+  $("#ltSearch").addEventListener("input",function(e){L.q=e.target.value;renderLerntools()});
+  $("#pSearch").addEventListener("input",function(e){P.q=e.target.value;renderPool()});
+  $("#pFilters").addEventListener("click",function(e){var b=e.target.closest("[data-seg]");if(!b)return;P[b.getAttribute("data-seg")]=b.getAttribute("data-v");renderPool()});
+  $("#pFilters").addEventListener("change",function(e){if(e.target.id==="pRoad")P.road=e.target.checked;if(e.target.id==="pHide")P.hide=e.target.checked;renderPool()});
+  $("#pTiles").addEventListener("click",function(e){
+    var t=e.target.closest(".tile");if(!t)return;
+    P.open=t.getAttribute("data-gid");renderPool();
+    var el=document.getElementById("grp-"+P.open);if(el)el.scrollIntoView({block:"start"});
+  });
+  $("#pOpen").addEventListener("change",function(e){var c=e.target;if(c.type!=="checkbox")return;setDone("pool",c.getAttribute("data-id"),c.checked);renderPool(c.id);renderStartStats()});
+  $("#nCurrent").addEventListener("change",notizenChange);$("#nPast").addEventListener("change",notizenChange);
+  document.addEventListener("click",function(e){
+    var j=e.target.closest("[data-jump]");if(!j)return;
+    e.preventDefault();var k=j.getAttribute("data-jump");
+    if(k==="top"){window.scrollTo(0,0)}else{var el=document.getElementById(k);if(el)el.scrollIntoView({block:"start"})}
+  });
+  var tt=$("#toTop");
+  tt.addEventListener("click",function(){window.scrollTo(0,0)});
+  window.addEventListener("scroll",function(){tt.classList.toggle("show",window.pageYOffset>500)},{passive:true});
+}
+function notizenChange(e){var c=e.target;if(c.type!=="checkbox")return;setDone("notizen",c.getAttribute("data-id"),c.checked);renderNotizen(c.id)}
+
+/* ======================= ROUTER ======================= */
+var cur="";
+function refreshAll(){renderStartStats();if(cur==="pool")renderPool();if(cur==="aufgaben")renderAufgaben();if(cur==="grammatik")renderGrammar();if(cur==="notizen")renderNotizen()}
+function show(id,scrollTo){
+  $$(".page").forEach(function(s){s.hidden=s.id!=="page-"+id});
+  $$("#menu a").forEach(function(a){if(a.getAttribute("data-p")===id)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  var p=PAGES.filter(function(x){return x.id===id})[0];
+  document.title=(id==="start"?BRAND:p.label+" | "+BRAND);
+  var changed=cur!==id;cur=id;
+  if(changed){
+    if(id==="aufgaben")renderAufgaben();
+    if(id==="grammatik"){renderGrammarFilters();renderGrammar()}
+    if(id==="lerntools")loadLerntools();
+    if(id==="pool"){renderBasis();renderPool()}
+    if(id==="notizen")renderNotizen();
+    if(id==="start")renderStartStats();
+  }
+  if(scrollTo){var el=document.getElementById(scrollTo);if(el){el.scrollIntoView({block:"start"});return}}
+  window.scrollTo(0,0);
+}
+function route(){
+  var h=(location.hash||"").replace(/^#/,"");
+  var id=h==="prompts"?"pool":h;
+  if(!PAGES.some(function(p){return p.id===id}))id="start";
+  show(id,h==="prompts"?"prompts":null);
+}
+
+/* ======================= INIT ======================= */
+buildHeaders();
+bindOnce();
+renderHome();
+$("#aBar").innerHTML=progBarHTML();$("#gBar").innerHTML=progBarHTML();$("#pBar").innerHTML=progBarHTML();$("#nBar").innerHTML=progBarHTML();
+window.addEventListener("hashchange",route);
+route();
+loadAll();
+})();
+</script>
+<script src="lesson-timer.js"></script>
+</body>
+</html>

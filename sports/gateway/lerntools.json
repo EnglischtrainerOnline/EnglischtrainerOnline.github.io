@@ -1,0 +1,294 @@
+{
+ "tools": {
+  "en": [
+   {
+    "category": "Dictionaries And Translation",
+    "items": [
+     {
+      "title": "dict.cc",
+      "url": "https://www.dict.cc",
+      "source": "dict.cc",
+      "desc": "Fast German–English dictionary with audio and user-contributed technical entries."
+     },
+     {
+      "title": "Linguee",
+      "url": "https://www.linguee.de",
+      "source": "linguee.de",
+      "desc": "Shows translations inside real bilingual texts, useful for technical phrases and collocations."
+     },
+     {
+      "title": "LEO",
+      "url": "https://dict.leo.org",
+      "source": "dict.leo.org",
+      "desc": "German–English dictionary with inflection tables and forum discussions."
+     },
+     {
+      "title": "DeepL Translator",
+      "url": "https://www.deepl.com",
+      "source": "deepl.com",
+      "desc": "Machine translation. Always double-check technical terms in a dictionary."
+     },
+     {
+      "title": "Forvo",
+      "url": "https://forvo.com",
+      "source": "forvo.com",
+      "desc": "Pronunciation by native speakers. Search for words such as “ammeter” or “capacitor”."
+     }
+    ]
+   },
+   {
+    "category": "Sports Reference",
+    "items": [
+     {
+      "title": "DOSB",
+      "url": "https://www.dosb.de",
+      "source": "dosb.de",
+      "desc": "German Olympic Sports Confederation with club and coaching information."
+     },
+     {
+      "title": "DSSV",
+      "url": "https://www.dssv.de",
+      "source": "dssv.de",
+      "desc": "Association of German fitness and health studios."
+     },
+     {
+      "title": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "source": "olympics.com",
+      "desc": "Rules, sports and background in English."
+     },
+     {
+      "title": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport",
+      "source": "bbc.co.uk",
+      "desc": "Sports news and reports in clear English."
+     },
+     {
+      "title": "Simple English Wikipedia",
+      "url": "https://simple.wikipedia.org",
+      "source": "simple.wikipedia.org",
+      "desc": "Short, easy-to-read explanations of technical topics (good for A2–B1)."
+     },
+     {
+      "title": "BERUFENET",
+      "url": "https://berufenet.arbeitsagentur.de",
+      "source": "berufenet.arbeitsagentur.de",
+      "desc": "Job information from the Federal Employment Agency (German)."
+     }
+    ]
+   },
+   {
+    "category": "Listening And Reading",
+    "items": [
+     {
+      "title": "BBC Learning English",
+      "url": "https://www.bbc.co.uk/learningenglish",
+      "source": "bbc.co.uk",
+      "desc": "Short lessons, news and workplace English with audio and transcripts."
+     },
+     {
+      "title": "VOA Learning English",
+      "url": "https://learningenglish.voanews.com",
+      "source": "learningenglish.voanews.com",
+      "desc": "Slow, clear news and science stories with transcripts."
+     },
+     {
+      "title": "YouTube",
+      "url": "https://www.youtube.com",
+      "source": "youtube.com",
+      "desc": "Search for topics such as “how does a relay work” or “PLC ladder logic for beginners”."
+     }
+    ]
+   },
+   {
+    "category": "Flashcards, Quizzes And Games",
+    "items": [
+     {
+      "title": "Quizlet",
+      "url": "https://quizlet.com",
+      "source": "quizlet.com",
+      "desc": "Flashcard sets and study modes for vocabulary and collocations."
+     },
+     {
+      "title": "Gimkit",
+      "url": "https://www.gimkit.com",
+      "source": "gimkit.com",
+      "desc": "Quiz games for practice and revision."
+     },
+     {
+      "title": "Wordwall",
+      "url": "https://wordwall.net",
+      "source": "wordwall.net",
+      "desc": "Interactive word games and exercises."
+     }
+    ]
+   },
+   {
+    "category": "Learning Resources",
+    "items": [
+     {
+      "title": "NHS Exercise",
+      "url": "https://www.nhs.uk/live-well/exercise",
+      "source": "nhs.uk",
+      "desc": "Plain English guides to exercise and health."
+     }
+    ]
+   }
+  ],
+  "de": [
+   {
+    "category": "Wörterbücher und Übersetzung",
+    "items": [
+     {
+      "title": "dict.cc",
+      "url": "https://www.dict.cc",
+      "source": "dict.cc",
+      "desc": "Schnelles Deutsch–Englisch-Wörterbuch mit Audio und Fachbegriffen."
+     },
+     {
+      "title": "Linguee",
+      "url": "https://www.linguee.de",
+      "source": "linguee.de",
+      "desc": "Zeigt Übersetzungen in echten zweisprachigen Texten, hilfreich für Fachwendungen und Kollokationen."
+     },
+     {
+      "title": "LEO",
+      "url": "https://dict.leo.org",
+      "source": "dict.leo.org",
+      "desc": "Deutsch–Englisch-Wörterbuch mit Beugungstabellen und Forum."
+     },
+     {
+      "title": "DeepL Übersetzer",
+      "url": "https://www.deepl.com",
+      "source": "deepl.com",
+      "desc": "Maschinelle Übersetzung. Fachbegriffe immer im Wörterbuch gegenprüfen."
+     },
+     {
+      "title": "Forvo",
+      "url": "https://forvo.com",
+      "source": "forvo.com",
+      "desc": "Aussprache durch Muttersprachler/innen. Suche z. B. nach „ammeter“ oder „capacitor“."
+     }
+    ]
+   },
+   {
+    "category": "Sport: Nachschlagewerke",
+    "items": [
+     {
+      "title": "DOSB",
+      "url": "https://www.dosb.de",
+      "source": "dosb.de",
+      "desc": "Deutscher Olympischer Sportbund mit Informationen zu Vereinen und Trainerausbildung."
+     },
+     {
+      "title": "DSSV",
+      "url": "https://www.dssv.de",
+      "source": "dssv.de",
+      "desc": "Verband der deutschen Fitness- und Gesundheitsanlagen."
+     },
+     {
+      "title": "International Olympic Committee",
+      "url": "https://olympics.com/ioc",
+      "source": "olympics.com",
+      "desc": "Regeln, Sportarten und Hintergrund auf Englisch."
+     },
+     {
+      "title": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport",
+      "source": "bbc.co.uk",
+      "desc": "Sportnachrichten und Berichte in klarem Englisch."
+     },
+     {
+      "title": "Simple English Wikipedia",
+      "url": "https://simple.wikipedia.org",
+      "source": "simple.wikipedia.org",
+      "desc": "Kurze, leicht lesbare Erklärungen zu technischen Themen (gut für A2–B1)."
+     },
+     {
+      "title": "BERUFENET",
+      "url": "https://berufenet.arbeitsagentur.de",
+      "source": "berufenet.arbeitsagentur.de",
+      "desc": "Berufsinformationen der Bundesagentur für Arbeit."
+     }
+    ]
+   },
+   {
+    "category": "Hören und Lesen",
+    "items": [
+     {
+      "title": "BBC Learning English",
+      "url": "https://www.bbc.co.uk/learningenglish",
+      "source": "bbc.co.uk",
+      "desc": "Kurze Lektionen, Nachrichten und Arbeitsplatz-Englisch mit Audio und Transkript."
+     },
+     {
+      "title": "VOA Learning English",
+      "url": "https://learningenglish.voanews.com",
+      "source": "learningenglish.voanews.com",
+      "desc": "Langsam gesprochene Nachrichten und Wissenschaftsgeschichten mit Transkript."
+     },
+     {
+      "title": "YouTube",
+      "url": "https://www.youtube.com",
+      "source": "youtube.com",
+      "desc": "Suche z. B. nach „how does a relay work“ oder „PLC ladder logic for beginners“."
+     }
+    ]
+   },
+   {
+    "category": "Lernkarteien, Quizze und Spiele",
+    "items": [
+     {
+      "title": "Quizlet",
+      "url": "https://quizlet.com",
+      "source": "quizlet.com",
+      "desc": "Lernkarten und Lernmodi für Vokabeln und Kollokationen."
+     },
+     {
+      "title": "Gimkit",
+      "url": "https://www.gimkit.com",
+      "source": "gimkit.com",
+      "desc": "Quizspiele zum Üben und Wiederholen."
+     },
+     {
+      "title": "Wordwall",
+      "url": "https://wordwall.net",
+      "source": "wordwall.net",
+      "desc": "Interaktive Wortspiele und Übungen."
+     }
+    ]
+   },
+   {
+    "category": "Lernmaterial",
+    "items": [
+     {
+      "title": "NHS Exercise",
+      "url": "https://www.nhs.uk/live-well/exercise",
+      "source": "nhs.uk",
+      "desc": "Verständliche englische Hinweise zu Bewegung und Gesundheit."
+     }
+    ]
+   }
+  ]
+ },
+ "tips": {
+  "en": [
+   "Use the imperative for coaching: “Keep your back straight.”, “Breathe out.”, “One more rep.”",
+   "Learn sports verbs: “run”, “jump”, “throw”, “kick”, “serve”, “stretch”.",
+   "Remember “play” for ball sports, “do” for individual activities, “go” for -ing sports: “play football”, “do yoga”, “go swimming”.",
+   "Count aloud in English during exercises: “one, two, three, four”.",
+   "Watch a short tutorial, pause after each step and explain what you saw in your own words.",
+   "Practise ten minutes every day instead of two hours once a week.",
+   "Use the Themenpool in this order: Keywords first, then Flashcards, then Questions for speaking, then the Quiz."
+  ],
+  "de": [
+   "Nutze den Imperativ beim Coaching: „Keep your back straight.“, „Breathe out.“, „One more rep.“",
+   "Lerne Sportverben: „run“, „jump“, „throw“, „kick“, „serve“, „stretch“.",
+   "Merke dir „play“ für Ballsport, „do“ für Einzelaktivitäten, „go“ für -ing-Sportarten: „play football“, „do yoga“, „go swimming“.",
+   "Zähle bei Übungen laut auf Englisch: „one, two, three, four“.",
+   "Schau ein kurzes Tutorial, pausiere nach jedem Schritt und erkläre mit eigenen Worten, was du gesehen hast.",
+   "Übe jeden Tag zehn Minuten, statt einmal pro Woche zwei Stunden.",
+   "Nutze den Themenpool in dieser Reihenfolge: erst Keywords, dann Flashcards, dann Questions zum Sprechen, zuletzt das Quiz."
+  ]
+ }
+}

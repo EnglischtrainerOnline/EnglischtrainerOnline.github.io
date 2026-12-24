@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sports English Learning Gateway (Cover)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300 500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+:where(button,input,select,textarea){font-family:inherit}:where(code,kbd,samp,pre){font-family:'IBM Plex Mono',ui-monospace,monospace}
+/* Same two-column cover as the IT English Gateway, in this gateway's own palette. */
+:root {
+  --bg: #140B14; --surface: #201221; --line: #3F2640; --accent: #E20AE6; --accent-rgb: 226,10,230;
+  --text: #F2E8F3; --muted: #B794B8; --soft: #D4BED6; --ink: #220623; --card1: #2D1A2D; --card2: #140B14;
+  --display: "Outfit", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+body { min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--display); line-height: 1.55; -webkit-font-smoothing: antialiased; position: relative; overflow-x: hidden; }
+body::before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 55% 50% at 78% 38%, rgba(var(--accent-rgb),.16), transparent 70%),
+    radial-gradient(circle, rgba(var(--accent-rgb),.22) 1px, transparent 1.4px) 0 0 / 30px 30px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
+  pointer-events: none;
+}
+.page { position: relative; max-width: 1120px; margin: 0 auto; padding-block: 24px 40px; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-family: var(--mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.bar b { color: var(--text); font-weight: 500; }
+.bar a.site { color: inherit; text-decoration: none; text-transform: none; letter-spacing: .04em; }
+.bar a.site:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.bar a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 3px; }
+.bar a.li { display: inline-flex; vertical-align: -4px; margin-left: 12px; color: var(--muted); text-decoration: none; }
+.bar a.li:hover { color: var(--accent); }
+.bar a.li svg { width: 18px; height: 18px; }
+.bar .ico { margin-right: 8px; font-size: 1.05rem; letter-spacing: 0; }
+.hero { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+h1 { margin-top: 14px; text-wrap: balance; font-weight: 800; font-size: clamp(2.4rem, 5.6vw, 4.4rem); line-height: 1.02; letter-spacing: -.02em; }
+h1 span { display: block; font-weight: 300; color: var(--accent); letter-spacing: -.01em; }
+.lede { margin-top: 24px; max-width: 30em; text-wrap: pretty; font-size: 1.08rem; color: var(--muted); }
+.lede strong { color: var(--text); font-weight: 600; }
+.enter { margin-top: 36px; display: inline-flex; align-items: center; gap: 14px; padding: 16px 30px; border-radius: 999px; border: 1.5px solid var(--accent); background: rgba(var(--accent-rgb),.10); color: var(--text); text-decoration: none; font-weight: 600; font-size: 1rem; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 0 32px rgba(var(--accent-rgb),.2); transition: background .2s, color .2s, box-shadow .2s; }
+.enter svg { width: 20px; height: 20px; transition: transform .2s; }
+.enter:hover { background: var(--accent); color: var(--ink); box-shadow: 0 0 44px rgba(var(--accent-rgb),.45); }
+.enter:hover svg { transform: translateX(4px); }
+.enter:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
+.pic { position: relative; margin: 0; border-radius: 50%; overflow: hidden; border: 1px solid rgba(var(--accent-rgb),.55); box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 50px rgba(var(--accent-rgb),.16); background: var(--surface); max-width: 100%; aspect-ratio: 1 / 1; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); }
+footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); text-align: center; font-size: .78rem; color: var(--muted); }
+footer b { color: var(--text); font-weight: 600; }
+footer p { max-width: 60em; margin: 0 auto; line-height: 1.65; }
+footer a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+footer a:hover { color: var(--text); }
+.clouds { margin-top: 64px; }
+.cloud-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 24px; }
+.cloud-wrap { display: block; color: inherit; text-decoration: none; transition: transform .2s, filter .2s; filter: drop-shadow(0 0 1px var(--accent)) drop-shadow(0 0 1px var(--accent)) drop-shadow(0 0 18px rgba(var(--accent-rgb),.2)); }
+.cloud-wrap:hover, .cloud-wrap:focus-visible { transform: translateY(-4px); filter: drop-shadow(0 0 1.5px var(--text)) drop-shadow(0 0 1.5px var(--accent)) drop-shadow(0 0 26px rgba(var(--accent-rgb),.42)); outline: none; }
+.cloud-card { clip-path: url(#cloudShape); background: linear-gradient(180deg, var(--card1) 0%, var(--card2) 100%); padding: 5.6rem 17% 3.2rem; min-height: 20rem; display: flex; flex-direction: column; justify-content: center; gap: 12px; text-align: center; }
+.cloud-card header { display: flex; flex-direction: column; gap: 2px; }
+.tag { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.cloud-card h3 { font-size: .9rem; font-weight: 600; line-height: 1.3; }
+.cloud { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 12px; line-height: 1.25; }
+.cloud span { white-space: nowrap; color: var(--muted); }
+.cloud .w1 { font-size: .8rem; font-weight: 400; }
+.cloud .w2 { font-size: .98rem; font-weight: 500; color: var(--soft); }
+.cloud .w3 { font-size: 1.2rem; font-weight: 600; color: var(--text); }
+.cloud .w4 { font-size: 1.55rem; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+@media (max-width: 860px) { .cloud-grid { grid-template-columns: 1fr; } .cloud-card { padding: 5.2rem 16% 3rem; } }
+@media (max-width: 420px) { .cloud span { white-space: normal; } }
+@media (prefers-reduced-motion: no-preference) {
+  h1, .lede, .enter, .pic, footer { animation: rise .7s cubic-bezier(.2,.7,.2,1) backwards; }
+  h1 { animation-delay: .08s; } .lede { animation-delay: .18s; } .enter { animation-delay: .28s; } .pic { animation-delay: .2s; } footer { animation-delay: .45s; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .enter, .enter svg, .cloud-wrap { transition: none; } }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 44px; margin-top: 32px; } .pic { max-width: 520px; width: calc(100% - 18px); } footer { margin-top: 52px; } }
+</style>
+<script src="gwlook-sub.js" data-part="cover"></script>
+<main class="page">
+  <div class="bar">
+    <span><span class="ico" aria-hidden="true">🖥️</span><b><a class="site" href="https://www.englischtraineronline.com" target="_blank" rel="noopener">www.englischtraineronline.com</a></b><a class="li" href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg></a><a class="li" href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></span>
+<!-- GATEWAY-SWITCHER:BEGIN v1 (same code in every gateway; only data-gwsw differs. To add a gateway, extend GATEWAYS in all gateways.) -->
+<div class="gwsw gwsw--right" data-gwsw="sports"></div>
+<script>
+(function(){
+var GATEWAYS=[
+{id:'it',name:'IT English',color:'#00B2CA',url:'https://englischtraineronline.github.io/itenglish/'},
+{id:'business',name:'Business English',color:'#B5E655',url:'https://englischtraineronline.github.io/business/'},
+{id:'electrical',name:'Electrical Engineering English',color:'#FFB400',url:'https://englischtraineronline.github.io/electrical/'},
+{id:'structural',name:'Structural Engineering English',color:'#8B61FF',url:'https://englischtraineronline.github.io/structural/'},
+{id:'abitur',name:'Abitur / Matura English',color:'#F5A623',url:'https://englischtraineronline.github.io/abitur/'},
+{id:'logistics',name:'Logistics and Transport English',color:'#457AF7',url:'https://englischtraineronline.github.io/logistics/'},
+{id:'finance',name:'Finance and Banking English',color:'#2BAB33',url:'https://englischtraineronline.github.io/finance/'},
+{id:'marketing',name:'Marketing and Media English',color:'#F50A8F',url:'https://englischtraineronline.github.io/marketing/'},
+{id:'tourism',name:'Tourism and Travel English',color:'#E6620A',url:'https://englischtraineronline.github.io/tourism/'},
+{id:'hospitality',name:'Hospitality English',color:'#F62354',url:'https://englischtraineronline.github.io/hospitality/'},
+{id:'aviation',name:'Aviation Services English',color:'#0A8AE6',url:'https://englischtraineronline.github.io/aviation/'},
+{id:'aircraft',name:'Aircraft Maintenance English',color:'#6C6EF9',url:'https://englischtraineronline.github.io/aircraft/'},
+{id:'medical',name:'Medical Practice English',color:'#0AE6AB',url:'https://englischtraineronline.github.io/medical/'},
+{id:'correspondence',name:'Business Correspondence English',color:'#D419F5',url:'https://englischtraineronline.github.io/correspondence/'},
+{id:'customs',name:'Customs and Foreign Trade English',color:'#C95E70',url:'https://englischtraineronline.github.io/customs/'},
+{id:'events',name:'Events and Trade Fairs English',color:'#EFA106',url:'https://englischtraineronline.github.io/events/'},
+{id:'maritime',name:'Maritime and Port English',color:'#0093B8',url:'https://englischtraineronline.github.io/maritime/'},
+{id:'mechanical',name:'Mechanical Engineering and Metalworking English',color:'#839AB9',url:'https://englischtraineronline.github.io/mechanical/'},
+{id:'chemical',name:'Chemical, Pharmaceutical and Laboratory English',color:'#AB55F1',url:'https://englischtraineronline.github.io/chemical/'},
+{id:'energy',name:'Energy and Renewables English',color:'#7CE60A',url:'https://englischtraineronline.github.io/energy/'},
+{id:'automotive',name:'Automotive English',color:'#E34B3B',url:'https://englischtraineronline.github.io/automotive/'},
+{id:'culinary',name:'Culinary and Gastronomy English',color:'#C68C53',url:'https://englischtraineronline.github.io/culinary/'},
+{id:'insurance',name:'Insurance English',color:'#9581CF',url:'https://englischtraineronline.github.io/insurance/'},
+{id:'callcenter',name:'Customer Service and Call Center English',color:'#5FB654',url:'https://englischtraineronline.github.io/callcenter/'},
+{id:'ecommerce',name:'E-Commerce and Retail English',color:'#0AE662',url:'https://englischtraineronline.github.io/ecommerce/'},
+{id:'realestate',name:'Real Estate English',color:'#E6E20A',url:'https://englischtraineronline.github.io/realestate/'},
+{id:'accounting',name:'Accounting and Tax English',color:'#EB0ACD',url:'https://englischtraineronline.github.io/accounting/'},
+{id:'construction',name:'Construction and Building Trades English',color:'#4FE60A',url:'https://englischtraineronline.github.io/construction/'},
+{id:'agriculture',name:'Agriculture, Forestry and Horticulture English',color:'#0AE6D7',url:'https://englischtraineronline.github.io/agriculture/'},
+{id:'nursing',name:'Nursing and Care English',color:'#0AE63D',url:'https://englischtraineronline.github.io/nursing/'},
+{id:'pharmacy',name:'Pharmacy English',color:'#F51971',url:'https://englischtraineronline.github.io/pharmacy/'},
+{id:'physiotherapy',name:'Physiotherapy and Therapy English',color:'#F0430A',url:'https://englischtraineronline.github.io/physiotherapy/'},
+{id:'socialwork',name:'Social Work and Education English',color:'#C9E60A',url:'https://englischtraineronline.github.io/socialwork/'},
+{id:'security',name:'Security and Protection English',color:'#C040F7',url:'https://englischtraineronline.github.io/security/'},
+{id:'emergency',name:'Police, Fire and Emergency Services English',color:'#5973F8',url:'https://englischtraineronline.github.io/emergency/'},
+{id:'publicadmin',name:'Public Administration English',color:'#7D6CF9',url:'https://englischtraineronline.github.io/publicadmin/'},
+{id:'legal',name:'Legal English',color:'#9B5DF8',url:'https://englischtraineronline.github.io/legal/'},
+{id:'gaming',name:'Gaming English',color:'#F00AAF',url:'https://englischtraineronline.github.io/gaming/'},
+{id:'hobby',name:'Hobby English',color:'#E6C10A',url:'https://englischtraineronline.github.io/hobby/'},
+{id:'sports',name:'Sports English',color:'#E20AE6',url:'https://englischtraineronline.github.io/sports/'},
+{id:'cybersecurity',name:'Cybersecurity English',color:'#F6282E',url:'https://englischtraineronline.github.io/cybersecurity/'}
+];
+GATEWAYS.sort(function(a,b){return a.name.localeCompare(b.name,'en',{sensitivity:'base'});});
+var root=document.querySelector('[data-gwsw]');if(!root)return;
+var cur=root.getAttribute('data-gwsw');
+var st=document.createElement('style');
+st.textContent=`
+.gwsw{position:relative;flex:none;z-index:60;text-transform:none;letter-spacing:0;font:500 14px/1.3 var(--display,system-ui,sans-serif);--gc:var(--accent,var(--cyan,#00B2CA))}
+.gwsw--right{margin-left:auto}
+.gwsw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#2a3a48);background:var(--surface,#111923);color:var(--text,#e8f0f5);white-space:nowrap;transition:border-color .2s}
+.gwsw summary::-webkit-details-marker{display:none}
+.gwsw summary svg{width:16px;height:16px;flex:none}
+.gwsw .gwsw-chev{width:14px;height:14px;transition:transform .2s}
+.gwsw details[open] .gwsw-chev{transform:rotate(180deg)}
+.gwsw summary:hover,.gwsw details[open] summary{border-color:var(--gc)}
+.gwsw summary:focus-visible,.gwsw .gwsw-item:focus-visible{outline:2px solid var(--gc);outline-offset:2px}
+.gwsw .gwsw-menu{position:absolute;left:0;top:calc(100% + 8px);width:max-content;min-width:260px;max-width:calc(100vw - 16px);padding:8px;background:var(--surface,#111923);border:1px solid var(--gc);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.gwsw--right .gwsw-menu{left:auto;right:0}
+.gwsw .gwsw-menu{max-height:calc(100vh - 90px);overflow-y:auto}
+.gwsw .gwsw-hd{padding:8px 12px 6px;font:500 11px var(--mono,ui-monospace,monospace);letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#93a8b8)}
+.gwsw .gwsw-menu a.gwsw-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;margin:0;border-radius:10px;background:none;border:0;color:var(--text,#e8f0f5);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+.gwsw .gwsw-menu a.gwsw-item:hover{background:rgba(255,255,255,.08)}
+.gwsw .gwsw-dot{width:10px;height:10px;border-radius:50%;flex:none}
+.gwsw .gwsw-cur{margin-left:auto;padding-left:12px;font:500 11px var(--mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#93a8b8)}
+@media(max-width:480px){.gwsw{position:static}.gwsw .gwsw-menu{left:8px;right:8px;width:auto;min-width:0;max-width:none}.gwsw .gwsw-menu a.gwsw-item{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.gwsw summary,.gwsw .gwsw-chev{transition:none}}
+`;
+document.head.appendChild(st);
+var items=GATEWAYS.map(function(g){var c=g.id===cur;return `<a class='gwsw-item' href='${g.url}' target='_top'${c?` aria-current='true'`:''}><span class='gwsw-dot' style='background:${g.color}'></span><span>${g.name}</span>${c?`<span class='gwsw-cur'>aktuell</span>`:''}</a>`;}).join('');
+root.innerHTML=`<details><summary aria-label='Gateway wechseln'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' aria-hidden='true'><rect x='4' y='4' width='6.5' height='6.5' rx='1.5'/><rect x='13.5' y='4' width='6.5' height='6.5' rx='1.5'/><rect x='4' y='13.5' width='6.5' height='6.5' rx='1.5'/><rect x='13.5' y='13.5' width='6.5' height='6.5' rx='1.5'/></svg><span>Gateways</span><svg class='gwsw-chev' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M6 9l6 6 6-6'/></svg></summary><div class='gwsw-menu'><div class='gwsw-hd' aria-hidden='true'>Gateway wählen</div>${items}</div></details>`;
+var d=root.querySelector('details'),s=d.querySelector('summary'),m=d.querySelector('.gwsw-menu');
+function place(){m.style.transform='';var r=m.getBoundingClientRect(),W=document.documentElement.clientWidth,dx=0;if(r.right>W-8)dx=W-8-r.right;if(r.left+dx<8)dx=8-r.left;if(dx)m.style.transform='translateX('+dx+'px)';}
+function list(){return Array.prototype.slice.call(d.querySelectorAll('.gwsw-item'));}
+d.addEventListener('toggle',function(){if(d.open)place();});
+window.addEventListener('resize',function(){if(d.open)place();});
+document.addEventListener('click',function(e){if(d.open&&!root.contains(e.target))d.open=false;});
+root.addEventListener('keydown',function(e){
+if(e.key==='Escape'&&d.open){d.open=false;s.focus();return;}
+if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;
+var l=list(),i=l.indexOf(document.activeElement),down=e.key==='ArrowDown';
+if(!d.open){if(down){e.preventDefault();d.open=true;l[0].focus();}return;}
+e.preventDefault();
+if(i<0){(down?l[0]:l[l.length-1]).focus();return;}
+l[(i+(down?1:l.length-1))%l.length].focus();
+});
+})();
+</script>
+<!-- GATEWAY-SWITCHER:END -->
+  </div>
+  <section class="hero">
+    <div class="copy">
+      <h1>Sports English<span>Learning Gateway</span></h1>
+      <p class="lede" lang="de">Englisch für <strong>Sport, Fitness und Vereinsarbeit</strong>. Baue deinen Fachwortschatz entlang der Lernfelder deines Berufs auf, übe typische Gesprächssituationen und bereite dich auf Berufsalltag und Prüfungen vor.</p>
+      <a class="enter" id="enter" href="https://englischtraineronline.github.io/sports/gateway/" target="_top">
+        Enter the Gateway
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <figure class="pic">
+      <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel SE">
+    </figure>
+  </section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
+  <section class="clouds" aria-label="Vocabulary from every category">
+    <div class="cloud-grid">
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB1, Starting In Sport">
+      <article class="cloud-card">
+        <header><span class="tag">TB1</span><h3>Starting In Sport</h3></header>
+        <p class="cloud">
+          <span class="w1">Sports Professions And Job Roles</span>
+          <span class="w1">Training Contract And Workplace Rights</span>
+          <span class="w3">Clubs, Gyms And Sports Facilities</span>
+          <span class="w1">Introducing Yourself In A Sports Setting</span>
+          <span class="w1">Dress, Equipment And Hygiene</span>
+          <span class="w1">Safety Rules In Sport</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB2, Sports And Disciplines">
+      <article class="cloud-card">
+        <header><span class="tag">TB2</span><h3>Sports And Disciplines</h3></header>
+        <p class="cloud">
+          <span class="w1">Team Sports</span>
+          <span class="w1">Individual Sports</span>
+          <span class="w1">Water And Winter Sports</span>
+          <span class="w2">Athletics And Gymnastics</span>
+          <span class="w2">Combat Sports</span>
+          <span class="w2">Outdoor And Adventure Sports</span>
+          <span class="w1">Rules, Fouls And Scoring</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB3, Body, Fitness And Training Basics">
+      <article class="cloud-card">
+        <header><span class="tag">TB3</span><h3>Body, Fitness And Training Basics</h3></header>
+        <p class="cloud">
+          <span class="w2">Muscles And Body Systems</span>
+          <span class="w3">Endurance, Strength And Flexibility</span>
+          <span class="w1">Warm-Up And Cool-Down</span>
+          <span class="w1">Training Principles</span>
+          <span class="w2">Heart Rate And Intensity</span>
+          <span class="w2">Nutrition For Sport</span>
+          <span class="w1">Rest And Recovery</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB4, Training And Coaching">
+      <article class="cloud-card">
+        <header><span class="tag">TB4</span><h3>Training And Coaching</h3></header>
+        <p class="cloud">
+          <span class="w3">Planning A Training Session</span>
+          <span class="w3">Explaining Exercises</span>
+          <span class="w1">Giving Feedback And Motivation</span>
+          <span class="w3">Training Plans For Different Levels</span>
+          <span class="w1">Working With Groups</span>
+          <span class="w2">Coaching Young Athletes</span>
+          <span class="w2">Fitness Tests</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB5, Gym And Fitness Customer Service">
+      <article class="cloud-card">
+        <header><span class="tag">TB5</span><h3>Gym And Fitness Customer Service</h3></header>
+        <p class="cloud">
+          <span class="w2">Welcoming Members</span>
+          <span class="w2">Memberships And Prices</span>
+          <span class="w2">Guided Tours Of A Gym</span>
+          <span class="w1">Machines And Free Weights</span>
+          <span class="w3">Group Classes</span>
+          <span class="w3">Handling Complaints</span>
+          <span class="w2">Cancellations And Contracts</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB6, Competition And Events">
+      <article class="cloud-card">
+        <header><span class="tag">TB6</span><h3>Competition And Events</h3></header>
+        <p class="cloud">
+          <span class="w3">Preparing For A Competition</span>
+          <span class="w1">Registrations And Results</span>
+          <span class="w2">Organising A Tournament</span>
+          <span class="w3">Volunteers And Helpers</span>
+          <span class="w1">Sponsors And Marketing</span>
+          <span class="w2">Commenting On A Match</span>
+          <span class="w3">Awards And Ceremonies</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB7, Injury Prevention And First Aid">
+      <article class="cloud-card">
+        <header><span class="tag">TB7</span><h3>Injury Prevention And First Aid</h3></header>
+        <p class="cloud">
+          <span class="w1">Common Sports Injuries</span>
+          <span class="w1">First Aid On The Field</span>
+          <span class="w1">Stretching And Taping</span>
+          <span class="w3">Safe Equipment</span>
+          <span class="w1">Concussion And Heat Safety</span>
+          <span class="w1">Returning After Injury</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top" aria-label="Zum Themenpool: TB8, Sports Management And Business">
+      <article class="cloud-card">
+        <header><span class="tag">TB8</span><h3>Sports Management And Business</h3></header>
+        <p class="cloud">
+          <span class="w3">Costs, Budgets And Funding</span>
+          <span class="w2">Membership Administration</span>
+          <span class="w3">Facility Management</span>
+          <span class="w3">Marketing For Clubs And Gyms</span>
+          <span class="w2">Insurance And Law</span>
+          <span class="w1">Key Figures</span>
+          <span class="w3">Digital Tools In Sport</span>
+        </p>
+      </article>
+      </a>
+    </div>
+  </section>
+  <footer lang="de">
+    <p><b>Hinweis:</b> Das Sports English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+  </footer>
+</main>
+
+<script src="lesson-timer.js"></script>
+</body></html>

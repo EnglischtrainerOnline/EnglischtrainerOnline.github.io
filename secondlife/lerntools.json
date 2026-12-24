@@ -1,0 +1,296 @@
+{
+ "tools": {
+  "en": [
+   {
+    "category": "Official Second Life Sites",
+    "items": [
+     {
+      "title": "Second Life (home page)",
+      "url": "https://secondlife.com/",
+      "source": "secondlife.com",
+      "desc": "The official site: sign up, download the viewer and follow the links to all other portals."
+     },
+     {
+      "title": "Destination Guide",
+      "url": "https://secondlife.com/destinations",
+      "source": "secondlife.com",
+      "desc": "Official list of places by category. Great for reading short place descriptions in English."
+     },
+     {
+      "title": "Marketplace",
+      "url": "https://marketplace.secondlife.com/",
+      "source": "marketplace.secondlife.com",
+      "desc": "Product pages, prices in L$ and reviews: authentic shopping English."
+     },
+     {
+      "title": "Community Platform",
+      "url": "https://community.secondlife.com/",
+      "source": "community.secondlife.com",
+      "desc": "Forums, blogs and Knowledge Base in one place."
+     },
+     {
+      "title": "Knowledge Base (English)",
+      "url": "https://community.secondlife.com/knowledgebase/english/",
+      "source": "community.secondlife.com",
+      "desc": "Step-by-step help articles: good for instructions and technical vocabulary."
+     },
+     {
+      "title": "Official Blog",
+      "url": "https://blog.secondlife.com",
+      "source": "blog.secondlife.com",
+      "desc": "News, events and featured places written for residents."
+     },
+     {
+      "title": "Second Life Wiki",
+      "url": "https://wiki.secondlife.com/wiki/Help:Contents",
+      "source": "wiki.secondlife.com",
+      "desc": "Help portal categories and technical documentation."
+     },
+     {
+      "title": "Second Life Glossary",
+      "url": "https://wiki.secondlife.com/wiki/Glossary",
+      "source": "wiki.secondlife.com",
+      "desc": "Explains Second Life lingo (an older snapshot, so check newer terms elsewhere)."
+     },
+     {
+      "title": "Second Life Maps",
+      "url": "https://maps.secondlife.com",
+      "source": "maps.secondlife.com",
+      "desc": "Web map of the grid: practice place names and directions."
+     }
+    ]
+   },
+   {
+    "category": "Community Reading",
+    "items": [
+     {
+      "title": "Modem World",
+      "url": "https://modemworld.me/",
+      "source": "modemworld.me",
+      "desc": "Community blog with viewer news, user group summaries, region reviews and tutorials."
+     }
+    ]
+   },
+   {
+    "category": "Dictionaries And Translation",
+    "items": [
+     {
+      "title": "Wiktionary (English)",
+      "url": "https://en.wiktionary.org/",
+      "source": "en.wiktionary.org",
+      "desc": "Free dictionary with definitions, examples and word origins."
+     },
+     {
+      "title": "Linguee",
+      "url": "https://www.linguee.com/",
+      "source": "linguee.com",
+      "desc": "Dictionary with real example sentences from translated texts."
+     },
+     {
+      "title": "DeepL Translator",
+      "url": "https://www.deepl.com/",
+      "source": "deepl.com",
+      "desc": "Machine translation. Use it to check ideas, not to replace your own writing."
+     },
+     {
+      "title": "LEO",
+      "url": "https://dict.leo.org/",
+      "source": "dict.leo.org",
+      "desc": "German-English dictionary with forum and inflection tables."
+     }
+    ]
+   },
+   {
+    "category": "Practice And Vocabulary",
+    "items": [
+     {
+      "title": "Quizlet",
+      "url": "https://quizlet.com/",
+      "source": "quizlet.com",
+      "desc": "Flashcard sets and practice modes for Second Life vocabulary."
+     },
+     {
+      "title": "Gimkit",
+      "url": "https://www.gimkit.com/",
+      "source": "gimkit.com",
+      "desc": "Quiz games for quick vocabulary practice."
+     }
+    ]
+   },
+   {
+    "category": "Listening And Pronunciation",
+    "items": [
+     {
+      "title": "Forvo",
+      "url": "https://forvo.com/",
+      "source": "forvo.com",
+      "desc": "Recordings of how native speakers pronounce words and names."
+     },
+     {
+      "title": "YouGlish",
+      "url": "https://youglish.com/",
+      "source": "youglish.com",
+      "desc": "Hear a word or phrase in real YouTube videos."
+     }
+    ]
+   }
+  ],
+  "de": [
+   {
+    "category": "Offizielle Second-Life-Seiten",
+    "items": [
+     {
+      "title": "Second Life (Startseite)",
+      "url": "https://secondlife.com/",
+      "source": "secondlife.com",
+      "desc": "Die offizielle Seite: anmelden, Viewer laden und zu allen Portalen weitergehen."
+     },
+     {
+      "title": "Destination Guide",
+      "url": "https://secondlife.com/destinations",
+      "source": "secondlife.com",
+      "desc": "Offizielle Liste von Orten nach Kategorien. Gut für kurze englische Ortsbeschreibungen."
+     },
+     {
+      "title": "Marketplace",
+      "url": "https://marketplace.secondlife.com/",
+      "source": "marketplace.secondlife.com",
+      "desc": "Produktseiten, Preise in L$ und Bewertungen: Einkaufs-Englisch aus der Praxis."
+     },
+     {
+      "title": "Community-Plattform",
+      "url": "https://community.secondlife.com/",
+      "source": "community.secondlife.com",
+      "desc": "Foren, Blogs und Knowledge Base an einem Ort."
+     },
+     {
+      "title": "Knowledge Base (Englisch)",
+      "url": "https://community.secondlife.com/knowledgebase/english/",
+      "source": "community.secondlife.com",
+      "desc": "Hilfeartikel Schritt für Schritt: gut für Anleitungen und Fachbegriffe."
+     },
+     {
+      "title": "Offizieller Blog",
+      "url": "https://blog.secondlife.com",
+      "source": "blog.secondlife.com",
+      "desc": "Neuigkeiten, Events und vorgestellte Orte für Residents."
+     },
+     {
+      "title": "Second Life Wiki",
+      "url": "https://wiki.secondlife.com/wiki/Help:Contents",
+      "source": "wiki.secondlife.com",
+      "desc": "Kategorien des Hilfeportals und technische Dokumentation."
+     },
+     {
+      "title": "Second Life Glossar",
+      "url": "https://wiki.secondlife.com/wiki/Glossary",
+      "source": "wiki.secondlife.com",
+      "desc": "Erklärt SL-Fachsprache (älterer Stand, neuere Begriffe bitte anderswo prüfen)."
+     },
+     {
+      "title": "Second Life Karten",
+      "url": "https://maps.secondlife.com",
+      "source": "maps.secondlife.com",
+      "desc": "Weltkarte im Browser: Ortsnamen und Wegbeschreibungen üben."
+     }
+    ]
+   },
+   {
+    "category": "Lesen in der Community",
+    "items": [
+     {
+      "title": "Modem World",
+      "url": "https://modemworld.me/",
+      "source": "modemworld.me",
+      "desc": "Community-Blog mit Viewer-News, Gruppentreffen, Region-Besuchen und Tutorials."
+     }
+    ]
+   },
+   {
+    "category": "Wörterbücher und Übersetzung",
+    "items": [
+     {
+      "title": "Wiktionary (Englisch)",
+      "url": "https://en.wiktionary.org/",
+      "source": "en.wiktionary.org",
+      "desc": "Freies Wörterbuch mit Definitionen, Beispielen und Wortherkunft."
+     },
+     {
+      "title": "Linguee",
+      "url": "https://www.linguee.com/",
+      "source": "linguee.com",
+      "desc": "Wörterbuch mit echten Beispielsätzen aus übersetzten Texten."
+     },
+     {
+      "title": "DeepL Übersetzer",
+      "url": "https://www.deepl.com/",
+      "source": "deepl.com",
+      "desc": "Maschinelle Übersetzung. Zum Prüfen von Ideen nutzen, nicht als Ersatz für eigenes Schreiben."
+     },
+     {
+      "title": "LEO",
+      "url": "https://dict.leo.org/",
+      "source": "dict.leo.org",
+      "desc": "Deutsch-Englisch-Wörterbuch mit Forum und Beugungstabellen."
+     }
+    ]
+   },
+   {
+    "category": "Üben und Vokabeln",
+    "items": [
+     {
+      "title": "Quizlet",
+      "url": "https://quizlet.com/",
+      "source": "quizlet.com",
+      "desc": "Lernkarten und Übungsmodi für Second-Life-Vokabeln."
+     },
+     {
+      "title": "Gimkit",
+      "url": "https://www.gimkit.com/",
+      "source": "gimkit.com",
+      "desc": "Quizspiele für schnelles Vokabeltraining."
+     }
+    ]
+   },
+   {
+    "category": "Hören und Aussprache",
+    "items": [
+     {
+      "title": "Forvo",
+      "url": "https://forvo.com/",
+      "source": "forvo.com",
+      "desc": "Aufnahmen, wie Muttersprachler Wörter und Namen aussprechen."
+     },
+     {
+      "title": "YouGlish",
+      "url": "https://youglish.com/",
+      "source": "youglish.com",
+      "desc": "Ein Wort oder eine Wendung in echten YouTube-Videos hören."
+     }
+    ]
+   }
+  ]
+ },
+ "tips": {
+  "en": [
+   "Log in for 15 minutes a day instead of two hours once a week. Short, regular contact builds vocabulary faster.",
+   "Read local chat out loud in your head, then type a reply in a full sentence before you shorten it to chat style.",
+   "Keep a small list of new words from places you visit: the name of the place, three useful nouns and one phrase.",
+   "Switch the viewer language to English for a week. You already know where the buttons are, so the labels teach you words.",
+   "Visit the Destination Guide, pick one place per day and write two sentences about it: what you saw and what you did.",
+   "Join one English-speaking group and read the group chat before you write. Copy useful phrases you see more than once.",
+   "Use voice only when you feel ready. Start with text, then listen to voice chats at an event before you join in.",
+   "Tick topics in the Themenpool when you have worked on them enough. You can untick them any time."
+  ],
+  "de": [
+   "Lieber täglich 15 Minuten einloggen als einmal pro Woche zwei Stunden. Kurzer, regelmäßiger Kontakt bringt Wortschatz schneller.",
+   "Lies den lokalen Chat im Kopf laut mit und tippe deine Antwort erst als ganzen Satz, bevor du sie auf Chat-Stil kürzt.",
+   "Führe eine kleine Liste mit neuen Wörtern von besuchten Orten: Name des Ortes, drei nützliche Nomen und eine Wendung.",
+   "Stelle den Viewer eine Woche lang auf Englisch. Du kennst die Buttons schon, also bringen dir die Beschriftungen neue Wörter bei.",
+   "Öffne den Destination Guide, wähle täglich einen Ort und schreibe zwei Sätze dazu: was du gesehen und was du getan hast.",
+   "Tritt einer englischsprachigen Gruppe bei und lies den Gruppenchat, bevor du schreibst. Kopiere nützliche Wendungen, die öfter vorkommen.",
+   "Nutze Voice erst, wenn du dich bereit fühlst. Beginne mit Text und höre bei einem Event zuerst nur zu.",
+   "Hake Themen im Themenpool ab, wenn du sie genug bearbeitet hast. Du kannst die Haken jederzeit wieder entfernen."
+  ]
+ }
+}

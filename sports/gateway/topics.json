@@ -1,0 +1,1015 @@
+{
+ "meta": {
+  "titles": {
+   "TB1": "Starting In Sport",
+   "TB2": "Sports And Disciplines",
+   "TB3": "Body, Fitness And Training Basics",
+   "TB4": "Training And Coaching",
+   "TB5": "Gym And Fitness Customer Service",
+   "TB6": "Competition And Events",
+   "TB7": "Injury Prevention And First Aid",
+   "TB8": "Sports Management And Business",
+   "ENG": "Workplace English In Sport",
+   "SUP": "Supplement: Trends In Sport"
+  },
+  "titlesUI": {
+   "TB1": "Einstieg in den Sport",
+   "TB2": "Sportarten und Disziplinen",
+   "TB3": "Körper, Fitness und Trainingsgrundlagen",
+   "TB4": "Training und Betreuung",
+   "TB5": "Fitnessstudio und Kundenservice",
+   "TB6": "Wettkampf und Veranstaltungen",
+   "TB7": "Verletzungsvorbeugung und Erste Hilfe",
+   "TB8": "Sportmanagement und Wirtschaft",
+   "ENG": "Arbeitsenglisch im Sport",
+   "SUP": "Ergänzung: Trends im Sport"
+  },
+  "groups": [
+   {
+    "id": "TB1",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB2",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB3",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB4",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB5",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB6",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB7",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "TB8",
+    "path": "ALL",
+    "track": "core",
+    "note": ""
+   },
+   {
+    "id": "ENG",
+    "path": "ALL",
+    "track": "extra",
+    "note": ""
+   },
+   {
+    "id": "SUP",
+    "path": "ALL",
+    "track": "extra",
+    "note": ""
+   }
+  ],
+  "pathLabels": {
+   "ALL": "Alle"
+  },
+  "pathBadges": {},
+  "subgroups": {
+   "core": "Kernthemen",
+   "extra": "Zusatzthemen"
+  },
+  "pres": {
+   "TB1": [],
+   "TB2": [],
+   "TB3": [],
+   "TB4": [],
+   "TB5": [],
+   "TB6": [],
+   "TB7": [],
+   "TB8": [],
+   "ENG": [],
+   "SUP": []
+  },
+  "prompts": [
+   {
+    "label": "Dialogue Prompt",
+    "links": [
+     {
+      "t": "A1-A2",
+      "u": ""
+     },
+     {
+      "t": "B1-B2",
+      "u": ""
+     },
+     {
+      "t": "C1-C2",
+      "u": ""
+     }
+    ]
+   },
+   {
+    "label": "Mini-Lesson Prompt",
+    "links": [
+     {
+      "t": "A1-A2",
+      "u": ""
+     },
+     {
+      "t": "B1-B2",
+      "u": ""
+     },
+     {
+      "t": "C1-C2",
+      "u": ""
+     }
+    ]
+   },
+   {
+    "label": "Conversation Questions Prompt",
+    "links": [
+     {
+      "t": "A1-A2",
+      "u": ""
+     },
+     {
+      "t": "B1-B2",
+      "u": ""
+     },
+     {
+      "t": "C1-C2",
+      "u": ""
+     }
+    ]
+   },
+   {
+    "label": "Vocabulary Prompt",
+    "links": [
+     {
+      "t": "A1-A2",
+      "u": ""
+     },
+     {
+      "t": "B1-B2",
+      "u": ""
+     },
+     {
+      "t": "C1-C2",
+      "u": ""
+     }
+    ]
+   }
+  ],
+  "curriculumSources": [
+   {
+    "title": "Rahmenlehrplan Sport- und Fitnesskaufmann/-frau und Sportfachmann/-frau",
+    "issuer": "KMK, Beschluss vom 14.06.2007",
+    "url": "https://hubbs.schule/sites/default/files/SportFitnesskaufmann07-06-14.pdf",
+    "year": "2007",
+    "type": "official"
+   },
+   {
+    "title": "Lehrplan Sport- und Fitnesskaufleute, Sportfachleute (Berufskolleg NRW)",
+    "issuer": "Ministerium für Schule und Bildung NRW",
+    "url": "https://www.berufsbildung.nrw.de/cms/upload/_lehrplaene/a/sportwirtschaft.pdf",
+    "year": "2007",
+    "type": "official"
+   }
+  ],
+  "updated": "2026-11-23"
+ },
+ "topics": [
+  {
+   "n": 1,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Sports Professions And Job Roles",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Training Contract And Workplace Rights",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Clubs, Gyms And Sports Facilities",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Introducing Yourself In A Sports Setting",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Dress, Equipment And Hygiene",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB1",
+   "s": "core",
+   "t": "Safety Rules In Sport",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Team Sports",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Individual Sports",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Water And Winter Sports",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Athletics And Gymnastics",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Combat Sports",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Outdoor And Adventure Sports",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Rules, Fouls And Scoring",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 8,
+   "lf": "TB2",
+   "s": "core",
+   "t": "Referees And Officials",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Muscles And Body Systems",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Endurance, Strength And Flexibility",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Warm-Up And Cool-Down",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Training Principles",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Heart Rate And Intensity",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Nutrition For Sport",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB3",
+   "s": "core",
+   "t": "Rest And Recovery",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Planning A Training Session",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Explaining Exercises",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Giving Feedback And Motivation",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Training Plans For Different Levels",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Working With Groups",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Coaching Young Athletes",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB4",
+   "s": "core",
+   "t": "Fitness Tests",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Welcoming Members",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Memberships And Prices",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Guided Tours Of A Gym",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Machines And Free Weights",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Group Classes",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Handling Complaints",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Cancellations And Contracts",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 8,
+   "lf": "TB5",
+   "s": "core",
+   "t": "Sales Conversations",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Preparing For A Competition",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Registrations And Results",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Organising A Tournament",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Volunteers And Helpers",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Sponsors And Marketing",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Commenting On A Match",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB6",
+   "s": "core",
+   "t": "Awards And Ceremonies",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB7",
+   "s": "core",
+   "t": "Common Sports Injuries",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB7",
+   "s": "core",
+   "t": "First Aid On The Field",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB7",
+   "s": "core",
+   "t": "Stretching And Taping",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB7",
+   "s": "core",
+   "t": "Safe Equipment",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB7",
+   "s": "core",
+   "t": "Concussion And Heat Safety",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB7",
+   "s": "core",
+   "t": "Returning After Injury",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Costs, Budgets And Funding",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Membership Administration",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Facility Management",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Marketing For Clubs And Gyms",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Insurance And Law",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Key Figures",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "TB8",
+   "s": "core",
+   "t": "Digital Tools In Sport",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Giving Short Commands During Training",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Phone Calls With Members",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Emails To Teams And Clubs",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Helping International Guests",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Briefing A Team",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 6,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Reporting An Injury",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 7,
+   "lf": "ENG",
+   "s": "extra",
+   "t": "Social Media Posts For A Club",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 1,
+   "lf": "SUP",
+   "s": "extra",
+   "t": "Wearables And Data",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 2,
+   "lf": "SUP",
+   "s": "extra",
+   "t": "Esports And Fitness",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 3,
+   "lf": "SUP",
+   "s": "extra",
+   "t": "Para Sports And Inclusion",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 4,
+   "lf": "SUP",
+   "s": "extra",
+   "t": "Sustainability In Sport",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  },
+  {
+   "n": 5,
+   "lf": "SUP",
+   "s": "extra",
+   "t": "Sports Psychology",
+   "f": "",
+   "k": "",
+   "m": "",
+   "q": "",
+   "g": "",
+   "r": ""
+  }
+ ]
+}
