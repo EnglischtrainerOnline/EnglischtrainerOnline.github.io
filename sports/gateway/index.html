@@ -255,25 +255,172 @@ noscript .wrap{padding:30px 20px}
   .side a:hover img{transform:none}
 }
 </style>
+<style>
+/* Menüleiste wie im IT English Gateway */
+.gnav { position: sticky; top: 0; z-index: 50; background: rgba(7,13,20,.9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.gnav .in { position: relative; max-width: 1120px; margin: 0 auto; padding: 6px 24px; min-height: 56px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 18px; }
+.gnav .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; white-space: nowrap; padding: 8px 0; }
+.gnav .brand span { color: var(--accent); font-weight: 300; }
+.gnav ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 0 auto; padding: 0; }
+.gnav .nl, .gnav summary { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid transparent; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .9rem; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s, border-color .2s; }
+.gnav summary::-webkit-details-marker { display: none; }
+.gnav summary svg { width: 14px; height: 14px; transition: transform .2s; }
+.gnav details[open] summary svg { transform: rotate(180deg); }
+.gnav .nl:hover, .gnav summary:hover, .gnav details[open] summary { color: var(--text); border-color: var(--line); }
+.gnav .nl[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--ink); font-weight: 600; }
+.gnav .nl:focus-visible, .gnav summary:focus-visible, .gnav .brand:focus-visible, .gnav .menu a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.gnav details { position: relative; }
+.gnav .menu { position: absolute; top: calc(100% + 6px); left: 0; min-width: 230px; padding: 6px; background: var(--surface); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+.gnav .menu.r { left: auto; right: 0; }
+.gnav .menu a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 10px; color: var(--text); text-decoration: none; font-size: .92rem; }
+.gnav .menu a:hover { background: rgba(255,255,255,.08); }
+.gnav .menu a.ov { color: var(--accent); font-weight: 600; border-bottom: 1px solid var(--line); border-radius: 10px 10px 0 0; margin-bottom: 4px; }
+.gnav .kurs { margin-left: 0; padding-left: 14px; border-left: 1px solid var(--line); }
+@media (max-width: 720px) {
+  .gnav .in { padding: 4px 16px; }
+  .gnav ul { margin-left: 0; width: 100%; }
+  .gnav details { position: static; }
+  .gnav .menu, .gnav .menu.r { left: 16px; right: 16px; min-width: 0; }
+  .gnav .kurs { margin-left: 0; padding-left: 0; border-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .gnav .nl, .gnav summary, .gnav summary svg { transition: none; } }
+.gnav{--accent:#E20AE6;--ink:#220623;--surface:#201221;--line:#3F2640;--text:#F2E8F3;--muted:#B794B8;--lt-accent:#E20AE6;--lt-ink:#220623;--lt-surface:#201221;--lt-surface2:#2D1A2D;--lt-line:#3F2640;--lt-text:#F2E8F3;--lt-muted:#B794B8}
+.gnav .in{position:relative}
+.gnav .nlwrap{display:flex;align-items:center;border-radius:999px;border:1px solid var(--lt-line)}
+.gnav .nlwrap.on{border-color:var(--lt-accent);background:var(--lt-accent)}
+.gnav .nlwrap a.nl{padding-right:4px;border:0}
+.gnav .nl-caret{display:flex;align-items:center;justify-content:center;width:32px;min-height:44px;padding:0 8px 0 0;background:none;border:0;border-radius:0 999px 999px 0;color:var(--lt-muted);cursor:pointer}
+.gnav .nl-caret svg{width:14px;height:14px;transition:transform .15s}
+.gnav .nl-caret[aria-expanded=true] svg{transform:rotate(180deg)}
+.gnav .nlwrap:hover .nl-caret,.gnav .nlwrap:hover a.nl{color:var(--lt-text)}
+.gnav .nlwrap.on a.nl,.gnav .nlwrap.on .nl-caret{color:var(--lt-ink);font-weight:600}
+.gnav .submenu{position:absolute;z-index:60;min-width:230px;padding:6px;background:var(--lt-surface);border:1px solid var(--lt-accent);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.gnav .submenu[hidden]{display:none}
+.gnav .submenu a.sl{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;color:var(--lt-text);font-weight:500;font-size:14.5px;white-space:nowrap;text-decoration:none}
+.gnav .submenu a.sl:hover{background:var(--lt-surface2);color:var(--lt-accent)}
+.gnav .submenu a.sl[aria-current=page]{background:var(--lt-accent);color:var(--lt-ink);font-weight:600}
+@media (prefers-reduced-motion:reduce){.gnav .nl-caret svg{transition:none}}
+.gnav .gameTab{position:relative;align-self:flex-start;flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:68px;margin:-6px 0 0 -4px;padding:0;box-sizing:border-box;border:1.5px solid var(--lt-accent);border-top:0;border-radius:0 0 23px 23px;background:var(--lt-surface);color:var(--lt-accent);cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.45),0 0 14px rgba(226,10,230,.22);transition:background .2s,color .2s,height .15s}
+.gnav .gameTab svg{width:24px;height:24px;margin-top:10px}
+.gnav .gameTab:hover,.gnav .gameTab[aria-expanded=true]{background:var(--lt-accent);color:var(--lt-ink)}
+.gnav .gameTab:hover{height:72px}
+.gnav .gameTab:focus-visible{outline:2px solid var(--lt-text);outline-offset:3px}
+@media (max-width:720px){.gnav .gameTab{position:absolute;right:16px;top:0;margin:0;height:60px}.gnav .gameTab:hover{height:62px}.gnav .brand{padding-right:64px}}
+@media (prefers-reduced-motion:reduce){.gnav .gameTab{transition:none}}
+@media print{.gnav .gameTab{display:none!important}}
+.gnav ul{flex-wrap:nowrap;gap:0;background:var(--lt-surface);border:1px solid var(--lt-line);border-radius:999px;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.gnav ul>li{display:flex;align-items:stretch;flex:none}
+.gnav ul>li+li,.gnav ul>li.kurs{margin:0;padding:0;border-left:1px solid var(--lt-line)}
+.gnav ul>li>details{display:flex}
+.gnav ul>li>.nl,.gnav ul>li>details>summary,.gnav .nlwrap{border:0;border-radius:0}
+.gnav ul>li>.nl,.gnav ul>li>details>summary{padding:0 18px}
+.gnav .nlwrap a.nl{padding:0 2px 0 18px}
+.gnav ul>li:first-child>.nl{border-radius:999px 0 0 999px}
+.gnav ul>li:last-child>.nl{border-radius:0 999px 999px 0}
+.gnav ul>li>.nl:hover,.gnav ul>li>details>summary:hover,.gnav ul>li>details[open]>summary,.gnav .nlwrap:hover{background:var(--lt-surface2);color:var(--lt-text)}
+.gnav ul>li>.nl[aria-current=page],.gnav ul>li>.nl[aria-current=page]:hover,.gnav .nlwrap.on,.gnav .nlwrap.on:hover{background:var(--lt-accent);color:var(--lt-ink)}
+.gnav .nlwrap a.nl:hover{background:none}
+@media (max-width:720px){.gnav ul{overflow-x:auto;scrollbar-width:none}}
+@media (max-width:720px){.gnav ul>li>.nl,.gnav ul>li>details>summary{padding:0 9px;font-size:.82rem}.gnav .nlwrap a.nl{padding:0 0 0 9px;font-size:.82rem}.gnav .nl-caret{width:24px;padding:0 6px 0 0}.gnav summary{gap:3px}}
+.gnav ul>li.kurs>details>summary{background:#2f353d;color:var(--lt-text)}
+.gnav ul>li.kurs>details>summary:hover,.gnav ul>li.kurs>details[open]>summary{background:#3d444e;color:var(--lt-text)}
+.gnav a{text-decoration:none}.gnav .kurs.on summary{background:var(--lt-accent)!important;color:var(--lt-ink)!important}
+</style>
+<script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#E20AE6"></script>
 <script src="gwlook-sub.js" data-part="gw"></script>
 </head>
 <body>
 
-<nav class="site" aria-label="Hauptmenü">
-  <div class="wrap">
-    <a class="brand" href="https://englischtraineronline.github.io/sports/" target="_top" title="Zur Titelseite">Sports English <span>Learning Gateway</span></a>
-
-    <div class="menu" id="menu">
-      <a href="#start" data-r="start">Startseite</a>
-      <a href="#kurs" data-r="kurs">Aktueller Kurs</a>
-      <a href="#aufgaben" data-r="aufgaben">Aufgaben</a>
-      <a href="#grammatik" data-r="grammatik">Grammatik</a>
-      <a href="#lerntools" data-r="lerntools">Lerntools</a>
-      <a href="#pool" data-r="pool">Themenpool</a>
-      <a href="#notizen" data-r="notizen">Unterrichtsnotizen</a>
-    </div>
+<nav class="gnav" aria-label="Hauptnavigation"><div class="in">
+  <a class="brand" href="https://englischtraineronline.github.io/sports/" target="_top" aria-label="Sports English Learning Gateway, Startseite">Sports English <span>Learning Gateway</span></a>
+  <ul>
+    <li><a class="nl" href="https://englischtraineronline.github.io/sports/" target="_top">Startseite</a></li>
+    <li class="kurs"><details><summary>Kursinfos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu">
+      <a class="ov" href="https://englischtraineronline.github.io/sports/gateway/#kurs" target="_top">Kursinfos: Übersicht</a>
+      <a href="https://englischtraineronline.github.io/itenglish/gateway/#durchsagen" target="_top">Durchsagen</a>
+      <a href="https://englischtraineronline.github.io/itenglish/gateway/#willkommen" target="_top">Willkommen</a>
+      <a href="https://englischtraineronline.github.io/sports/gateway/#aufgaben" target="_top">Gruppenaufgaben</a>
+      <a href="https://englischtraineronline.github.io/itenglish/gateway/#selbstlernen" target="_top">Selbstlernaufgaben</a>
+      <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+      <a href="https://englischtraineronline.github.io/itenglish/gateway/#praesentationen" target="_top">Folien</a>
+      <a href="https://englischtraineronline.github.io/sports/gateway/#notizen" target="_top">Notizen</a>
+      <a href="https://englischtraineronline.github.io/itenglish/gateway/#zusammenfassungen" target="_top">Zusammenfassungen</a>
+    </div></details></li>
+    <li><div class="nlwrap"><a class="nl" href="https://englischtraineronline.github.io/sports/gateway/#lerntools" target="_top">Lerntools</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subTools" aria-label="Untermenü von Lerntools öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><div class="nlwrap" data-routes="computergeschichte,gaming,tutorials"><a class="nl" href="https://englischtraineronline.github.io/itenglish/gateway/#prompts" target="_top">Prompts</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subKI" aria-label="Untermenü von Prompts öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><div class="nlwrap"><a class="nl" href="https://englischtraineronline.github.io/itenglish/gateway/#sprache" target="_top">Sprache</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subSprache" aria-label="Untermenü von Sprache öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><a class="nl" href="https://englischtraineronline.github.io/sports/gateway/#pool" target="_top">Themenpool</a></li>
+  </ul>
+  <button type="button" class="gameTab" aria-expanded="false" aria-haspopup="true" aria-controls="subEdu" aria-label="Edutainment: Chill Zone, Cinema, Quiz Zone, Tech Arcade und Virtlantis" title="Edutainment: Chill Zone, Cinema, Quiz Zone, Tech Arcade &amp; Virtlantis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 11a2.5 2.5 0 0 1 .3-4.98A3 3 0 0 1 12 4a3 3 0 0 1 6 1.6 2.5 2.5 0 0 1 .5 5.4"/><path d="M4.5 11h15l-1.6 10H6.1z"/><path d="M9.5 11.5l.6 9M14.5 11.5l-.6 9"/></svg></button>
+<div class="submenu" id="subEdu" aria-label="Edutainment" role="menu" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#chillzone" target="_top">Chill Zone</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#edutainment" target="_top">Cinema</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#quizzone" target="_top">Quiz Zone</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/tech-arcade/" target="_top">Tech Arcade</a>
+        <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#virtual-world" target="_top">Virtlantis</a>
   </div>
-</nav>
+<div class="submenu" id="subSprache" data-grouped="1" role="menu" aria-label="Sprache" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#einstufung" target="_top">Einstufungstest</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#lernpfad" target="_top">Lernpfad</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#lerntipps" target="_top">Lerntipps</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/sports/gateway/#grammatik" target="_top">Grammatik</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#fehler" target="_top">Häufige Fehler</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#phrasal" target="_top">Phrasal Verbs</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#phrasen" target="_top">Phrase Bank</a>
+<a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#satzbau" target="_top">Sentence Circuit</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#tensetrainer" target="_top">Tense Trainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#linking" target="_top">Verbindungswörter</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#techclouds" target="_top">Tech Term Clouds</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#tipptrainer" target="_top">Tipptrainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#vocabviz" target="_top">Vocab Visualizer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#lexicon" target="_top">Vokabeltrainer</a>
+  </div>
+<div class="submenu" id="subKI" data-grouped="1" role="menu" aria-label="Prompts" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#prompts" target="_top">Prompts: Übersicht</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#computergeschichte" target="_top">Computergeschichte-Prompts</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#gaming" target="_top">Gaming-Prompts</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#tutorials" target="_top">Tutorial-Prompts</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#trainerprompts" target="_top">Trainer-Prompts</a>
+  </div>
+<div class="submenu" id="subTools" data-grouped="1" role="menu" aria-label="Lerntools" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#email" target="_top">E-Mail-Trainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/live-captioner/" target="_top">Live-Captioner</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#praesentieren" target="_top">Präsentieren</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#pruefung" target="_top">Prüfungstrainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#recherche" target="_top">Recherche</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/tech-news/" target="_top">Tech News</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#arbeitsblatt" target="_top">Arbeitsblatt-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#mindmap" target="_top">Mindmap-Generator</a>
+    <a class="sl" role="menuitem" href="https://claude.ai/artifact/BZhck6PqPRXEBiGz74rZHp" target="_top">Prompt-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/roadmap-generator/" target="_top">Roadmap-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/spickzettel-generator/" target="_top">Spickzettel-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/gateway/#tests" target="_top">Test-Generator</a>
+  </div>
+</div></nav>
+<script>
+/* Lerntools-Menü: identisch zum Themenpool */
+["subTools","subEdu","subSprache","subKI"].forEach(function(sid){
+  var m=document.getElementById(sid), c=document.querySelector('.gnav [aria-controls="'+sid+'"]'), g=c&&(c.closest(".nlwrap")||c), host=m&&m.parentNode; if(!g||!c||!m) return;
+  var t=null;
+  function place(){ var r=g.getBoundingClientRect(), h=host.getBoundingClientRect(), w=m.offsetWidth||230, W=document.documentElement.clientWidth; var left=Math.max(8,Math.min(r.left,W-w-8)); m.style.top=(r.bottom-h.top+6)+"px"; m.style.left=(left-h.left)+"px"; }
+  function open(){ clearTimeout(t); document.querySelectorAll(".gnav details[open]").forEach(function(d){ d.removeAttribute("open"); }); document.querySelectorAll(".gnav .submenu").forEach(function(o){ if(o!==m) o.hidden=true; }); document.querySelectorAll(".gnav .nl-caret,.gnav .gameTab").forEach(function(o){ if(o!==c) o.setAttribute("aria-expanded","false"); }); m.hidden=false; place(); c.setAttribute("aria-expanded","true"); }
+  function close(){ clearTimeout(t); m.hidden=true; c.setAttribute("aria-expanded","false"); }
+  /* Popcorn-Symbol: Klick bei offenem Menü öffnet die Chill Zone (Touch: 1. Tippen = Menü, 2. Tippen = Chill Zone) */
+  var was=null, home=sid==="subEdu"&&m.querySelector('a[href$="chillzone"]');
+  c.addEventListener("pointerdown",function(e){ was=e.pointerType==="mouse"||!m.hidden; });
+  c.addEventListener("click",function(e){ e.preventDefault(); var go=was===null?!m.hidden:was; was=null; if(home){ if(go){ home.click(); close(); } else open(); return; } if(m.hidden) open(); else close(); });
+  if(window.matchMedia&&window.matchMedia("(hover:hover)").matches){ [g,m].forEach(function(el){ el.addEventListener("mouseenter",open); el.addEventListener("mouseleave",function(){ t=setTimeout(close,180); }); }); }
+  document.addEventListener("click",function(e){ if(!m.hidden&&!g.contains(e.target)&&!m.contains(e.target)) close(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!m.hidden){ close(); c.focus(); } });
+  document.querySelectorAll(".gnav details").forEach(function(d){ d.addEventListener("toggle",function(){ if(d.open&&!m.hidden) close(); }); });
+  window.addEventListener("resize",function(){ if(!m.hidden) place(); });
+});
+</script>
 
 <noscript><div class="wrap"><p class="empty">Dieses Lernportal braucht JavaScript. Bitte aktiviere es in deinem Browser.</p></div></noscript>
 
@@ -1124,6 +1271,14 @@ fetch("topics.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Erro
 });
 fetch("lerntools.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){LT=j;renderTools()}).catch(function(){LTfail=true;renderTools()});
 })();
+</script>
+<script>
+/* aktuelle Seite in der Menüleiste markieren */
+(function(){ function f(){ var h=location.hash.slice(1)||"start",N=document.querySelector("nav.gnav"); if(!N) return;
+  [].forEach.call(N.querySelectorAll("a[href]"),function(a){ var u=a.getAttribute("href"),k=u.indexOf(location.pathname)>0&&u.split("#")[1]===h||h==="start"&&a.matches(".nl")&&a.textContent.trim()==="Startseite"&&false; if(k) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  [].forEach.call(N.querySelectorAll(".nlwrap"),function(w){ var c=w.querySelector("[aria-controls]"),m=c&&document.getElementById(c.getAttribute("aria-controls")); w.classList.toggle("on",!!(w.querySelector("[aria-current]")||m&&m.querySelector("[aria-current]"))); });
+  var K=N.querySelector(".kurs"); if(K) K.classList.toggle("on",!!K.querySelector(".menu [aria-current]")); }
+  window.addEventListener("hashchange",f); f(); })();
 </script>
 <script src="lesson-timer.js"></script>
 </body>
