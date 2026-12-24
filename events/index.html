@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Events and Trade Fairs English Learning Gateway</title>
+<meta name="claude:search" content="Start page of the Events and Trade Fairs English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23130C12'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23F7A2EF'%3EEF%3C/text%3E%3C/svg%3E">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+@font-face{font-family:'Outfit';font-style:normal;font-weight:300 500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+
+/* Same two-column cover as the IT English Gateway, in this gateway's own palette. */
+:root {
+  --bg: #130C12; --surface: #20141E; --line: #3D293B; --accent: #F7A2EF; --accent-rgb: 247,162,239;
+  --text: #F2E9F1; --muted: #B498B2; --soft: #D4C0D2; --ink: #20091E; --card1: #2B1C2A; --card2: #130C12;
+  --display: "Outfit", "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+body { min-height: 100%; background: var(--bg); color: var(--text); font-family: var(--display); line-height: 1.55; -webkit-font-smoothing: antialiased; position: relative; overflow-x: hidden; }
+body::before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 55% 50% at 78% 38%, rgba(var(--accent-rgb),.16), transparent 70%),
+    radial-gradient(circle, rgba(var(--accent-rgb),.22) 1px, transparent 1.4px) 0 0 / 30px 30px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%);
+  pointer-events: none;
+}
+.page { position: relative; max-width: 1120px; margin: 0 auto; padding-block: 24px 40px; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-family: var(--mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.bar b { color: var(--text); font-weight: 500; }
+.bar a.site { color: inherit; text-decoration: none; text-transform: none; letter-spacing: .04em; }
+.bar a.site:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.bar a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 3px; }
+.bar a.li { display: inline-flex; vertical-align: -4px; margin-left: 12px; color: var(--accent); text-decoration: none; }
+.bar a.li:hover { color: var(--text); }
+.bar a.li svg, .bar .ico svg { width: 18px; height: 18px; flex: none; }
+.bar .ico { display: inline-flex; vertical-align: -4px; margin-right: 8px; color: var(--accent); letter-spacing: 0; }
+.hero { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+h1 { margin-top: 14px; text-wrap: balance; font-weight: 800; font-size: clamp(2.4rem, 5.6vw, 4.4rem); line-height: 1.02; letter-spacing: -.02em; }
+h1 span { display: block; font-weight: 300; color: var(--accent); letter-spacing: -.01em; }
+.lede { margin-top: 24px; max-width: 30em; text-wrap: pretty; font-size: 1.08rem; color: var(--muted); }
+.lede strong { color: var(--text); font-weight: 600; }
+.enter { margin-top: 36px; display: inline-flex; align-items: center; gap: 14px; padding: 16px 30px; border-radius: 999px; border: 1.5px solid var(--accent); background: rgba(var(--accent-rgb),.10); color: var(--text); text-decoration: none; font-weight: 600; font-size: 1rem; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 0 32px rgba(var(--accent-rgb),.2); transition: background .2s, color .2s, box-shadow .2s; }
+.enter svg { width: 20px; height: 20px; transition: transform .2s; }
+.enter:hover { background: var(--accent); color: var(--ink); box-shadow: 0 0 44px rgba(var(--accent-rgb),.45); }
+.enter:hover svg { transform: translateX(4px); }
+.enter:focus-visible { outline: 3px solid var(--text); outline-offset: 4px; }
+.pic { position: relative; margin: 0; border-radius: 50%; overflow: hidden; border: 1px solid rgba(var(--accent-rgb),.55); box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 50px rgba(var(--accent-rgb),.16); background: var(--surface); max-width: 100%; aspect-ratio: 1 / 1; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); }
+footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); text-align: center; font-size: .78rem; color: var(--muted); }
+footer b { color: var(--text); font-weight: 600; }
+footer p { max-width: 60em; margin: 0 auto; line-height: 1.65; }
+footer a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+footer a:hover { color: var(--text); }
+.clouds { margin-top: 64px; }
+.cloud-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 24px; }
+.cloud-wrap { display: block; color: inherit; text-decoration: none; transition: transform .2s, filter .2s; filter: drop-shadow(0 0 1px var(--accent)) drop-shadow(0 0 1px var(--accent)) drop-shadow(0 0 18px rgba(var(--accent-rgb),.2)); }
+.cloud-wrap:hover, .cloud-wrap:focus-visible { transform: translateY(-4px); filter: drop-shadow(0 0 1.5px var(--text)) drop-shadow(0 0 1.5px var(--accent)) drop-shadow(0 0 26px rgba(var(--accent-rgb),.42)); outline: none; }
+.cloud-card { clip-path: url(#cloudShape); background: linear-gradient(180deg, var(--card1) 0%, var(--card2) 100%); padding: 5.6rem 17% 3.2rem; min-height: 20rem; display: flex; flex-direction: column; justify-content: center; gap: 12px; text-align: center; }
+.cloud-card header { display: flex; flex-direction: column; gap: 2px; }
+.tag { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.cloud-card h3 { font-size: .9rem; font-weight: 600; line-height: 1.3; }
+.cloud { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 12px; line-height: 1.25; }
+.cloud span { white-space: nowrap; color: var(--muted); }
+.cloud .w1 { font-size: .8rem; font-weight: 400; }
+.cloud .w2 { font-size: .9rem; font-weight: 500; color: var(--soft); }
+.cloud .w3 { font-size: 1.02rem; font-weight: 600; color: var(--text); }
+.cloud .w4 { font-size: 1.55rem; font-weight: 800; color: var(--accent); letter-spacing: -.01em; }
+@media (max-width: 860px) { .cloud-grid { grid-template-columns: 1fr; } .cloud-card { padding: 5.2rem 16% 3rem; } }
+@media (max-width: 420px) { .cloud span { white-space: normal; } }
+@media (prefers-reduced-motion: no-preference) {
+  h1, .lede, .enter, .pic, footer { animation: rise .7s cubic-bezier(.2,.7,.2,1) backwards; }
+  h1 { animation-delay: .08s; } .lede { animation-delay: .18s; } .enter { animation-delay: .28s; } .pic { animation-delay: .2s; } footer { animation-delay: .45s; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .enter, .enter svg, .cloud-wrap { transition: none; } }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 44px; margin-top: 32px; } .pic { max-width: 520px; width: calc(100% - 18px); } footer { margin-top: 52px; } }
+
+/* proto-gen: gateway menu of the prototype cover */
+/* Gateway menu (same entries as the Gateway; Startseite = this page) */
+.gnav { position: sticky; top: 0; z-index: 50; background: rgba(7,13,20,.9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.gnav .in { position: relative; max-width: 1120px; margin: 0 auto; padding: 6px 24px; min-height: 56px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 18px; }
+.gnav .brand { font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; white-space: nowrap; padding: 8px 0; }
+.gnav .brand span { color: var(--accent); font-weight: 300; }
+.gnav ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 0 auto; padding: 0; }
+.gnav .nl, .gnav summary { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid transparent; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .9rem; white-space: nowrap; cursor: pointer; list-style: none; transition: color .2s, border-color .2s; }
+.gnav summary::-webkit-details-marker { display: none; }
+.gnav summary svg { width: 14px; height: 14px; transition: transform .2s; }
+.gnav details[open] summary svg { transform: rotate(180deg); }
+.gnav .nl:hover, .gnav summary:hover, .gnav details[open] summary { color: var(--text); border-color: var(--line); }
+.gnav .nl[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--ink); font-weight: 600; }
+.gnav .nl:focus-visible, .gnav summary:focus-visible, .gnav .brand:focus-visible, .gnav .menu a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.gnav details { position: relative; }
+.gnav .menu { position: absolute; top: calc(100% + 6px); left: 0; min-width: 230px; padding: 6px; background: var(--surface); border: 1px solid var(--accent); border-radius: 14px; box-shadow: 0 24px 60px rgba(0,0,0,.6); }
+.gnav .menu.r { left: auto; right: 0; }
+.gnav .menu a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 10px; color: var(--text); text-decoration: none; font-size: .92rem; }
+.gnav .menu a:hover { background: rgba(255,255,255,.08); }
+.gnav .menu a.ov { color: var(--accent); font-weight: 600; border-bottom: 1px solid var(--line); border-radius: 10px 10px 0 0; margin-bottom: 4px; }
+.gnav .kurs { margin-left: 0; padding-left: 14px; border-left: 1px solid var(--line); }
+@media (max-width: 720px) {
+  .gnav .in { padding: 4px 16px; }
+  .gnav ul { margin-left: 0; width: 100%; }
+  .gnav details { position: static; }
+  .gnav .menu, .gnav .menu.r { left: 16px; right: 16px; min-width: 0; }
+  .gnav .kurs { margin-left: 0; padding-left: 0; border-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .gnav .nl, .gnav summary, .gnav summary svg { transition: none; } }
+
+/* Lerntools-Menü: identisch zum Themenpool */
+.gnav{--lt-accent:#F7A2EF;--lt-ink:#20091E;--lt-surface:#111923;--lt-surface2:#17232F;--lt-line:#243443;--lt-text:#E8F0F5;--lt-muted:#93A8B8}
+.gnav .in{position:relative}
+.gnav .nlwrap{display:flex;align-items:center;border-radius:999px;border:1px solid var(--lt-line)}
+.gnav .nlwrap.on{border-color:var(--lt-accent);background:var(--lt-accent)}
+.gnav .nlwrap a.nl{padding-right:4px;border:0}
+.gnav .nl-caret{display:flex;align-items:center;justify-content:center;width:32px;min-height:44px;padding:0 8px 0 0;background:none;border:0;border-radius:0 999px 999px 0;color:var(--lt-muted);cursor:pointer}
+.gnav .nl-caret svg{width:14px;height:14px;transition:transform .15s}
+.gnav .nl-caret[aria-expanded=true] svg{transform:rotate(180deg)}
+.gnav .nlwrap:hover .nl-caret,.gnav .nlwrap:hover a.nl{color:var(--lt-text)}
+.gnav .nlwrap.on a.nl,.gnav .nlwrap.on .nl-caret{color:var(--lt-ink);font-weight:600}
+.gnav .submenu{position:absolute;z-index:60;min-width:230px;padding:6px;background:var(--lt-surface);border:1px solid var(--lt-accent);border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.gnav .submenu[hidden]{display:none}
+.gnav .submenu a.sl{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;color:var(--lt-text);font-weight:500;font-size:14.5px;white-space:nowrap;text-decoration:none}
+.gnav .submenu a.sl:hover{background:var(--lt-surface2);color:var(--lt-accent)}
+.gnav .submenu a.sl[aria-current=page]{background:var(--lt-accent);color:var(--lt-ink);font-weight:600}
+@media (prefers-reduced-motion:reduce){.gnav .nl-caret svg{transition:none}}
+.gnav .gameTab{position:relative;align-self:flex-start;flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:68px;margin:-6px 0 0 -4px;padding:0;box-sizing:border-box;border:1.5px solid var(--lt-accent);border-top:0;border-radius:0 0 23px 23px;background:var(--lt-surface);color:var(--lt-accent);cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.45),0 0 14px rgba(247,162,239,.22);transition:background .2s,color .2s,height .15s}
+.gnav .gameTab svg{width:24px;height:24px;margin-top:10px}
+.gnav .gameTab:hover,.gnav .gameTab[aria-expanded=true]{background:var(--lt-accent);color:var(--lt-ink)}
+.gnav .gameTab:hover{height:72px}
+.gnav .gameTab:focus-visible{outline:2px solid var(--lt-text);outline-offset:3px}
+@media (max-width:720px){.gnav .gameTab{position:absolute;right:16px;top:0;margin:0;height:60px}.gnav .gameTab:hover{height:62px}.gnav .brand{padding-right:64px}}
+@media (prefers-reduced-motion:reduce){.gnav .gameTab{transition:none}}
+@media print{.gnav .gameTab{display:none!important}}
+
+/* Verbundene Menüleiste: ein durchgehender Balken statt einzelner Buttons */
+.gnav ul{flex-wrap:nowrap;gap:0;background:var(--lt-surface);border:1px solid var(--lt-line);border-radius:999px;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.gnav ul>li{display:flex;align-items:stretch;flex:none}
+.gnav ul>li+li,.gnav ul>li.kurs{margin:0;padding:0;border-left:1px solid var(--lt-line)}
+.gnav ul>li>details{display:flex}
+.gnav ul>li>.nl,.gnav ul>li>details>summary,.gnav .nlwrap{border:0;border-radius:0}
+.gnav ul>li>.nl,.gnav ul>li>details>summary{padding:0 18px}
+.gnav .nlwrap a.nl{padding:0 2px 0 18px}
+.gnav ul>li:first-child>.nl{border-radius:999px 0 0 999px}
+.gnav ul>li:last-child>.nl{border-radius:0 999px 999px 0}
+.gnav ul>li>.nl:hover,.gnav ul>li>details>summary:hover,.gnav ul>li>details[open]>summary,.gnav .nlwrap:hover{background:var(--lt-surface2);color:var(--lt-text)}
+.gnav ul>li>.nl[aria-current=page],.gnav ul>li>.nl[aria-current=page]:hover,.gnav .nlwrap.on,.gnav .nlwrap.on:hover{background:var(--lt-accent);color:var(--lt-ink)}
+.gnav .nlwrap a.nl:hover{background:none}
+@media (max-width:720px){.gnav ul{overflow-x:auto;scrollbar-width:none}}
+@media (max-width:720px){.gnav ul>li>.nl,.gnav ul>li>details>summary{padding:0 9px;font-size:.82rem}.gnav .nlwrap a.nl{padding:0 0 0 9px;font-size:.82rem}.gnav .nl-caret{width:24px;padding:0 6px 0 0}.gnav summary{gap:3px}}
+/* Kursinfos: dark gray button */
+.gnav ul>li.kurs>details>summary{background:#2f353d;color:var(--lt-text)}
+.gnav ul>li.kurs>details>summary:hover,.gnav ul>li.kurs>details[open]>summary{background:#3d444e;color:var(--lt-text)}
+
+</style>
+<script src="gwlook-sub.js" data-part="cover"></script>
+</head>
+<body>
+<nav class="gnav" aria-label="Hauptnavigation"><div class="in">
+  <a class="brand" href="https://englischtraineronline.github.io/events/" target="_top" aria-label="Events and Trade Fairs English Learning Gateway, Startseite">Events and Trade Fairs English <span>Learning Gateway</span></a>
+  <ul>
+    <li><a class="nl" href="https://englischtraineronline.github.io/events/" target="_top" aria-current="page">Startseite</a></li>
+    <li class="kurs"><details><summary>Kursinfos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="menu">
+      <a class="ov" href="https://englischtraineronline.github.io/events/gateway/#f0-course" target="_top">Kursinfos: Übersicht</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-willkommen" target="_top">Willkommen</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-aufgaben" target="_top">Gruppenaufgaben</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-selbstlernen" target="_top">Selbstlernaufgaben</a>
+      <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-praesentationen" target="_top">Folien</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-notes" target="_top">Notizen</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-zusammenfassungen" target="_top">Zusammenfassungen</a>
+      <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-kontakt" target="_top">Kontakt &amp; Feedback</a>
+      <a href="https://englischtraineronline.github.io/events/gateway/#f0-pausen" target="_top">Pausenzeiten</a>
+    </div></details></li>
+    <li><div class="nlwrap"><a class="nl" href="https://englischtraineronline.github.io/events/gateway/#f0-lerntools" target="_top">Lerntools</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subTools" aria-label="Untermenü von Lerntools öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><div class="nlwrap" data-routes="computergeschichte,gaming,tutorials"><a class="nl" href="https://englischtraineronline.github.io/events/gateway/#f0-prompts" target="_top">Prompts</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subKI" aria-label="Untermenü von Prompts öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><div class="nlwrap"><a class="nl" href="https://englischtraineronline.github.io/events/gateway/#f0-sprache" target="_top">Sprache</a><button type="button" class="nl-caret" aria-expanded="false" aria-haspopup="true" aria-controls="subSprache" aria-label="Untermenü von Sprache öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div></li>
+    <li><a class="nl" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top">Themenpool</a></li>
+  </ul>
+  <button type="button" class="gameTab" aria-expanded="false" aria-haspopup="true" aria-controls="subEdu" aria-label="Edutainment: Chill Zone, Cinema und Game Zone" title="Edutainment: Chill Zone, Cinema &amp; Game Zone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 11a2.5 2.5 0 0 1 .3-4.98A3 3 0 0 1 12 4a3 3 0 0 1 6 1.6 2.5 2.5 0 0 1 .5 5.4"/><path d="M4.5 11h15l-1.6 10H6.1z"/><path d="M9.5 11.5l.6 9M14.5 11.5l-.6 9"/></svg></button>
+<div class="submenu" id="subEdu" aria-label="Edutainment" role="menu" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-chillzone" target="_top">Chill Zone</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-edutainment" target="_top">Cinema</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-gamezone" target="_top">Game Zone</a>
+  </div>
+<div class="submenu" id="subSprache" data-grouped="1" role="menu" aria-label="Sprache" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-einstufung" target="_top">Einstufungstest</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-lernpfad" target="_top">Lernpfad A1–A2</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-lerntipps" target="_top">Lerntipps</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-grammar" target="_top">Grammatik</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-fehler" target="_top">Häufige Fehler</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-phrasal" target="_top">Phrasal Verbs</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-tensetrainer" target="_top">Tense Trainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-linking" target="_top">Verbindungswörter</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-lexicon" target="_top">LF Lexicon</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-techclouds" target="_top">Term Clouds</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-tipptrainer" target="_top">Tipptrainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-vokabeln" target="_top">Vokabeltrainer</a>
+  </div>
+<div class="submenu" id="subKI" data-grouped="1" role="menu" aria-label="Prompts" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-prompts" target="_top">Prompts: Übersicht</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-computergeschichte" target="_top">Geschichte-Prompts</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-gaming" target="_top">Gaming-Prompts</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-tutorials" target="_top">Tutorial-Prompts</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-trainerprompts" target="_top">Trainer-Prompts</a>
+  </div>
+<div class="submenu" id="subTools" data-grouped="1" role="menu" aria-label="Lerntools" hidden>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-email" target="_top">E-Mail-Trainer</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/live-captioner/" target="_top">Live-Captioner</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-praesentieren" target="_top">Präsentieren</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-recherche" target="_top">Recherche</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-news" target="_top">Branchen-News</a>
+    <div class="sdiv" role="separator" style="height:1px;margin:6px 10px;background:var(--lt-line)"></div>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-arbeitsblatt" target="_top">Arbeitsblatt-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-mindmap" target="_top">Mindmap-Generator</a>
+    <a class="sl" role="menuitem" href="https://claude.ai/artifact/BZhck6PqPRXEBiGz74rZHp" target="_top">Prompt-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/roadmap-generator/" target="_top">Roadmap-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/itenglish/spickzettel-generator/" target="_top">Spickzettel-Generator</a>
+    <a class="sl" role="menuitem" href="https://englischtraineronline.github.io/events/gateway/#f0-tests" target="_top">Test-Generator</a>
+  </div>
+</div></nav>
+<main class="page">
+  <div class="bar">
+    <span><span class="ico" aria-hidden="true"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg></span><b><a class="site" href="https://www.englischtraineronline.com" target="_blank" rel="noopener">www.englischtraineronline.com</a></b><a class="li" href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg></a><a class="li" href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></span>
+<!-- GATEWAY-SWITCHER:BEGIN v1 (same code in every gateway; only data-gwsw differs. To add a gateway, extend GATEWAYS in all gateways.) -->
+<div class="gwsw gwsw--right" data-gwsw="events"></div>
+<script>
+(function(){
+var GATEWAYS=[
+{id:'it',name:'IT English',color:'#00B2CA',url:'https://englischtraineronline.github.io/itenglish/'},
+{id:'business',name:'Business English',color:'#B5E655',url:'https://englischtraineronline.github.io/business/'},
+{id:'electrical',name:'Electrical Engineering English',color:'#FFB400',url:'https://englischtraineronline.github.io/electrical/'},
+{id:'structural',name:'Structural Engineering English',color:'#8B61FF',url:'https://englischtraineronline.github.io/structural/'},
+{id:'abitur',name:'Abitur / Matura English',color:'#F5A623',url:'https://englischtraineronline.github.io/abitur/'},
+{id:'logistics',name:'Logistics and Transport English',color:'#457AF7',url:'https://englischtraineronline.github.io/logistics/'},
+{id:'finance',name:'Finance and Banking English',color:'#2BAB33',url:'https://englischtraineronline.github.io/finance/'},
+{id:'marketing',name:'Marketing and Media English',color:'#F50A8F',url:'https://englischtraineronline.github.io/marketing/'},
+{id:'tourism',name:'Tourism and Travel English',color:'#E6620A',url:'https://englischtraineronline.github.io/tourism/'},
+{id:'hospitality',name:'Hospitality English',color:'#F62354',url:'https://englischtraineronline.github.io/hospitality/'},
+{id:'aviation',name:'Aviation Services English',color:'#0A8AE6',url:'https://englischtraineronline.github.io/aviation/'},
+{id:'aircraft',name:'Aircraft Maintenance English',color:'#6C6EF9',url:'https://englischtraineronline.github.io/aircraft/'},
+{id:'medical',name:'Medical Practice English',color:'#0AE6AB',url:'https://englischtraineronline.github.io/medical/'},
+{id:'correspondence',name:'Business Correspondence English',color:'#D419F5',url:'https://englischtraineronline.github.io/correspondence/'},
+{id:'customs',name:'Customs and Foreign Trade English',color:'#C95E70',url:'https://englischtraineronline.github.io/customs/'},
+{id:'events',name:'Events and Trade Fairs English',color:'#EFA106',url:'https://englischtraineronline.github.io/events/'},
+{id:'maritime',name:'Maritime and Port English',color:'#0093B8',url:'https://englischtraineronline.github.io/maritime/'},
+{id:'mechanical',name:'Mechanical Engineering and Metalworking English',color:'#839AB9',url:'https://englischtraineronline.github.io/mechanical/'},
+{id:'chemical',name:'Chemical, Pharmaceutical and Laboratory English',color:'#AB55F1',url:'https://englischtraineronline.github.io/chemical/'},
+{id:'energy',name:'Energy and Renewables English',color:'#7CE60A',url:'https://englischtraineronline.github.io/energy/'},
+{id:'automotive',name:'Automotive English',color:'#E34B3B',url:'https://englischtraineronline.github.io/automotive/'},
+{id:'culinary',name:'Culinary and Gastronomy English',color:'#C68C53',url:'https://englischtraineronline.github.io/culinary/'},
+{id:'insurance',name:'Insurance English',color:'#9581CF',url:'https://englischtraineronline.github.io/insurance/'},
+{id:'callcenter',name:'Customer Service and Call Center English',color:'#5FB654',url:'https://englischtraineronline.github.io/callcenter/'},
+{id:'ecommerce',name:'E-Commerce and Retail English',color:'#0AE662',url:'https://englischtraineronline.github.io/ecommerce/'},
+{id:'realestate',name:'Real Estate English',color:'#E6E20A',url:'https://englischtraineronline.github.io/realestate/'},
+{id:'accounting',name:'Accounting and Tax English',color:'#EB0ACD',url:'https://englischtraineronline.github.io/accounting/'},
+{id:'construction',name:'Construction and Building Trades English',color:'#4FE60A',url:'https://englischtraineronline.github.io/construction/'},
+{id:'agriculture',name:'Agriculture, Forestry and Horticulture English',color:'#0AE6D7',url:'https://englischtraineronline.github.io/agriculture/'},
+{id:'nursing',name:'Nursing and Care English',color:'#0AE63D',url:'https://englischtraineronline.github.io/nursing/'},
+{id:'pharmacy',name:'Pharmacy English',color:'#F51971',url:'https://englischtraineronline.github.io/pharmacy/'},
+{id:'physiotherapy',name:'Physiotherapy and Therapy English',color:'#F0430A',url:'https://englischtraineronline.github.io/physiotherapy/'},
+{id:'socialwork',name:'Social Work and Education English',color:'#C9E60A',url:'https://englischtraineronline.github.io/socialwork/'},
+{id:'security',name:'Security and Protection English',color:'#C040F7',url:'https://englischtraineronline.github.io/security/'},
+{id:'emergency',name:'Police, Fire and Emergency Services English',color:'#5973F8',url:'https://englischtraineronline.github.io/emergency/'},
+{id:'publicadmin',name:'Public Administration English',color:'#7D6CF9',url:'https://englischtraineronline.github.io/publicadmin/'},
+{id:'legal',name:'Legal English',color:'#9B5DF8',url:'https://englischtraineronline.github.io/legal/'},
+{id:'gaming',name:'Gaming English',color:'#F00AAF',url:'https://englischtraineronline.github.io/gaming/'},
+{id:'hobby',name:'Hobby English',color:'#E6C10A',url:'https://englischtraineronline.github.io/hobby/'},
+{id:'sports',name:'Sports English',color:'#E20AE6',url:'https://englischtraineronline.github.io/sports/'},
+{id:'cybersecurity',name:'Cybersecurity English',color:'#F6282E',url:'https://englischtraineronline.github.io/cybersecurity/'}
+];
+GATEWAYS.sort(function(a,b){return a.name.localeCompare(b.name,'en',{sensitivity:'base'});}); // sorted A-Z
+var root=document.querySelector('[data-gwsw]');if(!root)return;
+var cur=root.getAttribute('data-gwsw');
+var st=document.createElement('style');
+st.textContent=`
+.gwsw{position:relative;flex:none;z-index:40;text-transform:none;letter-spacing:0;font:500 14px/1.3 var(--display,system-ui,sans-serif);--gc:var(--accent,var(--cyan,#00B2CA))}
+.gwsw--right{margin-left:auto}
+.gwsw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#2a3a48);background:var(--surface,#111923);color:var(--text,#e8f0f5);white-space:nowrap;transition:border-color .2s}
+.gwsw summary::-webkit-details-marker{display:none}
+.gwsw summary svg{width:16px;height:16px;flex:none}
+.gwsw .gwsw-chev{width:14px;height:14px;transition:transform .2s}
+.gwsw details[open] .gwsw-chev{transform:rotate(180deg)}
+.gwsw summary:hover,.gwsw details[open] summary{border-color:var(--gc)}
+.gwsw summary:focus-visible,.gwsw .gwsw-item:focus-visible{outline:2px solid var(--gc);outline-offset:2px}
+.gwsw .gwsw-menu{position:absolute;left:0;top:calc(100% + 8px);width:max-content;min-width:260px;max-width:calc(100vw - 16px);padding:8px;background:var(--surface,#111923);border:1px solid var(--gc);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.gwsw--right .gwsw-menu{left:auto;right:0}
+.gwsw .gwsw-hd{padding:8px 12px 6px;font:500 11px var(--mono,ui-monospace,monospace);letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#93a8b8)}
+.gwsw .gwsw-menu .gwsw-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;margin:0;border-radius:10px;background:none;border:0;color:var(--text,#e8f0f5);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+.gwsw .gwsw-menu a.gwsw-item:hover{background:rgba(255,255,255,.08)}
+.gwsw .gwsw-dot{width:10px;height:10px;border-radius:50%;flex:none}
+.gwsw .gwsw-menu .gwsw-off{cursor:not-allowed;-webkit-user-select:none;user-select:none}
+.gwsw .gwsw-menu .gwsw-off>span:not(.gwsw-uc){color:#6b7c8a;opacity:.75}
+.gwsw .gwsw-menu .gwsw-off .gwsw-dot{background:#4a5865!important}
+.gwsw .gwsw-uc{margin-left:auto;padding-left:12px;display:inline-flex;align-items:center;color:#FFB400}
+.gwsw .gwsw-uc svg{width:19px;height:19px}
+.gwsw .gwsw-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.gwsw .gwsw-menu a.gwsw-item.gwsw-now{position:relative;margin-bottom:10px;padding:10px 14px;border:1px solid var(--gn,var(--gc));background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.04));box-shadow:0 0 18px rgba(0,178,202,.22),inset 3px 0 0 var(--gn,var(--gc));font-weight:700}
+.gwsw .gwsw-menu a.gwsw-item.gwsw-now::after{content:"";position:absolute;left:8px;right:8px;bottom:-7px;height:1px;background:var(--line,#2a3a48)}
+.gwsw .gwsw-now .gwsw-dot{width:12px;height:12px;box-shadow:0 0 10px var(--gn,var(--gc))}
+.gwsw .gwsw-now .gwsw-cur{color:var(--gn,var(--gc));font-weight:600}
+.gwsw .gwsw-cur{margin-left:auto;padding-left:12px;font:500 11px var(--mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--muted,#93a8b8)}
+@media(prefers-reduced-motion:reduce){.gwsw summary,.gwsw .gwsw-chev{transition:none}}
+`;
+document.head.appendChild(st);
+var ordered=GATEWAYS.filter(function(g){return g.id===cur;}).concat(GATEWAYS.filter(function(g){return g.id!==cur;}));
+var items=ordered.map(function(g){var c=g.id===cur;return `<a class='gwsw-item${c?' gwsw-now':''}' href='${g.url}' target='_top'${c?` aria-current='true' style='--gn:${g.color}'`:''}><span class='gwsw-dot' style='background:${g.color}'></span><span>${g.name}</span>${c?`<span class='gwsw-cur'>aktuell</span>`:(g.id!=='it'?`<span class='gwsw-uc' title='In Arbeit (under construction)'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='2' y='5.5' width='20' height='6.5' rx='1'/><path d='M6 12l4-6.5M11 12l4-6.5M16 12l4-6.5'/><path d='M5 12v8M19 12v8M3 20h4M17 20h4'/></svg><span class='gwsw-sr'>In Arbeit</span></span>`:'')}</a>`;}).join('');
+root.innerHTML=`<details><summary aria-label='Gateway wechseln'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' aria-hidden='true'><rect x='4' y='4' width='6.5' height='6.5' rx='1.5'/><rect x='13.5' y='4' width='6.5' height='6.5' rx='1.5'/><rect x='4' y='13.5' width='6.5' height='6.5' rx='1.5'/><rect x='13.5' y='13.5' width='6.5' height='6.5' rx='1.5'/></svg><span>Gateways</span><svg class='gwsw-chev' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M6 9l6 6 6-6'/></svg></summary><div class='gwsw-menu'><div class='gwsw-hd' aria-hidden='true'>Gateway wählen</div>${items}</div></details>`;
+var d=root.querySelector('details'),s=d.querySelector('summary'),m=d.querySelector('.gwsw-menu');
+function place(){m.style.transform='';var r=m.getBoundingClientRect(),W=document.documentElement.clientWidth,dx=0;if(r.right>W-8)dx=W-8-r.right;if(r.left+dx<8)dx=8-r.left;if(dx)m.style.transform='translateX('+dx+'px)';}
+function list(){return Array.prototype.slice.call(d.querySelectorAll('.gwsw-item'));}
+d.addEventListener('toggle',function(){if(d.open)place();});
+window.addEventListener('resize',function(){if(d.open)place();});
+document.addEventListener('click',function(e){if(d.open&&!root.contains(e.target))d.open=false;});
+root.addEventListener('keydown',function(e){
+if(e.key==='Escape'&&d.open){d.open=false;s.focus();return;}
+if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;
+var l=list(),i=l.indexOf(document.activeElement),down=e.key==='ArrowDown';
+if(!d.open){if(down){e.preventDefault();d.open=true;l[0].focus();}return;}
+e.preventDefault();
+if(i<0){(down?l[0]:l[l.length-1]).focus();return;}
+l[(i+(down?1:l.length-1))%l.length].focus();
+});
+})();
+</script>
+<!-- GATEWAY-SWITCHER:END -->
+  </div>
+  <section class="hero">
+    <div class="copy">
+      <h1>Events and Trade Fairs English<span>Learning Gateway</span></h1>
+      <p class="lede" lang="de">Englisch für <strong>Veranstaltungsorganisation, Messen und Veranstaltungstechnik</strong>. 202 Themen in 43 Gruppen, entlang der Lernfelder der Veranstaltungskaufleute (bis 2027), der Berufsbildpositionen der neuen Ausbildungsverordnung (ab August 2027) und der Fachkräfte für Veranstaltungstechnik, mit Wortschatz, Gesprächssituationen und Übungen für jedes Niveau von A1 bis C2.</p>
+      <a class="enter" id="enter" href="https://englischtraineronline.github.io/events/gateway/" target="_top">
+        Enter the Gateway
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <figure class="pic">
+      <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel EF">
+    </figure>
+  </section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
+  <section class="clouds" aria-label="Vocabulary from every category">
+    <div class="cloud-grid">
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1">
+      <article class="cloud-card">
+        <header><span class="tag">LF1</span></header>
+        <p class="cloud">
+          <span class="w3">Event Agency</span>
+          <span class="w3">Venue</span>
+          <span class="w2">Organization Chart</span>
+          <span class="w3">Company Profile</span>
+          <span class="w2">Team</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2">
+      <article class="cloud-card">
+        <header><span class="tag">LF2</span></header>
+        <p class="cloud">
+          <span class="w1">Training Contract</span>
+          <span class="w2">Report Book</span>
+          <span class="w3">Rights</span>
+          <span class="w3">Safety</span>
+          <span class="w2">Career</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3">
+      <article class="cloud-card">
+        <header><span class="tag">LF3</span></header>
+        <p class="cloud">
+          <span class="w3">Revenue</span>
+          <span class="w3">Invoice</span>
+          <span class="w3">Key Figures</span>
+          <span class="w1">Ticketing Software</span>
+          <span class="w1">Budget</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4">
+      <article class="cloud-card">
+        <header><span class="tag">LF4</span></header>
+        <p class="cloud">
+          <span class="w1">Target Group</span>
+          <span class="w3">Marketing Mix</span>
+          <span class="w1">SWOT</span>
+          <span class="w3">Early Bird</span>
+          <span class="w1">Flyer</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5">
+      <article class="cloud-card">
+        <header><span class="tag">LF5</span></header>
+        <p class="cloud">
+          <span class="w3">Request</span>
+          <span class="w3">Offer Comparison</span>
+          <span class="w3">Artist Booking</span>
+          <span class="w2">Business Letter</span>
+          <span class="w3">Contract</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6">
+      <article class="cloud-card">
+        <header><span class="tag">LF6</span></header>
+        <p class="cloud">
+          <span class="w3">Cost Plan</span>
+          <span class="w2">Sponsoring</span>
+          <span class="w3">Deposit</span>
+          <span class="w1">Installment</span>
+          <span class="w1">Break-Even</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7">
+      <article class="cloud-card">
+        <header><span class="tag">LF7</span></header>
+        <p class="cloud">
+          <span class="w3">Run Sheet</span>
+          <span class="w2">Checklist</span>
+          <span class="w2">Permit</span>
+          <span class="w1">Briefing</span>
+          <span class="w1">Final Report</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8">
+      <article class="cloud-card">
+        <header><span class="tag">LF8</span></header>
+        <p class="cloud">
+          <span class="w2">Corporate Identity</span>
+          <span class="w3">Product Launch</span>
+          <span class="w3">Branding</span>
+          <span class="w3">Press Release</span>
+          <span class="w2">Hashtag</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9">
+      <article class="cloud-card">
+        <header><span class="tag">LF9</span></header>
+        <p class="cloud">
+          <span class="w2">Package</span>
+          <span class="w3">Quotation</span>
+          <span class="w1">Negotiation</span>
+          <span class="w1">Cancellation</span>
+          <span class="w2">Complaint</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10">
+      <article class="cloud-card">
+        <header><span class="tag">LF10</span></header>
+        <p class="cloud">
+          <span class="w1">Cost Center</span>
+          <span class="w1">Contribution Margin</span>
+          <span class="w3">Variance</span>
+          <span class="w1">Workflow</span>
+          <span class="w2">Process</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11">
+      <article class="cloud-card">
+        <header><span class="tag">LF11</span></header>
+        <p class="cloud">
+          <span class="w3">Job Advertisement</span>
+          <span class="w3">Freelancer</span>
+          <span class="w3">Overtime</span>
+          <span class="w3">Appraisal</span>
+          <span class="w3">Interview</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF1-VT</span></header>
+        <p class="cloud">
+          <span class="w1">Truss</span>
+          <span class="w3">Moving Head</span>
+          <span class="w3">Mixing Console</span>
+          <span class="w2">Cable</span>
+          <span class="w2">Equipment List</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF2-VT</span></header>
+        <p class="cloud">
+          <span class="w1">Inspection</span>
+          <span class="w1">Test Record</span>
+          <span class="w3">Insulation</span>
+          <span class="w1">Maintenance</span>
+          <span class="w2">Fault Report</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF3-VT</span></header>
+        <p class="cloud">
+          <span class="w2">Site Visit</span>
+          <span class="w2">Floor Load</span>
+          <span class="w3">Emergency Exit</span>
+          <span class="w1">Power Supply</span>
+          <span class="w3">House Rules</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF4-VT</span></header>
+        <p class="cloud">
+          <span class="w2">Rigging</span>
+          <span class="w3">Chain Hoist</span>
+          <span class="w3">Stage Deck</span>
+          <span class="w1">Load-In</span>
+          <span class="w2">Forklift</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF5-VT</span></header>
+        <p class="cloud">
+          <span class="w1">DMX</span>
+          <span class="w1">Cue List</span>
+          <span class="w1">Dimmer</span>
+          <span class="w3">Lighting Plot</span>
+          <span class="w3">Follow Spot</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF6-VT</span></header>
+        <p class="cloud">
+          <span class="w3">LED Wall</span>
+          <span class="w2">HDMI</span>
+          <span class="w3">Live Stream</span>
+          <span class="w3">Media Server</span>
+          <span class="w1">Camera</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF7-VT</span></header>
+        <p class="cloud">
+          <span class="w2">Fly System</span>
+          <span class="w2">Backdrop</span>
+          <span class="w3">Stage Plan</span>
+          <span class="w3">Standby</span>
+          <span class="w2">Cue Light</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF8-VT</span></header>
+        <p class="cloud">
+          <span class="w2">Sound Check</span>
+          <span class="w3">Gain</span>
+          <span class="w2">Feedback</span>
+          <span class="w1">Line Array</span>
+          <span class="w1">Signal Flow</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF9-VT</span></header>
+        <p class="cloud">
+          <span class="w2">Brief</span>
+          <span class="w2">Crew Call</span>
+          <span class="w1">Supplier</span>
+          <span class="w1">Technical Rider</span>
+          <span class="w2">Shift Plan</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF10-VT</span></header>
+        <p class="cloud">
+          <span class="w3">Load Calculation</span>
+          <span class="w1">System Drawing</span>
+          <span class="w2">Show Day</span>
+          <span class="w2">Power Cut</span>
+          <span class="w1">Backup</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11-VT">
+      <article class="cloud-card">
+        <header><span class="tag">LF11-VT</span></header>
+        <p class="cloud">
+          <span class="w1">Risk Assessment</span>
+          <span class="w3">Evacuation</span>
+          <span class="w2">Safety Harness</span>
+          <span class="w1">Wind Load</span>
+          <span class="w1">Accident Report</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP1">
+      <article class="cloud-card">
+        <header><span class="tag">BP1</span></header>
+        <p class="cloud">
+          <span class="w1">Concept</span>
+          <span class="w2">Pitch</span>
+          <span class="w3">Target Group</span>
+          <span class="w1">Milestone</span>
+          <span class="w2">Budget</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP2">
+      <article class="cloud-card">
+        <header><span class="tag">BP2</span></header>
+        <p class="cloud">
+          <span class="w1">Quotation</span>
+          <span class="w2">Contract</span>
+          <span class="w3">Permit</span>
+          <span class="w1">Tender</span>
+          <span class="w2">Negotiation</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP3">
+      <article class="cloud-card">
+        <header><span class="tag">BP3</span></header>
+        <p class="cloud">
+          <span class="w1">Venue</span>
+          <span class="w2">Ticketing</span>
+          <span class="w3">Funding</span>
+          <span class="w1">Staffing</span>
+          <span class="w2">Timeline</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP4">
+      <article class="cloud-card">
+        <header><span class="tag">BP4</span></header>
+        <p class="cloud">
+          <span class="w1">Run Sheet</span>
+          <span class="w2">Rehearsal</span>
+          <span class="w3">Load-In</span>
+          <span class="w1">Complaint</span>
+          <span class="w2">Strike</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP5">
+      <article class="cloud-card">
+        <header><span class="tag">BP5</span></header>
+        <p class="cloud">
+          <span class="w1">Debrief</span>
+          <span class="w2">Final Costing</span>
+          <span class="w3">Licensing Fee</span>
+          <span class="w1">Target-Actual</span>
+          <span class="w2">Report</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP6">
+      <article class="cloud-card">
+        <header><span class="tag">BP6</span></header>
+        <p class="cloud">
+          <span class="w1">Risk Assessment</span>
+          <span class="w2">Evacuation</span>
+          <span class="w3">Crowd Control</span>
+          <span class="w1">Fire Safety</span>
+          <span class="w2">Permit</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP7">
+      <article class="cloud-card">
+        <header><span class="tag">BP7</span></header>
+        <p class="cloud">
+          <span class="w1">Rigging Plan</span>
+          <span class="w2">Lighting Plot</span>
+          <span class="w3">Stage Plan</span>
+          <span class="w1">Sound Check</span>
+          <span class="w2">Tech Rider</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP8">
+      <article class="cloud-card">
+        <header><span class="tag">BP8</span></header>
+        <p class="cloud">
+          <span class="w1">Invoice</span>
+          <span class="w2">Reminder</span>
+          <span class="w3">Cost Center</span>
+          <span class="w1">Controlling</span>
+          <span class="w2">Tax</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP9">
+      <article class="cloud-card">
+        <header><span class="tag">BP9</span></header>
+        <p class="cloud">
+          <span class="w1">Sponsor</span>
+          <span class="w2">Campaign</span>
+          <span class="w3">Target Audience</span>
+          <span class="w1">Flyer</span>
+          <span class="w2">Lead</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP1">
+      <article class="cloud-card">
+        <header><span class="tag">IP1</span></header>
+        <p class="cloud">
+          <span class="w1">Apprentice</span>
+          <span class="w2">Payslip</span>
+          <span class="w3">Works Council</span>
+          <span class="w1">Contract</span>
+          <span class="w2">Union</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP2">
+      <article class="cloud-card">
+        <header><span class="tag">IP2</span></header>
+        <p class="cloud">
+          <span class="w1">Hazard</span>
+          <span class="w2">PPE</span>
+          <span class="w3">Ergonomics</span>
+          <span class="w1">First Aid</span>
+          <span class="w2">Fire Exit</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP3">
+      <article class="cloud-card">
+        <header><span class="tag">IP3</span></header>
+        <p class="cloud">
+          <span class="w1">Recycling</span>
+          <span class="w2">Energy Use</span>
+          <span class="w3">Waste</span>
+          <span class="w1">Footprint</span>
+          <span class="w2">Green Event</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP4">
+      <article class="cloud-card">
+        <header><span class="tag">IP4</span></header>
+        <p class="cloud">
+          <span class="w1">Data Protection</span>
+          <span class="w2">Cloud</span>
+          <span class="w3">Password</span>
+          <span class="w1">Online Meeting</span>
+          <span class="w2">Phishing</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP5">
+      <article class="cloud-card">
+        <header><span class="tag">IP5</span></header>
+        <p class="cloud">
+          <span class="w1">Copyright</span>
+          <span class="w2">Building Code</span>
+          <span class="w3">Youth Protection</span>
+          <span class="w1">Temporary Structure</span>
+          <span class="w2">Standard</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP6">
+      <article class="cloud-card">
+        <header><span class="tag">IP6</span></header>
+        <p class="cloud">
+          <span class="w1">Feedback</span>
+          <span class="w2">Team Lead</span>
+          <span class="w3">Email</span>
+          <span class="w1">Cultural Gap</span>
+          <span class="w2">Briefing</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP7">
+      <article class="cloud-card">
+        <header><span class="tag">IP7</span></header>
+        <p class="cloud">
+          <span class="w1">Accessibility</span>
+          <span class="w2">Inclusion</span>
+          <span class="w3">Eco Label</span>
+          <span class="w1">Local Sourcing</span>
+          <span class="w2">Awareness</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: EX27">
+      <article class="cloud-card">
+        <header><span class="tag">EX27</span></header>
+        <p class="cloud">
+          <span class="w1">Pitch</span>
+          <span class="w2">Role Play</span>
+          <span class="w3">Scenario</span>
+          <span class="w1">Terminology</span>
+          <span class="w2">Exam Task</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG">
+      <article class="cloud-card">
+        <header><span class="tag">ENG</span></header>
+        <p class="cloud">
+          <span class="w1">Stand</span>
+          <span class="w1">Small Talk</span>
+          <span class="w2">Name Badge</span>
+          <span class="w3">Directions</span>
+          <span class="w2">Business Card</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: SUP">
+      <article class="cloud-card">
+        <header><span class="tag">SUP</span></header>
+        <p class="cloud">
+          <span class="w1">Catering</span>
+          <span class="w1">Customs</span>
+          <span class="w3">Hybrid Event</span>
+          <span class="w1">Insurance</span>
+          <span class="w2">Accessibility</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PR">
+      <article class="cloud-card">
+        <header><span class="tag">PR</span></header>
+        <p class="cloud">
+          <span class="w3">Application</span>
+          <span class="w2">Induction</span>
+          <span class="w3">Mentor</span>
+          <span class="w1">Timesheet</span>
+          <span class="w1">Report</span>
+        </p>
+      </article>
+      </a>
+      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AP">
+      <article class="cloud-card">
+        <header><span class="tag">AP</span></header>
+        <p class="cloud">
+          <span class="w2">Run Order</span>
+          <span class="w2">Confirmation Email</span>
+          <span class="w3">Phone Call</span>
+          <span class="w3">Minutes</span>
+          <span class="w3">Role-Play</span>
+        </p>
+      </article>
+      </a>
+    </div>
+  </section>
+  <footer lang="de">
+    <p><b>Hinweis:</b> Das Events and Trade Fairs English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+  </footer>
+</main>
+<script>
+(function(){
+  var ds=document.querySelectorAll('.gnav details');
+  ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false;});});});
+  document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&!d.contains(e.target))d.open=false;});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){if(d.open){d.open=false;d.querySelector('summary').focus();}});});
+})();
+</script>
+<script>
+/* Lerntools-Menü: identisch zum Themenpool */
+["subTools","subEdu","subSprache","subKI"].forEach(function(sid){
+  var m=document.getElementById(sid), c=document.querySelector('.gnav [aria-controls="'+sid+'"]'), g=c&&(c.closest(".nlwrap")||c), host=m&&m.parentNode; if(!g||!c||!m) return;
+  var t=null;
+  function place(){ var r=g.getBoundingClientRect(), h=host.getBoundingClientRect(), w=m.offsetWidth||230, W=document.documentElement.clientWidth; var left=Math.max(8,Math.min(r.left,W-w-8)); m.style.top=(r.bottom-h.top+6)+"px"; m.style.left=(left-h.left)+"px"; }
+  function open(){ clearTimeout(t); document.querySelectorAll(".gnav details[open]").forEach(function(d){ d.removeAttribute("open"); }); document.querySelectorAll(".gnav .submenu").forEach(function(o){ if(o!==m) o.hidden=true; }); document.querySelectorAll(".gnav .nl-caret,.gnav .gameTab").forEach(function(o){ if(o!==c) o.setAttribute("aria-expanded","false"); }); m.hidden=false; place(); c.setAttribute("aria-expanded","true"); }
+  function close(){ clearTimeout(t); m.hidden=true; c.setAttribute("aria-expanded","false"); }
+  c.addEventListener("click",function(e){ e.preventDefault(); if(m.hidden) open(); else close(); });
+  if(window.matchMedia&&window.matchMedia("(hover:hover)").matches){ [g,m].forEach(function(el){ el.addEventListener("mouseenter",open); el.addEventListener("mouseleave",function(){ t=setTimeout(close,180); }); }); }
+  document.addEventListener("click",function(e){ if(!m.hidden&&!g.contains(e.target)&&!m.contains(e.target)) close(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!m.hidden){ close(); c.focus(); } });
+  document.querySelectorAll(".gnav details").forEach(function(d){ d.addEventListener("toggle",function(){ if(d.open&&!m.hidden) close(); }); });
+  window.addEventListener("resize",function(){ if(!m.hidden) place(); });
+});
+</script>
+<script src="lesson-timer.js"></script>
+</body></html>
