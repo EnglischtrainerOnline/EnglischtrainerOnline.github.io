@@ -502,10 +502,10 @@ footer.foot a{color:var(--accent);text-decoration:underline}
     <div class="frow" id="pFilters"></div>
     <div class="irows" id="pBasis"></div>
     <div class="legend">
-      <div><b>Flashcards</b>Collocation-Lernkarten (Quizlet-Set + Dokument)</div>
-      <div><b>Keywords</b>100 Fachbegriffe zum Thema</div>
-      <div><b>Mini-Lesson</b>Prompt zum Kopieren für ein KI-Tool: kurze zweisprachige Lektion</div>
-      <div><b>Questions</b>100 Gesprächsfragen zum Sprechen üben</div>
+      <div><b>Karten</b>Collocation-Lernkarten (Quizlet-Set + Dokument)</div>
+      <div><b>Begriffe</b>100 Fachbegriffe zum Thema</div>
+      <div><b>Lektion</b>Prompt zum Kopieren für ein KI-Tool: kurze zweisprachige Lektion</div>
+      <div><b>Fragen</b>100 Gesprächsfragen zum Sprechen üben</div>
       <div><b>Quiz</b>Übungsquiz (Gimkit, practice mode)</div>
       <div><b>Roadmap</b>Lernpfad als PDF (kommt nach und nach)</div>
       <div><b>Rotes Symbol</b>Öffnet eine YouTube-Suche zum Thema</div>
@@ -525,7 +525,7 @@ footer.foot a{color:var(--accent);text-decoration:underline}
 <section id="page-notizen" class="page" hidden>
   <header class="ph" id="hdr-notizen"></header>
   <div class="wrap body">
-    <div class="legend"><div><b>Notizen</b>Online-Dokument mit den Notizen des Tages</div><div><b>Lernkarteien</b>Flashcards zum Tag</div><div><b>Quiz</b>Übungsquiz zum Tag</div></div>
+    <div class="legend"><div><b>Notizen</b>Online-Dokument mit den Notizen des Tages</div><div><b>Lernkarteien</b>Lernkarten zum Tag</div><div><b>Quiz</b>Übungsquiz zum Tag</div></div>
     <h2 class="sec">Dein aktueller Kurs</h2>
     <div id="nCurrent"></div>
     <h2 class="sec">Frühere Kurse</h2>
@@ -843,7 +843,7 @@ function renderGrammar(focusId){
 }
 
 /* ======================= LERNTOOLS ======================= */
-var L={tab:"tools",lang:"en",q:""};
+var L={tab:"tools",lang:"de",q:""};
 function renderLtFilters(){
   $("#ltFilters").innerHTML='<div class="fl">'+segHTML("lttab",[["tools","Tools"],["tips","Lerntipps"]],L.tab)+'</div>'+
    '<div class="fl"><span>Sprache</span>'+segHTML("ltlang",[["en","EN"],["de","DE"]],L.lang)+'</div>';
