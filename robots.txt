@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://englischtraineronline.github.io/itenglish/sitemap.xml
