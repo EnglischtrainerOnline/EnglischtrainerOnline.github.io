@@ -66,6 +66,7 @@ html.gwK footer{margin-top:44px}
 .k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
 .k-eto a{display:inline-flex;align-items:center;gap:6px}
 .k-eto svg{width:18px;height:18px;flex:none}
+.k-fl{margin-top:12px}
 .k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
 .k-hw summary{cursor:pointer;list-style:none}
 .k-hw summary::-webkit-details-marker{display:none}
@@ -109,6 +110,15 @@ def groups(d):
         return {}
     except Exception as e:
         print("   no group names:", d.name, e); return {}
+
+def inner_pages(d):
+    """True if the packed Gateway has its own Kontakt and Impressum pages"""
+    f = d/"gateway"/"index.html"
+    try:
+        m = re.search(r'<script id="d"[^>]*>(.*?)</script>', f.read_text(encoding="utf-8"), re.S)
+        h = json.loads(gzip.decompress(base64.b64decode(m.group(1))))["index.html"]["t"]
+        return 'id="page-impressum"' in h and 'id="page-kontakt"' in h
+    except Exception: return False
 
 def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;")
 
@@ -167,7 +177,9 @@ def cover(d):
         lab = re.search(r'title="([^"]+)"', x)
         links += re.sub(r'(</svg>)\s*</a>', lambda m: m.group(1) + (lab.group(1) if lab else "") + '</a>', x.replace('<a class="li"', '<a'))
     nf = (f'<footer lang="de">\n    <p class="k-eto">{links}</p>\n'
-          f'    <details class="k-hw"><summary><b>Hinweis:</b> {first}. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>{more}</p></details>\n'
+          # Kip, 1 Jan 2027: no Feedback or Hinweis text on the first page. If the Gateway has its own Kontakt and Impressum pages (they hold the licence), the cover only links to them.
+          + (f'    <p class="k-fl"><a href="https://englischtraineronline.github.io/{d.name}/gateway/#f0-kontakt" target="_top">Kontakt &amp; Feedback</a> · <a href="https://englischtraineronline.github.io/{d.name}/gateway/#f0-impressum" target="_top">Impressum</a></p>\n' if inner_pages(d)
+             else f'    <details class="k-hw"><summary><b>Hinweis:</b> {first}. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>{more}</p></details>\n')
           + (f'    {rest}\n' if rest else '') + '  </footer>')
     t = re.sub(r'<footer lang="de">.*?</footer>', lambda m: nf, t, count=1, flags=re.S)
     # 5 script
