@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Events and Trade Fairs English Learning Gateway</title>
 <meta name="claude:search" content="Start page of the Events and Trade Fairs English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23130C12'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23F7A2EF'%3EEF%3C/text%3E%3C/svg%3E">
@@ -159,6 +159,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#F7A2EF"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -352,529 +417,59 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel EF">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1">
-      <article class="cloud-card">
-        <header><span class="tag">LF1</span></header>
-        <p class="cloud">
-          <span class="w3">Event Agency</span>
-          <span class="w3">Venue</span>
-          <span class="w2">Organization Chart</span>
-          <span class="w3">Company Profile</span>
-          <span class="w2">Team</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2">
-      <article class="cloud-card">
-        <header><span class="tag">LF2</span></header>
-        <p class="cloud">
-          <span class="w1">Training Contract</span>
-          <span class="w2">Report Book</span>
-          <span class="w3">Rights</span>
-          <span class="w3">Safety</span>
-          <span class="w2">Career</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3">
-      <article class="cloud-card">
-        <header><span class="tag">LF3</span></header>
-        <p class="cloud">
-          <span class="w3">Revenue</span>
-          <span class="w3">Invoice</span>
-          <span class="w3">Key Figures</span>
-          <span class="w1">Ticketing Software</span>
-          <span class="w1">Budget</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4">
-      <article class="cloud-card">
-        <header><span class="tag">LF4</span></header>
-        <p class="cloud">
-          <span class="w1">Target Group</span>
-          <span class="w3">Marketing Mix</span>
-          <span class="w1">SWOT</span>
-          <span class="w3">Early Bird</span>
-          <span class="w1">Flyer</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5">
-      <article class="cloud-card">
-        <header><span class="tag">LF5</span></header>
-        <p class="cloud">
-          <span class="w3">Request</span>
-          <span class="w3">Offer Comparison</span>
-          <span class="w3">Artist Booking</span>
-          <span class="w2">Business Letter</span>
-          <span class="w3">Contract</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6">
-      <article class="cloud-card">
-        <header><span class="tag">LF6</span></header>
-        <p class="cloud">
-          <span class="w3">Cost Plan</span>
-          <span class="w2">Sponsoring</span>
-          <span class="w3">Deposit</span>
-          <span class="w1">Installment</span>
-          <span class="w1">Break-Even</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7">
-      <article class="cloud-card">
-        <header><span class="tag">LF7</span></header>
-        <p class="cloud">
-          <span class="w3">Run Sheet</span>
-          <span class="w2">Checklist</span>
-          <span class="w2">Permit</span>
-          <span class="w1">Briefing</span>
-          <span class="w1">Final Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8">
-      <article class="cloud-card">
-        <header><span class="tag">LF8</span></header>
-        <p class="cloud">
-          <span class="w2">Corporate Identity</span>
-          <span class="w3">Product Launch</span>
-          <span class="w3">Branding</span>
-          <span class="w3">Press Release</span>
-          <span class="w2">Hashtag</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9">
-      <article class="cloud-card">
-        <header><span class="tag">LF9</span></header>
-        <p class="cloud">
-          <span class="w2">Package</span>
-          <span class="w3">Quotation</span>
-          <span class="w1">Negotiation</span>
-          <span class="w1">Cancellation</span>
-          <span class="w2">Complaint</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10">
-      <article class="cloud-card">
-        <header><span class="tag">LF10</span></header>
-        <p class="cloud">
-          <span class="w1">Cost Center</span>
-          <span class="w1">Contribution Margin</span>
-          <span class="w3">Variance</span>
-          <span class="w1">Workflow</span>
-          <span class="w2">Process</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11">
-      <article class="cloud-card">
-        <header><span class="tag">LF11</span></header>
-        <p class="cloud">
-          <span class="w3">Job Advertisement</span>
-          <span class="w3">Freelancer</span>
-          <span class="w3">Overtime</span>
-          <span class="w3">Appraisal</span>
-          <span class="w3">Interview</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF1-VT</span></header>
-        <p class="cloud">
-          <span class="w1">Truss</span>
-          <span class="w3">Moving Head</span>
-          <span class="w3">Mixing Console</span>
-          <span class="w2">Cable</span>
-          <span class="w2">Equipment List</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF2-VT</span></header>
-        <p class="cloud">
-          <span class="w1">Inspection</span>
-          <span class="w1">Test Record</span>
-          <span class="w3">Insulation</span>
-          <span class="w1">Maintenance</span>
-          <span class="w2">Fault Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF3-VT</span></header>
-        <p class="cloud">
-          <span class="w2">Site Visit</span>
-          <span class="w2">Floor Load</span>
-          <span class="w3">Emergency Exit</span>
-          <span class="w1">Power Supply</span>
-          <span class="w3">House Rules</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF4-VT</span></header>
-        <p class="cloud">
-          <span class="w2">Rigging</span>
-          <span class="w3">Chain Hoist</span>
-          <span class="w3">Stage Deck</span>
-          <span class="w1">Load-In</span>
-          <span class="w2">Forklift</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF5-VT</span></header>
-        <p class="cloud">
-          <span class="w1">DMX</span>
-          <span class="w1">Cue List</span>
-          <span class="w1">Dimmer</span>
-          <span class="w3">Lighting Plot</span>
-          <span class="w3">Follow Spot</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF6-VT</span></header>
-        <p class="cloud">
-          <span class="w3">LED Wall</span>
-          <span class="w2">HDMI</span>
-          <span class="w3">Live Stream</span>
-          <span class="w3">Media Server</span>
-          <span class="w1">Camera</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF7-VT</span></header>
-        <p class="cloud">
-          <span class="w2">Fly System</span>
-          <span class="w2">Backdrop</span>
-          <span class="w3">Stage Plan</span>
-          <span class="w3">Standby</span>
-          <span class="w2">Cue Light</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF8-VT</span></header>
-        <p class="cloud">
-          <span class="w2">Sound Check</span>
-          <span class="w3">Gain</span>
-          <span class="w2">Feedback</span>
-          <span class="w1">Line Array</span>
-          <span class="w1">Signal Flow</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF9-VT</span></header>
-        <p class="cloud">
-          <span class="w2">Brief</span>
-          <span class="w2">Crew Call</span>
-          <span class="w1">Supplier</span>
-          <span class="w1">Technical Rider</span>
-          <span class="w2">Shift Plan</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF10-VT</span></header>
-        <p class="cloud">
-          <span class="w3">Load Calculation</span>
-          <span class="w1">System Drawing</span>
-          <span class="w2">Show Day</span>
-          <span class="w2">Power Cut</span>
-          <span class="w1">Backup</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11-VT">
-      <article class="cloud-card">
-        <header><span class="tag">LF11-VT</span></header>
-        <p class="cloud">
-          <span class="w1">Risk Assessment</span>
-          <span class="w3">Evacuation</span>
-          <span class="w2">Safety Harness</span>
-          <span class="w1">Wind Load</span>
-          <span class="w1">Accident Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP1">
-      <article class="cloud-card">
-        <header><span class="tag">BP1</span></header>
-        <p class="cloud">
-          <span class="w1">Concept</span>
-          <span class="w2">Pitch</span>
-          <span class="w3">Target Group</span>
-          <span class="w1">Milestone</span>
-          <span class="w2">Budget</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP2">
-      <article class="cloud-card">
-        <header><span class="tag">BP2</span></header>
-        <p class="cloud">
-          <span class="w1">Quotation</span>
-          <span class="w2">Contract</span>
-          <span class="w3">Permit</span>
-          <span class="w1">Tender</span>
-          <span class="w2">Negotiation</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP3">
-      <article class="cloud-card">
-        <header><span class="tag">BP3</span></header>
-        <p class="cloud">
-          <span class="w1">Venue</span>
-          <span class="w2">Ticketing</span>
-          <span class="w3">Funding</span>
-          <span class="w1">Staffing</span>
-          <span class="w2">Timeline</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP4">
-      <article class="cloud-card">
-        <header><span class="tag">BP4</span></header>
-        <p class="cloud">
-          <span class="w1">Run Sheet</span>
-          <span class="w2">Rehearsal</span>
-          <span class="w3">Load-In</span>
-          <span class="w1">Complaint</span>
-          <span class="w2">Strike</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP5">
-      <article class="cloud-card">
-        <header><span class="tag">BP5</span></header>
-        <p class="cloud">
-          <span class="w1">Debrief</span>
-          <span class="w2">Final Costing</span>
-          <span class="w3">Licensing Fee</span>
-          <span class="w1">Target-Actual</span>
-          <span class="w2">Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP6">
-      <article class="cloud-card">
-        <header><span class="tag">BP6</span></header>
-        <p class="cloud">
-          <span class="w1">Risk Assessment</span>
-          <span class="w2">Evacuation</span>
-          <span class="w3">Crowd Control</span>
-          <span class="w1">Fire Safety</span>
-          <span class="w2">Permit</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP7">
-      <article class="cloud-card">
-        <header><span class="tag">BP7</span></header>
-        <p class="cloud">
-          <span class="w1">Rigging Plan</span>
-          <span class="w2">Lighting Plot</span>
-          <span class="w3">Stage Plan</span>
-          <span class="w1">Sound Check</span>
-          <span class="w2">Tech Rider</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP8">
-      <article class="cloud-card">
-        <header><span class="tag">BP8</span></header>
-        <p class="cloud">
-          <span class="w1">Invoice</span>
-          <span class="w2">Reminder</span>
-          <span class="w3">Cost Center</span>
-          <span class="w1">Controlling</span>
-          <span class="w2">Tax</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: BP9">
-      <article class="cloud-card">
-        <header><span class="tag">BP9</span></header>
-        <p class="cloud">
-          <span class="w1">Sponsor</span>
-          <span class="w2">Campaign</span>
-          <span class="w3">Target Audience</span>
-          <span class="w1">Flyer</span>
-          <span class="w2">Lead</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP1">
-      <article class="cloud-card">
-        <header><span class="tag">IP1</span></header>
-        <p class="cloud">
-          <span class="w1">Apprentice</span>
-          <span class="w2">Payslip</span>
-          <span class="w3">Works Council</span>
-          <span class="w1">Contract</span>
-          <span class="w2">Union</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP2">
-      <article class="cloud-card">
-        <header><span class="tag">IP2</span></header>
-        <p class="cloud">
-          <span class="w1">Hazard</span>
-          <span class="w2">PPE</span>
-          <span class="w3">Ergonomics</span>
-          <span class="w1">First Aid</span>
-          <span class="w2">Fire Exit</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP3">
-      <article class="cloud-card">
-        <header><span class="tag">IP3</span></header>
-        <p class="cloud">
-          <span class="w1">Recycling</span>
-          <span class="w2">Energy Use</span>
-          <span class="w3">Waste</span>
-          <span class="w1">Footprint</span>
-          <span class="w2">Green Event</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP4">
-      <article class="cloud-card">
-        <header><span class="tag">IP4</span></header>
-        <p class="cloud">
-          <span class="w1">Data Protection</span>
-          <span class="w2">Cloud</span>
-          <span class="w3">Password</span>
-          <span class="w1">Online Meeting</span>
-          <span class="w2">Phishing</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP5">
-      <article class="cloud-card">
-        <header><span class="tag">IP5</span></header>
-        <p class="cloud">
-          <span class="w1">Copyright</span>
-          <span class="w2">Building Code</span>
-          <span class="w3">Youth Protection</span>
-          <span class="w1">Temporary Structure</span>
-          <span class="w2">Standard</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP6">
-      <article class="cloud-card">
-        <header><span class="tag">IP6</span></header>
-        <p class="cloud">
-          <span class="w1">Feedback</span>
-          <span class="w2">Team Lead</span>
-          <span class="w3">Email</span>
-          <span class="w1">Cultural Gap</span>
-          <span class="w2">Briefing</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IP7">
-      <article class="cloud-card">
-        <header><span class="tag">IP7</span></header>
-        <p class="cloud">
-          <span class="w1">Accessibility</span>
-          <span class="w2">Inclusion</span>
-          <span class="w3">Eco Label</span>
-          <span class="w1">Local Sourcing</span>
-          <span class="w2">Awareness</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: EX27">
-      <article class="cloud-card">
-        <header><span class="tag">EX27</span></header>
-        <p class="cloud">
-          <span class="w1">Pitch</span>
-          <span class="w2">Role Play</span>
-          <span class="w3">Scenario</span>
-          <span class="w1">Terminology</span>
-          <span class="w2">Exam Task</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG">
-      <article class="cloud-card">
-        <header><span class="tag">ENG</span></header>
-        <p class="cloud">
-          <span class="w1">Stand</span>
-          <span class="w1">Small Talk</span>
-          <span class="w2">Name Badge</span>
-          <span class="w3">Directions</span>
-          <span class="w2">Business Card</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: SUP">
-      <article class="cloud-card">
-        <header><span class="tag">SUP</span></header>
-        <p class="cloud">
-          <span class="w1">Catering</span>
-          <span class="w1">Customs</span>
-          <span class="w3">Hybrid Event</span>
-          <span class="w1">Insurance</span>
-          <span class="w2">Accessibility</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PR">
-      <article class="cloud-card">
-        <header><span class="tag">PR</span></header>
-        <p class="cloud">
-          <span class="w3">Application</span>
-          <span class="w2">Induction</span>
-          <span class="w3">Mentor</span>
-          <span class="w1">Timesheet</span>
-          <span class="w1">Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AP">
-      <article class="cloud-card">
-        <header><span class="tag">AP</span></header>
-        <p class="cloud">
-          <span class="w2">Run Order</span>
-          <span class="w2">Confirmation Email</span>
-          <span class="w3">Phone Call</span>
-          <span class="w3">Minutes</span>
-          <span class="w3">Role-Play</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF1" aria-label="Zum Themenpool: LF1"><span class="lf-h"><span class="tag">LF1</span><b>Exploring And Presenting The Company</b><small lang="de">Den Betrieb erkunden und darstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Event Agency</span> <span class="w3">Venue</span> <span class="w2">Organization Chart</span> <span class="w3">Company Profile</span> <span class="w2">Team</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF2" aria-label="Zum Themenpool: LF2"><span class="lf-h"><span class="tag">LF2</span><b>Shaping Your Own Training</b><small lang="de">Die Berufsausbildung selbstverantwortlich mitgestalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Training Contract</span> <span class="w2">Report Book</span> <span class="w3">Rights</span> <span class="w3">Safety</span> <span class="w2">Career</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF3" aria-label="Zum Themenpool: LF3"><span class="lf-h"><span class="tag">LF3</span><b>Recording And Evaluating Business Processes</b><small lang="de">Geschäftsprozesse erfassen und auswerten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Revenue</span> <span class="w3">Invoice</span> <span class="w3">Key Figures</span> <span class="w1">Ticketing Software</span> <span class="w1">Budget</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF4" aria-label="Zum Themenpool: LF4"><span class="lf-h"><span class="tag">LF4</span><b>Analyzing Markets And Using Marketing Instruments</b><small lang="de">Märkte analysieren und Marketinginstrumente anwenden</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Target Group</span> <span class="w3">Marketing Mix</span> <span class="w1">SWOT</span> <span class="w3">Early Bird</span> <span class="w1">Flyer</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF5" aria-label="Zum Themenpool: LF5"><span class="lf-h"><span class="tag">LF5</span><b>Procuring And Managing Services And Goods</b><small lang="de">Dienstleistungen und Güter beschaffen und verwalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Request</span> <span class="w3">Offer Comparison</span> <span class="w3">Artist Booking</span> <span class="w2">Business Letter</span> <span class="w3">Contract</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF6" aria-label="Zum Themenpool: LF6"><span class="lf-h"><span class="tag">LF6</span><b>Finding Financing And Using Funds</b><small lang="de">Finanzquellen erschließen und Finanzmittel einsetzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Cost Plan</span> <span class="w2">Sponsoring</span> <span class="w3">Deposit</span> <span class="w1">Installment</span> <span class="w1">Break-Even</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF7" aria-label="Zum Themenpool: LF7"><span class="lf-h"><span class="tag">LF7</span><b>Planning, Running And Following Up Events</b><small lang="de">Veranstaltungen planen, durchführen und nachbereiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Run Sheet</span> <span class="w2">Checklist</span> <span class="w2">Permit</span> <span class="w1">Briefing</span> <span class="w1">Final Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF8" aria-label="Zum Themenpool: LF8"><span class="lf-h"><span class="tag">LF8</span><b>Designing Events As Part Of Corporate Communication</b><small lang="de">Veranstaltungen im Rahmen der integrierten Kommunikation eines Unternehmens konzipieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Corporate Identity</span> <span class="w3">Product Launch</span> <span class="w3">Branding</span> <span class="w3">Press Release</span> <span class="w2">Hashtag</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF9" aria-label="Zum Themenpool: LF9"><span class="lf-h"><span class="tag">LF9</span><b>Offering Services</b><small lang="de">Dienstleistungen anbieten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Package</span> <span class="w3">Quotation</span> <span class="w1">Negotiation</span> <span class="w1">Cancellation</span> <span class="w2">Complaint</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF10" aria-label="Zum Themenpool: LF10"><span class="lf-h"><span class="tag">LF10</span><b>Steering Business Processes For Success</b><small lang="de">Geschäftsprozesse erfolgsorientiert steuern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Cost Center</span> <span class="w1">Contribution Margin</span> <span class="w3">Variance</span> <span class="w1">Workflow</span> <span class="w2">Process</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF11" aria-label="Zum Themenpool: LF11"><span class="lf-h"><span class="tag">LF11</span><b>Handling Personnel Tasks</b><small lang="de">Personalwirtschaftliche Aufgaben wahrnehmen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Job Advertisement</span> <span class="w3">Freelancer</span> <span class="w3">Overtime</span> <span class="w3">Appraisal</span> <span class="w3">Interview</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF1-VT" aria-label="Zum Themenpool: LF1-VT"><span class="lf-h"><span class="tag">LF1-VT</span><b>Providing Event And Production Equipment</b><small lang="de">Veranstaltungs- und produktionstechnische Geräte und Bauelemente bereitstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Truss</span> <span class="w3">Moving Head</span> <span class="w3">Mixing Console</span> <span class="w2">Cable</span> <span class="w2">Equipment List</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF2-VT" aria-label="Zum Themenpool: LF2-VT"><span class="lf-h"><span class="tag">LF2-VT</span><b>Inspecting And Maintaining Equipment And Tools</b><small lang="de">Veranstaltungs- und produktionstechnische Geräte und Bauelemente sowie Arbeitsmittel prüfen und warten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Inspection</span> <span class="w1">Test Record</span> <span class="w3">Insulation</span> <span class="w1">Maintenance</span> <span class="w2">Fault Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF3-VT" aria-label="Zum Themenpool: LF3-VT"><span class="lf-h"><span class="tag">LF3-VT</span><b>Assessing Venues And Production Sites</b><small lang="de">Veranstaltungs- und Produktionsstätten beurteilen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Site Visit</span> <span class="w2">Floor Load</span> <span class="w3">Emergency Exit</span> <span class="w1">Power Supply</span> <span class="w3">House Rules</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF4-VT" aria-label="Zum Themenpool: LF4-VT"><span class="lf-h"><span class="tag">LF4-VT</span><b>Setting Up And Dismantling Systems And Structures</b><small lang="de">Veranstaltungs- und produktionstechnische Anlagen und Aufbauten auf- und abbauen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Rigging</span> <span class="w3">Chain Hoist</span> <span class="w3">Stage Deck</span> <span class="w1">Load-In</span> <span class="w2">Forklift</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF5-VT" aria-label="Zum Themenpool: LF5-VT"><span class="lf-h"><span class="tag">LF5-VT</span><b>Lighting Systems: Planning, Commissioning, Documenting</b><small lang="de">Beleuchtungstechnische Anlagen planen, in Betrieb nehmen und dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">DMX</span> <span class="w1">Cue List</span> <span class="w1">Dimmer</span> <span class="w3">Lighting Plot</span> <span class="w3">Follow Spot</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF6-VT" aria-label="Zum Themenpool: LF6-VT"><span class="lf-h"><span class="tag">LF6-VT</span><b>Media Systems: Planning, Commissioning, Documenting</b><small lang="de">Medientechnische Anlagen planen, in Betrieb nehmen und dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">LED Wall</span> <span class="w2">HDMI</span> <span class="w3">Live Stream</span> <span class="w3">Media Server</span> <span class="w1">Camera</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF7-VT" aria-label="Zum Themenpool: LF7-VT"><span class="lf-h"><span class="tag">LF7-VT</span><b>Stage Systems: Planning, Commissioning, Documenting</b><small lang="de">Bühnentechnische Anlagen planen, in Betrieb nehmen und dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Fly System</span> <span class="w2">Backdrop</span> <span class="w3">Stage Plan</span> <span class="w3">Standby</span> <span class="w2">Cue Light</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF8-VT" aria-label="Zum Themenpool: LF8-VT"><span class="lf-h"><span class="tag">LF8-VT</span><b>Sound Systems: Planning, Commissioning, Documenting</b><small lang="de">Beschallungstechnische Anlagen planen, in Betrieb nehmen und dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Sound Check</span> <span class="w3">Gain</span> <span class="w2">Feedback</span> <span class="w1">Line Array</span> <span class="w1">Signal Flow</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF9-VT" aria-label="Zum Themenpool: LF9-VT"><span class="lf-h"><span class="tag">LF9-VT</span><b>Designing And Delivering Events: Organization</b><small lang="de">Veranstaltungen organisatorisch konzipieren und realisieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Brief</span> <span class="w2">Crew Call</span> <span class="w1">Supplier</span> <span class="w1">Technical Rider</span> <span class="w2">Shift Plan</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF10-VT" aria-label="Zum Themenpool: LF10-VT"><span class="lf-h"><span class="tag">LF10-VT</span><b>Designing And Delivering Events: Technology</b><small lang="de">Veranstaltungen technisch konzipieren und realisieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Load Calculation</span> <span class="w1">System Drawing</span> <span class="w2">Show Day</span> <span class="w2">Power Cut</span> <span class="w1">Backup</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="LF11-VT" aria-label="Zum Themenpool: LF11-VT"><span class="lf-h"><span class="tag">LF11-VT</span><b>Designing And Delivering Events: Safety</b><small lang="de">Veranstaltungen sicherheitstechnisch konzipieren und realisieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Risk Assessment</span> <span class="w3">Evacuation</span> <span class="w2">Safety Harness</span> <span class="w1">Wind Load</span> <span class="w1">Accident Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP1" aria-label="Zum Themenpool: BP1"><span class="lf-h"><span class="tag">BP1</span><b>Creating Event Concepts</b><small lang="de">Veranstaltungskonzepte erstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Concept</span> <span class="w2">Pitch</span> <span class="w3">Target Group</span> <span class="w1">Milestone</span> <span class="w2">Budget</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP2" aria-label="Zum Themenpool: BP2"><span class="lf-h"><span class="tag">BP2</span><b>Implementing Event Concepts</b><small lang="de">Veranstaltungskonzepte operativ umsetzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Quotation</span> <span class="w2">Contract</span> <span class="w3">Permit</span> <span class="w1">Tender</span> <span class="w2">Negotiation</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP3" aria-label="Zum Themenpool: BP3"><span class="lf-h"><span class="tag">BP3</span><b>Preparing Events</b><small lang="de">Veranstaltungen vorbereiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Venue</span> <span class="w2">Ticketing</span> <span class="w3">Funding</span> <span class="w1">Staffing</span> <span class="w2">Timeline</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP4" aria-label="Zum Themenpool: BP4"><span class="lf-h"><span class="tag">BP4</span><b>Running Events</b><small lang="de">Veranstaltungen durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Run Sheet</span> <span class="w2">Rehearsal</span> <span class="w3">Load-In</span> <span class="w1">Complaint</span> <span class="w2">Strike</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP5" aria-label="Zum Themenpool: BP5"><span class="lf-h"><span class="tag">BP5</span><b>Following Up Events</b><small lang="de">Veranstaltungen nachbereiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Debrief</span> <span class="w2">Final Costing</span> <span class="w3">Licensing Fee</span> <span class="w1">Target-Actual</span> <span class="w2">Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP6" aria-label="Zum Themenpool: BP6"><span class="lf-h"><span class="tag">BP6</span><b>Coordinating Event Safety</b><small lang="de">Veranstaltungsrelevante Sicherheitsaspekte koordinieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Risk Assessment</span> <span class="w2">Evacuation</span> <span class="w3">Crowd Control</span> <span class="w1">Fire Safety</span> <span class="w2">Permit</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP7" aria-label="Zum Themenpool: BP7"><span class="lf-h"><span class="tag">BP7</span><b>Planning Event Technology</b><small lang="de">Einsatz von Veranstaltungstechnik planen und abstimmen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Rigging Plan</span> <span class="w2">Lighting Plot</span> <span class="w3">Stage Plan</span> <span class="w1">Sound Check</span> <span class="w2">Tech Rider</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP8" aria-label="Zum Themenpool: BP8"><span class="lf-h"><span class="tag">BP8</span><b>Commercial Control Instruments</b><small lang="de">Instrumente der kaufmännischen Steuerung anwenden</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Invoice</span> <span class="w2">Reminder</span> <span class="w3">Cost Center</span> <span class="w1">Controlling</span> <span class="w2">Tax</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="BP9" aria-label="Zum Themenpool: BP9"><span class="lf-h"><span class="tag">BP9</span><b>Developing And Implementing Marketing</b><small lang="de">Marketingmaßnahmen entwickeln und umsetzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Sponsor</span> <span class="w2">Campaign</span> <span class="w3">Target Audience</span> <span class="w1">Flyer</span> <span class="w2">Lead</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP1" aria-label="Zum Themenpool: IP1"><span class="lf-h"><span class="tag">IP1</span><b>Training Company, Vocational Training, Labor Law</b><small lang="de">Organisation des Ausbildungsbetriebes, Berufsbildung sowie Arbeits- und Tarifrecht</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Apprentice</span> <span class="w2">Payslip</span> <span class="w3">Works Council</span> <span class="w1">Contract</span> <span class="w2">Union</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP2" aria-label="Zum Themenpool: IP2"><span class="lf-h"><span class="tag">IP2</span><b>Occupational Health And Safety</b><small lang="de">Sicherheit und Gesundheit bei der Arbeit</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Hazard</span> <span class="w2">PPE</span> <span class="w3">Ergonomics</span> <span class="w1">First Aid</span> <span class="w2">Fire Exit</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP3" aria-label="Zum Themenpool: IP3"><span class="lf-h"><span class="tag">IP3</span><b>Environmental Protection And Sustainability</b><small lang="de">Umweltschutz und Nachhaltigkeit</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Recycling</span> <span class="w2">Energy Use</span> <span class="w3">Waste</span> <span class="w1">Footprint</span> <span class="w2">Green Event</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP4" aria-label="Zum Themenpool: IP4"><span class="lf-h"><span class="tag">IP4</span><b>The Digital Workplace</b><small lang="de">Digitalisierte Arbeitswelt</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Data Protection</span> <span class="w2">Cloud</span> <span class="w3">Password</span> <span class="w1">Online Meeting</span> <span class="w2">Phishing</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP5" aria-label="Zum Themenpool: IP5"><span class="lf-h"><span class="tag">IP5</span><b>Industry-Specific Legal Requirements</b><small lang="de">Umsetzen von branchenspezifischen rechtlichen Anforderungen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Copyright</span> <span class="w2">Building Code</span> <span class="w3">Youth Protection</span> <span class="w1">Temporary Structure</span> <span class="w2">Standard</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP6" aria-label="Zum Themenpool: IP6"><span class="lf-h"><span class="tag">IP6</span><b>Communication And Cooperation</b><small lang="de">Gestalten von Kommunikation und Kooperation</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Feedback</span> <span class="w2">Team Lead</span> <span class="w3">Email</span> <span class="w1">Cultural Gap</span> <span class="w2">Briefing</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="IP7" aria-label="Zum Themenpool: IP7"><span class="lf-h"><span class="tag">IP7</span><b>Promoting Sustainability</b><small lang="de">Fördern von Nachhaltigkeit</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Accessibility</span> <span class="w2">Inclusion</span> <span class="w3">Eco Label</span> <span class="w1">Local Sourcing</span> <span class="w2">Awareness</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="EX27" aria-label="Zum Themenpool: EX27"><span class="lf-h"><span class="tag">EX27</span><b>Exam Practice 2027</b><small lang="de">Prüfungsvorbereitung ab 2027</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Pitch</span> <span class="w2">Role Play</span> <span class="w3">Scenario</span> <span class="w1">Terminology</span> <span class="w2">Exam Task</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="ENG" aria-label="Zum Themenpool: ENG"><span class="lf-h"><span class="tag">ENG</span><b>English At Trade Fairs And Conferences</b><small lang="de">Englisch bei Messen und Kongressen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Stand</span> <span class="w1">Small Talk</span> <span class="w2">Name Badge</span> <span class="w3">Directions</span> <span class="w2">Business Card</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="SUP" aria-label="Zum Themenpool: SUP"><span class="lf-h"><span class="tag">SUP</span><b>Supplement: Event Technology And Logistics</b><small lang="de">Ergänzung: Veranstaltungstechnik und Logistik</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Catering</span> <span class="w1">Customs</span> <span class="w3">Hybrid Event</span> <span class="w1">Insurance</span> <span class="w2">Accessibility</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="PR" aria-label="Zum Themenpool: PR"><span class="lf-h"><span class="tag">PR</span><b>Work Placement And Starting Out</b><small lang="de">Praktikum und Berufseinstieg</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Application</span> <span class="w2">Induction</span> <span class="w3">Mentor</span> <span class="w1">Timesheet</span> <span class="w1">Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/events/gateway/#f0-pool" target="_top" data-tag="AP" aria-label="Zum Themenpool: AP"><span class="lf-h"><span class="tag">AP</span><b>Exam Preparation And Language Skills</b><small lang="de">Prüfungsvorbereitung und Sprachkompetenz</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Run Order</span> <span class="w2">Confirmation Email</span> <span class="w3">Phone Call</span> <span class="w3">Minutes</span> <span class="w3">Role-Play</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Events and Trade Fairs English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Events and Trade Fairs English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -905,4 +500,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 });
 </script>
 <script src="lesson-timer.js"></script>
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>

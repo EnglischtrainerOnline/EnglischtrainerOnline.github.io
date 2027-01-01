@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Automotive English Learning Gateway</title>
 <meta name="claude:search" content="Start page of the Automotive English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23160A08'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23E34B3B'%3EAU%3C/text%3E%3C/svg%3E">
@@ -159,6 +159,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#E34B3B"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -352,349 +417,44 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel AU">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1">
-      <article class="cloud-card">
-        <header><span class="tag">LF1</span></header>
-        <p class="cloud">
-          <span class="w2">Service Interval</span>
-          <span class="w1">Oil Filter</span>
-          <span class="w2">Tire Pressure</span>
-          <span class="w3">Inspection List</span>
-          <span class="w1">Service Manual</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2">
-      <article class="cloud-card">
-        <header><span class="tag">LF2</span></header>
-        <p class="cloud">
-          <span class="w1">Socket Set</span>
-          <span class="w2">Torque Wrench</span>
-          <span class="w1">Vehicle Lift</span>
-          <span class="w3">Brake Pads</span>
-          <span class="w2">Work Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3">
-      <article class="cloud-card">
-        <header><span class="tag">LF3</span></header>
-        <p class="cloud">
-          <span class="w3">Symptoms</span>
-          <span class="w1">Warning Light</span>
-          <span class="w2">Troubleshooting</span>
-          <span class="w2">Short Circuit</span>
-          <span class="w3">Test Drive</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4">
-      <article class="cloud-card">
-        <header><span class="tag">LF4</span></header>
-        <p class="cloud">
-          <span class="w1">Customer Wish</span>
-          <span class="w1">Alloy Wheels</span>
-          <span class="w2">Trailer Hitch</span>
-          <span class="w3">Retrofit</span>
-          <span class="w3">Installation Guide</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5">
-      <article class="cloud-card">
-        <header><span class="tag">LF5</span></header>
-        <p class="cloud">
-          <span class="w2">Spark Plug</span>
-          <span class="w1">Timing Belt</span>
-          <span class="w1">Coolant</span>
-          <span class="w1">Clutch</span>
-          <span class="w1">Handover</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6">
-      <article class="cloud-card">
-        <header><span class="tag">LF6</span></header>
-        <p class="cloud">
-          <span class="w1">Battery</span>
-          <span class="w1">Starter Motor</span>
-          <span class="w3">Alternator</span>
-          <span class="w2">Wiring Diagram</span>
-          <span class="w1">Oscilloscope</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7">
-      <article class="cloud-card">
-        <header><span class="tag">LF7</span></header>
-        <p class="cloud">
-          <span class="w3">Clutch Disc</span>
-          <span class="w3">Brake Disc</span>
-          <span class="w2">Shock Absorber</span>
-          <span class="w3">Catalytic Converter</span>
-          <span class="w3">Cost Estimate</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8">
-      <article class="cloud-card">
-        <header><span class="tag">LF8</span></header>
-        <p class="cloud">
-          <span class="w2">Sensor</span>
-          <span class="w1">Injector</span>
-          <span class="w1">Fault Code</span>
-          <span class="w2">Scan Tool</span>
-          <span class="w1">Exhaust Analysis</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9">
-      <article class="cloud-card">
-        <header><span class="tag">LF9</span></header>
-        <p class="cloud">
-          <span class="w2">Air Conditioning</span>
-          <span class="w1">Airbag</span>
-          <span class="w3">Radar Sensor</span>
-          <span class="w2">ABS</span>
-          <span class="w1">Software Update</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10">
-      <article class="cloud-card">
-        <header><span class="tag">LF10</span></header>
-        <p class="cloud">
-          <span class="w2">Steering Rack</span>
-          <span class="w3">Wheel Alignment</span>
-          <span class="w1">Brake Fluid</span>
-          <span class="w1">Wheel Balancing</span>
-          <span class="w2">Repair Order</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11">
-      <article class="cloud-card">
-        <header><span class="tag">LF11</span></header>
-        <p class="cloud">
-          <span class="w3">CAN Bus</span>
-          <span class="w1">Control Unit</span>
-          <span class="w1">Coding</span>
-          <span class="w1">Keyless Entry</span>
-          <span class="w3">Gateway</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12">
-      <article class="cloud-card">
-        <header><span class="tag">LF12</span></header>
-        <p class="cloud">
-          <span class="w3">Inspection</span>
-          <span class="w1">Brake Tester</span>
-          <span class="w3">Tachograph</span>
-          <span class="w1">Defects</span>
-          <span class="w1">Checklist</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13">
-      <article class="cloud-card">
-        <header><span class="tag">LF13</span></header>
-        <p class="cloud">
-          <span class="w1">Cylinder Head</span>
-          <span class="w3">Turbocharger</span>
-          <span class="w3">Oil Pump</span>
-          <span class="w2">Piston Ring</span>
-          <span class="w3">Gearbox</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: SH13">
-      <article class="cloud-card">
-        <header><span class="tag">SH13</span></header>
-        <p class="cloud">
-          <span class="w2">High Voltage</span>
-          <span class="w2">Battery Pack</span>
-          <span class="w3">Inverter</span>
-          <span class="w3">Charging Port</span>
-          <span class="w1">Insulation Test</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA11">
-      <article class="cloud-card">
-        <header><span class="tag">KA11</span></header>
-        <p class="cloud">
-          <span class="w3">Collision Damage</span>
-          <span class="w3">Measuring Bridge</span>
-          <span class="w1">Crumple Zone</span>
-          <span class="w3">Dent</span>
-          <span class="w3">Dimension Chart</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA12">
-      <article class="cloud-card">
-        <header><span class="tag">KA12</span></header>
-        <p class="cloud">
-          <span class="w1">Spot Welding</span>
-          <span class="w1">Straightening</span>
-          <span class="w2">Body Panel</span>
-          <span class="w3">Glass Adhesive</span>
-          <span class="w2">Seam Sealer</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA13">
-      <article class="cloud-card">
-        <header><span class="tag">KA13</span></header>
-        <p class="cloud">
-          <span class="w2">Base Coat</span>
-          <span class="w2">Clear Coat</span>
-          <span class="w3">Spray Booth</span>
-          <span class="w2">Filler</span>
-          <span class="w3">Vinyl Wrap</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF14">
-      <article class="cloud-card">
-        <header><span class="tag">LF14</span></header>
-        <p class="cloud">
-          <span class="w3">Retrofit</span>
-          <span class="w2">Dash Cam</span>
-          <span class="w1">Sports Exhaust</span>
-          <span class="w1">LPG Kit</span>
-          <span class="w2">Type Approval</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: SAF">
-      <article class="cloud-card">
-        <header><span class="tag">SAF</span></header>
-        <p class="cloud">
-          <span class="w3">Safety Glasses</span>
-          <span class="w1">Jack Stand</span>
-          <span class="w1">Fire Blanket</span>
-          <span class="w1">Spill Kit</span>
-          <span class="w1">Near Miss</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TOOL">
-      <article class="cloud-card">
-        <header><span class="tag">TOOL</span></header>
-        <p class="cloud">
-          <span class="w3">Impact Wrench</span>
-          <span class="w1">Scan Tool</span>
-          <span class="w1">Tire Changer</span>
-          <span class="w1">Engine Crane</span>
-          <span class="w2">Calibration</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: DIA">
-      <article class="cloud-card">
-        <header><span class="tag">DIA</span></header>
-        <p class="cloud">
-          <span class="w2">Intermittent Fault</span>
-          <span class="w3">Check Engine</span>
-          <span class="w2">Test Plan</span>
-          <span class="w3">Root Cause</span>
-          <span class="w1">Hotline</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CUS">
-      <article class="cloud-card">
-        <header><span class="tag">CUS</span></header>
-        <p class="cloud">
-          <span class="w1">Service Order</span>
-          <span class="w3">Estimate</span>
-          <span class="w2">Complaint</span>
-          <span class="w1">Courtesy Car</span>
-          <span class="w1">Handover</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG">
-      <article class="cloud-card">
-        <header><span class="tag">ENG</span></header>
-        <p class="cloud">
-          <span class="w3">Introduction</span>
-          <span class="w2">Instructions</span>
-          <span class="w3">Warnings</span>
-          <span class="w2">UK-US Terms</span>
-          <span class="w3">Presentation</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PRT">
-      <article class="cloud-card">
-        <header><span class="tag">PRT</span></header>
-        <p class="cloud">
-          <span class="w2">Part Number</span>
-          <span class="w1">Brake Pad</span>
-          <span class="w2">Stock</span>
-          <span class="w3">Warranty</span>
-          <span class="w3">Aftermarket</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: EV">
-      <article class="cloud-card">
-        <header><span class="tag">EV</span></header>
-        <p class="cloud">
-          <span class="w1">Wallbox</span>
-          <span class="w3">CCS Plug</span>
-          <span class="w3">Range</span>
-          <span class="w2">Lock-Out</span>
-          <span class="w3">Over-The-Air</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENV">
-      <article class="cloud-card">
-        <header><span class="tag">ENV</span></header>
-        <p class="cloud">
-          <span class="w1">Waste Oil</span>
-          <span class="w3">Emissions</span>
-          <span class="w3">Eco-Driving</span>
-          <span class="w2">Oil Separator</span>
-          <span class="w3">Biofuel</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CAR">
-      <article class="cloud-card">
-        <header><span class="tag">CAR</span></header>
-        <p class="cloud">
-          <span class="w3">Apprentice</span>
-          <span class="w2">CV</span>
-          <span class="w2">Interview</span>
-          <span class="w2">Master Mechanic</span>
-          <span class="w1">Work Abroad</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: EX">
-      <article class="cloud-card">
-        <header><span class="tag">EX</span></header>
-        <p class="cloud">
-          <span class="w3">Motorsport</span>
-          <span class="w3">Classic Car</span>
-          <span class="w1">Truck</span>
-          <span class="w3">Motorcycle</span>
-          <span class="w1">Robotaxi</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF1" aria-label="Zum Themenpool: LF1"><span class="lf-h"><span class="tag">LF1</span><b>Maintaining And Inspecting Vehicles And Systems To Specification</b><small lang="de">Fahrzeuge und Systeme nach Vorgaben warten und inspizieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Service Interval</span> <span class="w1">Oil Filter</span> <span class="w2">Tire Pressure</span> <span class="w3">Inspection List</span> <span class="w1">Service Manual</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF2" aria-label="Zum Themenpool: LF2"><span class="lf-h"><span class="tag">LF2</span><b>Testing, Removing, Replacing And Installing Simple Assemblies And Systems</b><small lang="de">Einfache Baugruppen und Systeme prüfen, demontieren, austauschen und montieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Socket Set</span> <span class="w2">Torque Wrench</span> <span class="w1">Vehicle Lift</span> <span class="w3">Brake Pads</span> <span class="w2">Work Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF3" aria-label="Zum Themenpool: LF3"><span class="lf-h"><span class="tag">LF3</span><b>Identifying And Eliminating Malfunctions</b><small lang="de">Funktionsstörungen identifizieren und beseitigen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Symptoms</span> <span class="w1">Warning Light</span> <span class="w2">Troubleshooting</span> <span class="w2">Short Circuit</span> <span class="w3">Test Drive</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF4" aria-label="Zum Themenpool: LF4"><span class="lf-h"><span class="tag">LF4</span><b>Carrying Out Conversions According To Customer Wishes</b><small lang="de">Umrüstarbeiten nach Kundenwünschen durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Customer Wish</span> <span class="w1">Alloy Wheels</span> <span class="w2">Trailer Hitch</span> <span class="w3">Retrofit</span> <span class="w3">Installation Guide</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF5" aria-label="Zum Themenpool: LF5"><span class="lf-h"><span class="tag">LF5</span><b>Carrying Out Inspections And Additional Work</b><small lang="de">Inspektionen und Zusatzarbeiten durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Spark Plug</span> <span class="w1">Timing Belt</span> <span class="w1">Coolant</span> <span class="w1">Clutch</span> <span class="w1">Handover</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF6" aria-label="Zum Themenpool: LF6"><span class="lf-h"><span class="tag">LF6</span><b>Diagnosing And Fixing Faults In Electrical, Charging And Starting Systems</b><small lang="de">Funktionsstörungen an Bordnetz-, Ladestrom- und Startsystemen diagnostizieren und beheben</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Battery</span> <span class="w1">Starter Motor</span> <span class="w3">Alternator</span> <span class="w2">Wiring Diagram</span> <span class="w1">Oscilloscope</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF7" aria-label="Zum Themenpool: LF7"><span class="lf-h"><span class="tag">LF7</span><b>Repairing Wear-Prone Assemblies And Systems</b><small lang="de">Verschleißbehaftete Baugruppen und Systeme instand setzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Clutch Disc</span> <span class="w3">Brake Disc</span> <span class="w2">Shock Absorber</span> <span class="w3">Catalytic Converter</span> <span class="w3">Cost Estimate</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF8" aria-label="Zum Themenpool: LF8"><span class="lf-h"><span class="tag">LF8</span><b>Diagnosing Mechatronic Engine Management Systems</b><small lang="de">Mechatronische Systeme des Antriebsmanagements diagnostizieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Sensor</span> <span class="w1">Injector</span> <span class="w1">Fault Code</span> <span class="w2">Scan Tool</span> <span class="w1">Exhaust Analysis</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF9" aria-label="Zum Themenpool: LF9"><span class="lf-h"><span class="tag">LF9</span><b>Servicing Comfort And Safety Systems</b><small lang="de">Serviceaufgaben an Komfort- und Sicherheitssystemen durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Air Conditioning</span> <span class="w1">Airbag</span> <span class="w3">Radar Sensor</span> <span class="w2">ABS</span> <span class="w1">Software Update</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF10" aria-label="Zum Themenpool: LF10"><span class="lf-h"><span class="tag">LF10</span><b>Repairing Damage To Chassis And Brake Systems</b><small lang="de">Schäden an Fahrwerks- und Bremssystemen instand setzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Steering Rack</span> <span class="w3">Wheel Alignment</span> <span class="w1">Brake Fluid</span> <span class="w1">Wheel Balancing</span> <span class="w2">Repair Order</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF11" aria-label="Zum Themenpool: LF11"><span class="lf-h"><span class="tag">LF11</span><b>Diagnosing And Repairing Networked Drive, Comfort And Safety Systems</b><small lang="de">Vernetzte Antriebs-, Komfort- und Sicherheitssysteme diagnostizieren und instand setzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">CAN Bus</span> <span class="w1">Control Unit</span> <span class="w1">Coding</span> <span class="w1">Keyless Entry</span> <span class="w3">Gateway</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF12" aria-label="Zum Themenpool: LF12"><span class="lf-h"><span class="tag">LF12</span><b>Preparing Vehicles For Safety Inspections And Acceptance Tests</b><small lang="de">Fahrzeuge für Sicherheitsprüfungen und Abnahmen vorbereiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Inspection</span> <span class="w1">Brake Tester</span> <span class="w3">Tachograph</span> <span class="w1">Defects</span> <span class="w1">Checklist</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF13" aria-label="Zum Themenpool: LF13"><span class="lf-h"><span class="tag">LF13</span><b>Repairing Drive Components</b><small lang="de">Antriebskomponenten reparieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Cylinder Head</span> <span class="w3">Turbocharger</span> <span class="w3">Oil Pump</span> <span class="w2">Piston Ring</span> <span class="w3">Gearbox</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="SH13" aria-label="Zum Themenpool: SH13"><span class="lf-h"><span class="tag">SH13</span><b>Testing And Repairing Components Of Hybrid And Electric Vehicles</b><small lang="de">Komponenten an Hybrid- und Elektrofahrzeugen prüfen und instand setzen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">High Voltage</span> <span class="w2">Battery Pack</span> <span class="w3">Inverter</span> <span class="w3">Charging Port</span> <span class="w1">Insulation Test</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="KA11" aria-label="Zum Themenpool: KA11"><span class="lf-h"><span class="tag">KA11</span><b>Analyzing Vehicle And Body Damage</b><small lang="de">Fahrzeug- und Karosserieschäden analysieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Collision Damage</span> <span class="w3">Measuring Bridge</span> <span class="w1">Crumple Zone</span> <span class="w3">Dent</span> <span class="w3">Dimension Chart</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="KA12" aria-label="Zum Themenpool: KA12"><span class="lf-h"><span class="tag">KA12</span><b>Repairing Damaged Vehicle Bodies</b><small lang="de">Beschädigte Fahrzeugkarosserien reparieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Spot Welding</span> <span class="w1">Straightening</span> <span class="w2">Body Panel</span> <span class="w3">Glass Adhesive</span> <span class="w2">Seam Sealer</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="KA13" aria-label="Zum Themenpool: KA13"><span class="lf-h"><span class="tag">KA13</span><b>Processing Body Surfaces And Equipment Parts</b><small lang="de">Karosserieoberflächen und Ausstattungsteile bearbeiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Base Coat</span> <span class="w2">Clear Coat</span> <span class="w3">Spray Booth</span> <span class="w2">Filler</span> <span class="w3">Vinyl Wrap</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="LF14" aria-label="Zum Themenpool: LF14"><span class="lf-h"><span class="tag">LF14</span><b>Retrofitting, Converting And Upgrading Systems And Components</b><small lang="de">Systeme und Komponenten aus-, um- und nachrüsten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Retrofit</span> <span class="w2">Dash Cam</span> <span class="w1">Sports Exhaust</span> <span class="w1">LPG Kit</span> <span class="w2">Type Approval</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="SAF" aria-label="Zum Themenpool: SAF"><span class="lf-h"><span class="tag">SAF</span><b>Workshop Safety</b><small lang="de">Sicherheit in der Werkstatt</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Safety Glasses</span> <span class="w1">Jack Stand</span> <span class="w1">Fire Blanket</span> <span class="w1">Spill Kit</span> <span class="w1">Near Miss</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="TOOL" aria-label="Zum Themenpool: TOOL"><span class="lf-h"><span class="tag">TOOL</span><b>Workshop Tools And Equipment</b><small lang="de">Werkstattwerkzeuge und Ausrüstung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Impact Wrench</span> <span class="w1">Scan Tool</span> <span class="w1">Tire Changer</span> <span class="w1">Engine Crane</span> <span class="w2">Calibration</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="DIA" aria-label="Zum Themenpool: DIA"><span class="lf-h"><span class="tag">DIA</span><b>Diagnostics And Troubleshooting</b><small lang="de">Diagnose und Fehlersuche</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Intermittent Fault</span> <span class="w3">Check Engine</span> <span class="w2">Test Plan</span> <span class="w3">Root Cause</span> <span class="w1">Hotline</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="CUS" aria-label="Zum Themenpool: CUS"><span class="lf-h"><span class="tag">CUS</span><b>Customer Service</b><small lang="de">Kundenservice in der Werkstatt</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Service Order</span> <span class="w3">Estimate</span> <span class="w2">Complaint</span> <span class="w1">Courtesy Car</span> <span class="w1">Handover</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="ENG" aria-label="Zum Themenpool: ENG"><span class="lf-h"><span class="tag">ENG</span><b>Workplace English</b><small lang="de">Arbeitsenglisch in der Kfz-Werkstatt</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Introduction</span> <span class="w2">Instructions</span> <span class="w3">Warnings</span> <span class="w2">UK-US Terms</span> <span class="w3">Presentation</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="PRT" aria-label="Zum Themenpool: PRT"><span class="lf-h"><span class="tag">PRT</span><b>Parts, Fluids And Ordering</b><small lang="de">Teile, Betriebsstoffe und Bestellung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Part Number</span> <span class="w1">Brake Pad</span> <span class="w2">Stock</span> <span class="w3">Warranty</span> <span class="w3">Aftermarket</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="EV" aria-label="Zum Themenpool: EV"><span class="lf-h"><span class="tag">EV</span><b>Electric And Hybrid Vehicles</b><small lang="de">Elektro- und Hybridfahrzeuge</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Wallbox</span> <span class="w3">CCS Plug</span> <span class="w3">Range</span> <span class="w2">Lock-Out</span> <span class="w3">Over-The-Air</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="ENV" aria-label="Zum Themenpool: ENV"><span class="lf-h"><span class="tag">ENV</span><b>Environment And Sustainability</b><small lang="de">Umwelt und Nachhaltigkeit</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Waste Oil</span> <span class="w3">Emissions</span> <span class="w3">Eco-Driving</span> <span class="w2">Oil Separator</span> <span class="w3">Biofuel</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="CAR" aria-label="Zum Themenpool: CAR"><span class="lf-h"><span class="tag">CAR</span><b>Careers In The Automotive Trade</b><small lang="de">Karriere im Kfz-Gewerbe</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Apprentice</span> <span class="w2">CV</span> <span class="w2">Interview</span> <span class="w2">Master Mechanic</span> <span class="w1">Work Abroad</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/automotive/gateway/#f0-pool" target="_top" data-tag="EX" aria-label="Zum Themenpool: EX"><span class="lf-h"><span class="tag">EX</span><b>Special Vehicles And New Developments</b><small lang="de">Sonderfahrzeuge und neue Entwicklungen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Motorsport</span> <span class="w3">Classic Car</span> <span class="w1">Truck</span> <span class="w3">Motorcycle</span> <span class="w1">Robotaxi</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Automotive English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Automotive English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -725,4 +485,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 });
 </script>
 <script src="lesson-timer.js"></script>
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>

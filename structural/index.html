@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Structural Engineering English Learning Gateway</title>
 <meta name="claude:search" content="Start page of the Structural Engineering English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C0816'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%238B61FF'%3ESE%3C/text%3E%3C/svg%3E">
@@ -160,6 +160,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#8B61FF"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -353,313 +418,41 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel SE">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1">
-      <article class="cloud-card">
-        <header><span class="tag">LF1</span></header>
-        <p class="cloud">
-          <span class="w2">Site Plan</span>
-          <span class="w3">Survey</span>
-          <span class="w1">Scale</span>
-          <span class="w3">Plot</span>
-          <span class="w3">Legend</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2">
-      <article class="cloud-card">
-        <header><span class="tag">LF2</span></header>
-        <p class="cloud">
-          <span class="w3">Excavation</span>
-          <span class="w3">Shoring</span>
-          <span class="w3">Soil</span>
-          <span class="w3">Groundwater</span>
-          <span class="w2">Earthwork</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3">
-      <article class="cloud-card">
-        <header><span class="tag">LF3</span></header>
-        <p class="cloud">
-          <span class="w3">Access Road</span>
-          <span class="w3">Gradient</span>
-          <span class="w3">Paving</span>
-          <span class="w1">Drainage</span>
-          <span class="w1">Ramp</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4">
-      <article class="cloud-card">
-        <header><span class="tag">LF4</span></header>
-        <p class="cloud">
-          <span class="w3">Measured Survey</span>
-          <span class="w3">Laser Scanner</span>
-          <span class="w1">Crack</span>
-          <span class="w3">Field Sketch</span>
-          <span class="w2">Data Sheet</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5">
-      <article class="cloud-card">
-        <header><span class="tag">LF5</span></header>
-        <p class="cloud">
-          <span class="w2">Floor Plan</span>
-          <span class="w2">Dimension</span>
-          <span class="w1">Room Schedule</span>
-          <span class="w3">Wall</span>
-          <span class="w2">Door</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6">
-      <article class="cloud-card">
-        <header><span class="tag">LF6</span></header>
-        <p class="cloud">
-          <span class="w2">Foundation</span>
-          <span class="w3">Basement Wall</span>
-          <span class="w1">Waterproofing</span>
-          <span class="w2">Footing</span>
-          <span class="w1">Slab</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7">
-      <article class="cloud-card">
-        <header><span class="tag">LF7</span></header>
-        <p class="cloud">
-          <span class="w2">Timber Frame</span>
-          <span class="w3">Rafter</span>
-          <span class="w3">Roof Truss</span>
-          <span class="w2">Joint</span>
-          <span class="w2">Model</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8">
-      <article class="cloud-card">
-        <header><span class="tag">LF8</span></header>
-        <p class="cloud">
-          <span class="w1">Concrete</span>
-          <span class="w2">Beam</span>
-          <span class="w2">Stirrup</span>
-          <span class="w1">Bending Moment</span>
-          <span class="w2">Formwork</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9">
-      <article class="cloud-card">
-        <header><span class="tag">LF9</span></header>
-        <p class="cloud">
-          <span class="w3">Stairs</span>
-          <span class="w2">Tread</span>
-          <span class="w3">Riser</span>
-          <span class="w3">Ramp</span>
-          <span class="w2">Landing</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10-AR">
-      <article class="cloud-card">
-        <header><span class="tag">LF10-AR</span></header>
-        <p class="cloud">
-          <span class="w3">Building Permit</span>
-          <span class="w2">Application</span>
-          <span class="w3">Zoning Plan</span>
-          <span class="w2">Site Coverage</span>
-          <span class="w2">Authority</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11-AR">
-      <article class="cloud-card">
-        <header><span class="tag">LF11-AR</span></header>
-        <p class="cloud">
-          <span class="w3">Masonry</span>
-          <span class="w3">Floor Slab</span>
-          <span class="w3">U-Value</span>
-          <span class="w2">Insulation</span>
-          <span class="w2">Wall Detail</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12-AR">
-      <article class="cloud-card">
-        <header><span class="tag">LF12-AR</span></header>
-        <p class="cloud">
-          <span class="w3">Skeleton Frame</span>
-          <span class="w3">Column</span>
-          <span class="w3">Curtain Wall</span>
-          <span class="w2">Fire Protection</span>
-          <span class="w3">Clash Check</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13-AR">
-      <article class="cloud-card">
-        <header><span class="tag">LF13-AR</span></header>
-        <p class="cloud">
-          <span class="w1">Drywall</span>
-          <span class="w1">Screed</span>
-          <span class="w2">Door Schedule</span>
-          <span class="w2">Floor Finish</span>
-          <span class="w2">Room Book</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF14-AR">
-      <article class="cloud-card">
-        <header><span class="tag">LF14-AR</span></header>
-        <p class="cloud">
-          <span class="w1">Roof Layers</span>
-          <span class="w3">Green Roof</span>
-          <span class="w1">Gutter</span>
-          <span class="w3">Solar Panel</span>
-          <span class="w3">Ridge Detail</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10-IB">
-      <article class="cloud-card">
-        <header><span class="tag">LF10-IB</span></header>
-        <p class="cloud">
-          <span class="w2">Load Case</span>
-          <span class="w2">Bending</span>
-          <span class="w1">Shear</span>
-          <span class="w3">Anchorage</span>
-          <span class="w2">Reinforcement</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11-IB">
-      <article class="cloud-card">
-        <header><span class="tag">LF11-IB</span></header>
-        <p class="cloud">
-          <span class="w2">Column</span>
-          <span class="w3">Shear Wall</span>
-          <span class="w2">Rebar Model</span>
-          <span class="w2">Quantity</span>
-          <span class="w2">Pour Sequence</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12-IB">
-      <article class="cloud-card">
-        <header><span class="tag">LF12-IB</span></header>
-        <p class="cloud">
-          <span class="w3">Flat Slab</span>
-          <span class="w2">Precast</span>
-          <span class="w1">Tendon</span>
-          <span class="w2">Concrete Stair</span>
-          <span class="w3">Drawing Set</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13-IB">
-      <article class="cloud-card">
-        <header><span class="tag">LF13-IB</span></header>
-        <p class="cloud">
-          <span class="w2">Steel Section</span>
-          <span class="w2">Weld</span>
-          <span class="w2">Glulam</span>
-          <span class="w2">Base Plate</span>
-          <span class="w1">Erection</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10-TV">
-      <article class="cloud-card">
-        <header><span class="tag">LF10-TV</span></header>
-        <p class="cloud">
-          <span class="w2">Road</span>
-          <span class="w2">Alignment</span>
-          <span class="w1">Roundabout</span>
-          <span class="w3">Cross Section</span>
-          <span class="w3">Traffic Volume</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11-TV">
-      <article class="cloud-card">
-        <header><span class="tag">LF11-TV</span></header>
-        <p class="cloud">
-          <span class="w1">Subgrade</span>
-          <span class="w2">Base Course</span>
-          <span class="w3">Asphalt</span>
-          <span class="w1">Curb</span>
-          <span class="w2">Paving Stone</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12-TV">
-      <article class="cloud-card">
-        <header><span class="tag">LF12-TV</span></header>
-        <p class="cloud">
-          <span class="w3">Sewer</span>
-          <span class="w3">Manhole</span>
-          <span class="w2">Water Main</span>
-          <span class="w3">Pumping Station</span>
-          <span class="w1">Utility Line</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13-TV">
-      <article class="cloud-card">
-        <header><span class="tag">LF13-TV</span></header>
-        <p class="cloud">
-          <span class="w3">Planting Plan</span>
-          <span class="w2">Lawn</span>
-          <span class="w3">Retaining Wall</span>
-          <span class="w2">Green Area</span>
-          <span class="w3">Tree</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PR">
-      <article class="cloud-card">
-        <header><span class="tag">PR</span></header>
-        <p class="cloud">
-          <span class="w1">Internship</span>
-          <span class="w2">Site Visit</span>
-          <span class="w2">Hard Hat</span>
-          <span class="w2">Site Diary</span>
-          <span class="w2">Planning Office</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AP">
-      <article class="cloud-card">
-        <header><span class="tag">AP</span></header>
-        <p class="cloud">
-          <span class="w1">Presentation</span>
-          <span class="w2">Exam Task</span>
-          <span class="w2">Examiner</span>
-          <span class="w3">Sketch</span>
-          <span class="w1">Time Limit</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG">
-      <article class="cloud-card">
-        <header><span class="tag">ENG</span></header>
-        <p class="cloud">
-          <span class="w2">Email</span>
-          <span class="w1">Meeting</span>
-          <span class="w2">Agenda</span>
-          <span class="w1">Specification</span>
-          <span class="w2">Imperial Unit</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF1" aria-label="Zum Themenpool: LF1"><span class="lf-h"><span class="tag">LF1</span><b>Creating Site Plans</b><small lang="de">Lagepläne erstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Site Plan</span> <span class="w3">Survey</span> <span class="w1">Scale</span> <span class="w3">Plot</span> <span class="w3">Legend</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF2" aria-label="Zum Themenpool: LF2"><span class="lf-h"><span class="tag">LF2</span><b>Planning Excavations</b><small lang="de">Baugruben planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Excavation</span> <span class="w3">Shoring</span> <span class="w3">Soil</span> <span class="w3">Groundwater</span> <span class="w2">Earthwork</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF3" aria-label="Zum Themenpool: LF3"><span class="lf-h"><span class="tag">LF3</span><b>Planning Access Roads And Paths</b><small lang="de">Zufahrten und Wege planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Access Road</span> <span class="w3">Gradient</span> <span class="w3">Paving</span> <span class="w1">Drainage</span> <span class="w1">Ramp</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF4" aria-label="Zum Themenpool: LF4"><span class="lf-h"><span class="tag">LF4</span><b>Documenting Existing Buildings</b><small lang="de">Bauwerke im Bestand dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Measured Survey</span> <span class="w3">Laser Scanner</span> <span class="w1">Crack</span> <span class="w3">Field Sketch</span> <span class="w2">Data Sheet</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF5" aria-label="Zum Themenpool: LF5"><span class="lf-h"><span class="tag">LF5</span><b>Designing Floor Plans</b><small lang="de">Grundrisse von Bauwerken konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Floor Plan</span> <span class="w2">Dimension</span> <span class="w1">Room Schedule</span> <span class="w3">Wall</span> <span class="w2">Door</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF6" aria-label="Zum Themenpool: LF6"><span class="lf-h"><span class="tag">LF6</span><b>Designing Below-Ground Building Parts</b><small lang="de">Erdberührende Bauteile konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Foundation</span> <span class="w3">Basement Wall</span> <span class="w1">Waterproofing</span> <span class="w2">Footing</span> <span class="w1">Slab</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF7" aria-label="Zum Themenpool: LF7"><span class="lf-h"><span class="tag">LF7</span><b>Designing Timber Walls And Roof Structures With Models</b><small lang="de">Wand- und Dachtragwerke aus Holz modellbasiert konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Timber Frame</span> <span class="w3">Rafter</span> <span class="w3">Roof Truss</span> <span class="w2">Joint</span> <span class="w2">Model</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF8" aria-label="Zum Themenpool: LF8"><span class="lf-h"><span class="tag">LF8</span><b>Designing Reinforced Concrete Beams</b><small lang="de">Stahlbetonbalken konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Concrete</span> <span class="w2">Beam</span> <span class="w2">Stirrup</span> <span class="w1">Bending Moment</span> <span class="w2">Formwork</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF9" aria-label="Zum Themenpool: LF9"><span class="lf-h"><span class="tag">LF9</span><b>Designing Stairs And Ramps With Models</b><small lang="de">Treppen und Rampen modellbasiert konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Stairs</span> <span class="w2">Tread</span> <span class="w3">Riser</span> <span class="w3">Ramp</span> <span class="w2">Landing</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF10-AR" aria-label="Zum Themenpool: LF10-AR"><span class="lf-h"><span class="tag">LF10-AR</span><b>Preparing Building Permit Applications</b><small lang="de">Bauanträge erstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Building Permit</span> <span class="w2">Application</span> <span class="w3">Zoning Plan</span> <span class="w2">Site Coverage</span> <span class="w2">Authority</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF11-AR" aria-label="Zum Themenpool: LF11-AR"><span class="lf-h"><span class="tag">LF11-AR</span><b>Planning Solid Walls And Floors</b><small lang="de">Wände und Decken in Massivbauweise planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Masonry</span> <span class="w3">Floor Slab</span> <span class="w3">U-Value</span> <span class="w2">Insulation</span> <span class="w2">Wall Detail</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF12-AR" aria-label="Zum Themenpool: LF12-AR"><span class="lf-h"><span class="tag">LF12-AR</span><b>Designing Skeleton Frame Buildings With Models</b><small lang="de">Skelettbauten modellbasiert konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Skeleton Frame</span> <span class="w3">Column</span> <span class="w3">Curtain Wall</span> <span class="w2">Fire Protection</span> <span class="w3">Clash Check</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF13-AR" aria-label="Zum Themenpool: LF13-AR"><span class="lf-h"><span class="tag">LF13-AR</span><b>Planning Interior Fit-Out</b><small lang="de">Innenausbau von Bauwerken planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Drywall</span> <span class="w1">Screed</span> <span class="w2">Door Schedule</span> <span class="w2">Floor Finish</span> <span class="w2">Room Book</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF14-AR" aria-label="Zum Themenpool: LF14-AR"><span class="lf-h"><span class="tag">LF14-AR</span><b>Planning Roof Structures Of Buildings</b><small lang="de">Dachaufbau von Bauwerken planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Roof Layers</span> <span class="w3">Green Roof</span> <span class="w1">Gutter</span> <span class="w3">Solar Panel</span> <span class="w3">Ridge Detail</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF10-IB" aria-label="Zum Themenpool: LF10-IB"><span class="lf-h"><span class="tag">LF10-IB</span><b>Sizing Reinforced Concrete Beams</b><small lang="de">Stahlbetonbalken dimensionieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Load Case</span> <span class="w2">Bending</span> <span class="w1">Shear</span> <span class="w3">Anchorage</span> <span class="w2">Reinforcement</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF11-IB" aria-label="Zum Themenpool: LF11-IB"><span class="lf-h"><span class="tag">LF11-IB</span><b>Designing Reinforced Concrete Walls And Columns With Models</b><small lang="de">Wände und Stützen aus Stahlbeton modellbasiert konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Column</span> <span class="w3">Shear Wall</span> <span class="w2">Rebar Model</span> <span class="w2">Quantity</span> <span class="w2">Pour Sequence</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF12-IB" aria-label="Zum Themenpool: LF12-IB"><span class="lf-h"><span class="tag">LF12-IB</span><b>Designing Reinforced Concrete Slabs And Stairs With Models</b><small lang="de">Decken und Treppen aus Stahlbeton modellbasiert konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Flat Slab</span> <span class="w2">Precast</span> <span class="w1">Tendon</span> <span class="w2">Concrete Stair</span> <span class="w3">Drawing Set</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF13-IB" aria-label="Zum Themenpool: LF13-IB"><span class="lf-h"><span class="tag">LF13-IB</span><b>Planning Steel And Timber Structures</b><small lang="de">Tragwerke aus Stahl und Holz planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Steel Section</span> <span class="w2">Weld</span> <span class="w2">Glulam</span> <span class="w2">Base Plate</span> <span class="w1">Erection</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF10-TV" aria-label="Zum Themenpool: LF10-TV"><span class="lf-h"><span class="tag">LF10-TV</span><b>Planning Transport Routes</b><small lang="de">Verkehrswege planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Road</span> <span class="w2">Alignment</span> <span class="w1">Roundabout</span> <span class="w3">Cross Section</span> <span class="w3">Traffic Volume</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF11-TV" aria-label="Zum Themenpool: LF11-TV"><span class="lf-h"><span class="tag">LF11-TV</span><b>Designing Road Superstructures</b><small lang="de">Oberbau von Verkehrswegen konstruieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Subgrade</span> <span class="w2">Base Course</span> <span class="w3">Asphalt</span> <span class="w1">Curb</span> <span class="w2">Paving Stone</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF12-TV" aria-label="Zum Themenpool: LF12-TV"><span class="lf-h"><span class="tag">LF12-TV</span><b>Planning Utility Lines And Water Management Structures</b><small lang="de">Infrastrukturleitungen und Bauwerke der Siedlungswasserwirtschaft planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Sewer</span> <span class="w3">Manhole</span> <span class="w2">Water Main</span> <span class="w3">Pumping Station</span> <span class="w1">Utility Line</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="LF13-TV" aria-label="Zum Themenpool: LF13-TV"><span class="lf-h"><span class="tag">LF13-TV</span><b>Planning Outdoor Areas</b><small lang="de">Außenanlagen planen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Planting Plan</span> <span class="w2">Lawn</span> <span class="w3">Retaining Wall</span> <span class="w2">Green Area</span> <span class="w3">Tree</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="PR" aria-label="Zum Themenpool: PR"><span class="lf-h"><span class="tag">PR</span><b>Internship And Work Placement</b><small lang="de">Praktikum im Planungsbüro</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Internship</span> <span class="w2">Site Visit</span> <span class="w2">Hard Hat</span> <span class="w2">Site Diary</span> <span class="w2">Planning Office</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="AP" aria-label="Zum Themenpool: AP"><span class="lf-h"><span class="tag">AP</span><b>Final Examination Preparation</b><small lang="de">Prüfungsvorbereitung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Presentation</span> <span class="w2">Exam Task</span> <span class="w2">Examiner</span> <span class="w3">Sketch</span> <span class="w1">Time Limit</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/structural/gateway/#f0-pool" target="_top" data-tag="ENG" aria-label="Zum Themenpool: ENG"><span class="lf-h"><span class="tag">ENG</span><b>Workplace English In The Planning Office</b><small lang="de">Arbeitsenglisch im Planungsbüro</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Email</span> <span class="w1">Meeting</span> <span class="w2">Agenda</span> <span class="w1">Specification</span> <span class="w2">Imperial Unit</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Structural Engineering English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Structural Engineering English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -692,4 +485,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 <script src="lesson-timer.js"></script>
 </body></html>
 
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>

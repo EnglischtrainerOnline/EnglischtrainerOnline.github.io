@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nursing and Care English Learning Gateway (Cover)</title>
 <meta name="claude:search" content="Start page of the Nursing and Care English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A1517'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23B8F2E6'%3ENC%3C/text%3E%3C/svg%3E">
@@ -159,6 +159,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#B8F2E6"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -352,447 +417,45 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel NC">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE01">
-      <article class="cloud-card">
-        <header><span class="tag">CE01</span></header>
-        <p class="cloud">
-          <span class="w1">Trainee</span>
-          <span class="w1">Nursing School</span>
-          <span class="w3">Shift</span>
-          <span class="w3">Placement</span>
-          <span class="w1">Mentor</span>
-          <span class="w2">Career Change</span>
-          <span class="w2">Duty</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE02">
-      <article class="cloud-card">
-        <header><span class="tag">CE02</span></header>
-        <p class="cloud">
-          <span class="w2">Transfer</span>
-          <span class="w3">Walker</span>
-          <span class="w2">Wheelchair</span>
-          <span class="w1">Bed Bath</span>
-          <span class="w3">Repositioning</span>
-          <span class="w3">Grooming</span>
-          <span class="w3">Continence</span>
-          <span class="w2">Hoist</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE03">
-      <article class="cloud-card">
-        <header><span class="tag">CE03</span></header>
-        <p class="cloud">
-          <span class="w2">Open Question</span>
-          <span class="w1">Active Listening</span>
-          <span class="w1">Empathy</span>
-          <span class="w1">Reassure</span>
-          <span class="w3">Feedback</span>
-          <span class="w1">Clarify</span>
-          <span class="w1">Body Language</span>
-          <span class="w1">Consent</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE04">
-      <article class="cloud-card">
-        <header><span class="tag">CE04</span></header>
-        <p class="cloud">
-          <span class="w3">Prevention</span>
-          <span class="w1">Vaccination</span>
-          <span class="w2">Nutrition</span>
-          <span class="w2">Screening</span>
-          <span class="w3">Risk Factor</span>
-          <span class="w2">Hygiene</span>
-          <span class="w3">Counseling</span>
-          <span class="w3">Blood Pressure</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE05">
-      <article class="cloud-card">
-        <header><span class="tag">CE05</span></header>
-        <p class="cloud">
-          <span class="w2">Vital Signs</span>
-          <span class="w3">Pulse</span>
-          <span class="w2">Wound Dressing</span>
-          <span class="w1">Medication</span>
-          <span class="w2">IV Drip</span>
-          <span class="w1">Hand Hygiene</span>
-          <span class="w1">Admission</span>
-          <span class="w2">Care Plan</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE06">
-      <article class="cloud-card">
-        <header><span class="tag">CE06</span></header>
-        <p class="cloud">
-          <span class="w3">Emergency</span>
-          <span class="w3">Resuscitation</span>
-          <span class="w1">Unconscious</span>
-          <span class="w1">Chest Pain</span>
-          <span class="w1">Bleeding</span>
-          <span class="w2">Shock</span>
-          <span class="w1">Defibrillator</span>
-          <span class="w1">Ambulance</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE07">
-      <article class="cloud-card">
-        <header><span class="tag">CE07</span></header>
-        <p class="cloud">
-          <span class="w1">Rehabilitation</span>
-          <span class="w2">Physical Therapy</span>
-          <span class="w3">Occupational Therapy</span>
-          <span class="w1">Goal</span>
-          <span class="w2">Recovery</span>
-          <span class="w3">Cane</span>
-          <span class="w3">Progress</span>
-          <span class="w3">Independence</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE08">
-      <article class="cloud-card">
-        <header><span class="tag">CE08</span></header>
-        <p class="cloud">
-          <span class="w1">Pain Scale</span>
-          <span class="w3">Palliative Care</span>
-          <span class="w2">Hospice</span>
-          <span class="w1">Grief</span>
-          <span class="w3">Dignity</span>
-          <span class="w3">Chronic Illness</span>
-          <span class="w2">Last Wishes</span>
-          <span class="w2">Condolences</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE09">
-      <article class="cloud-card">
-        <header><span class="tag">CE09</span></header>
-        <p class="cloud">
-          <span class="w1">Daily Routine</span>
-          <span class="w1">Activity</span>
-          <span class="w1">Home Visit</span>
-          <span class="w1">Independence</span>
-          <span class="w2">Social Life</span>
-          <span class="w3">Preferences</span>
-          <span class="w3">Meal</span>
-          <span class="w1">Companionship</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE10">
-      <article class="cloud-card">
-        <header><span class="tag">CE10</span></header>
-        <p class="cloud">
-          <span class="w1">Infant</span>
-          <span class="w3">Toddler</span>
-          <span class="w2">Teenager</span>
-          <span class="w3">Parent</span>
-          <span class="w3">Growth</span>
-          <span class="w3">Fever</span>
-          <span class="w3">Development</span>
-          <span class="w3">Pediatric Unit</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CE11">
-      <article class="cloud-card">
-        <header><span class="tag">CE11</span></header>
-        <p class="cloud">
-          <span class="w1">Dementia</span>
-          <span class="w1">Depression</span>
-          <span class="w1">Anxiety</span>
-          <span class="w2">Delirium</span>
-          <span class="w3">Confusion</span>
-          <span class="w2">De-Escalation</span>
-          <span class="w2">Memory Loss</span>
-          <span class="w1">Calm Voice</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AT">
-      <article class="cloud-card">
-        <header><span class="tag">AT</span></header>
-        <p class="cloud">
-          <span class="w3">Care Assistant</span>
-          <span class="w1">Nursing Assistant</span>
-          <span class="w2">Care Allowance</span>
-          <span class="w1">Care Home</span>
-          <span class="w3">Home Care</span>
-          <span class="w3">Apprenticeship</span>
-          <span class="w3">Qualification</span>
-          <span class="w2">Registered Nurse</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: NE">
-      <article class="cloud-card">
-        <header><span class="tag">NE</span></header>
-        <p class="cloud">
-          <span class="w3">Feeling Okay?</span>
-          <span class="w2">Helping</span>
-          <span class="w1">Deep Breath</span>
-          <span class="w3">Any Pain?</span>
-          <span class="w2">Call Button</span>
-          <span class="w2">One Moment</span>
-          <span class="w2">Sit Up</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: MT">
-      <article class="cloud-card">
-        <header><span class="tag">MT</span></header>
-        <p class="cloud">
-          <span class="w1">Heart</span>
-          <span class="w1">Lung</span>
-          <span class="w2">Kidney</span>
-          <span class="w1">Liver</span>
-          <span class="w1">Bone</span>
-          <span class="w1">Joint</span>
-          <span class="w3">Symptom</span>
-          <span class="w2">Diagnosis</span>
-          <span class="w2">Prefix</span>
-          <span class="w2">Suffix</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: HD">
-      <article class="cloud-card">
-        <header><span class="tag">HD</span></header>
-        <p class="cloud">
-          <span class="w2">Handover</span>
-          <span class="w2">SBAR</span>
-          <span class="w1">Care Note</span>
-          <span class="w2">Chart</span>
-          <span class="w2">Report</span>
-          <span class="w2">Incident</span>
-          <span class="w3">Physician</span>
-          <span class="w2">Orders</span>
-          <span class="w3">Documentation</span>
-          <span class="w2">Referral</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: HS">
-      <article class="cloud-card">
-        <header><span class="tag">HS</span></header>
-        <p class="cloud">
-          <span class="w3">Hand Hygiene</span>
-          <span class="w3">Gloves</span>
-          <span class="w2">Face Mask</span>
-          <span class="w2">Sharps</span>
-          <span class="w1">Back Injury</span>
-          <span class="w3">Lifting</span>
-          <span class="w1">Disinfectant</span>
-          <span class="w1">Fire Exit</span>
-          <span class="w2">Hazard</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: IN">
-      <article class="cloud-card">
-        <header><span class="tag">IN</span></header>
-        <p class="cloud">
-          <span class="w3">Interpreter</span>
-          <span class="w3">Translation App</span>
-          <span class="w2">Plain English</span>
-          <span class="w1">Culture</span>
-          <span class="w1">Religion</span>
-          <span class="w1">Diet</span>
-          <span class="w2">Language Barrier</span>
-          <span class="w1">Patient Rights</span>
-          <span class="w1">Teamwork</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WK">
-      <article class="cloud-card">
-        <header><span class="tag">WK</span></header>
-        <p class="cloud">
-          <span class="w2">CV</span>
-          <span class="w2">Cover Letter</span>
-          <span class="w2">Interview</span>
-          <span class="w2">Internship</span>
-          <span class="w3">Reference</span>
-          <span class="w1">Qualification</span>
-          <span class="w2">Job Offer</span>
-          <span class="w1">Continuing Education</span>
-          <span class="w3">Exchange</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA1">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 1</span></header>
-        <p class="cloud">
-          <span class="w1">Trainee</span>
-          <span class="w2">Shift</span>
-          <span class="w3">Team</span>
-          <span class="w1">Ward</span>
-          <span class="w2">Role</span>
-          <span class="w3">Uniform</span>
-          <span class="w1">Mentor</span>
-          <span class="w2">Rules</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA2">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 2</span></header>
-        <p class="cloud">
-          <span class="w1">Washing</span>
-          <span class="w2">Dressing</span>
-          <span class="w3">Walking Frame</span>
-          <span class="w1">Turning</span>
-          <span class="w2">Pressure Ulcer</span>
-          <span class="w3">Fall</span>
-          <span class="w1">Bedpan</span>
-          <span class="w2">Meal</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA3">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 3</span></header>
-        <p class="cloud">
-          <span class="w1">Listening</span>
-          <span class="w2">Open Question</span>
-          <span class="w3">Feedback</span>
-          <span class="w1">Reflection</span>
-          <span class="w2">Plain Language</span>
-          <span class="w3">Interpreter</span>
-          <span class="w1">Understood?</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA4">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 4</span></header>
-        <p class="cloud">
-          <span class="w1">Hand Hygiene</span>
-          <span class="w2">Prevention</span>
-          <span class="w3">Vaccination</span>
-          <span class="w1">Nutrition</span>
-          <span class="w2">Fluids</span>
-          <span class="w3">Exercise</span>
-          <span class="w1">Screening</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA5">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 5</span></header>
-        <p class="cloud">
-          <span class="w1">Blood Pressure</span>
-          <span class="w2">Pulse</span>
-          <span class="w3">Temperature</span>
-          <span class="w1">Wound</span>
-          <span class="w2">Dressing</span>
-          <span class="w3">Pain Scale</span>
-          <span class="w1">Medication</span>
-          <span class="w2">Report</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA6">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 6</span></header>
-        <p class="cloud">
-          <span class="w1">Emergency</span>
-          <span class="w2">Call Button</span>
-          <span class="w3">Help</span>
-          <span class="w1">Resuscitation</span>
-          <span class="w2">Calm</span>
-          <span class="w3">Alarm</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA7">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 7</span></header>
-        <p class="cloud">
-          <span class="w1">Rehab</span>
-          <span class="w2">Exercise</span>
-          <span class="w3">Therapist</span>
-          <span class="w1">Aid</span>
-          <span class="w2">Progress</span>
-          <span class="w3">Goal</span>
-          <span class="w1">Team</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA8">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 8</span></header>
-        <p class="cloud">
-          <span class="w1">Palliative</span>
-          <span class="w2">Comfort</span>
-          <span class="w3">Relatives</span>
-          <span class="w1">Grief</span>
-          <span class="w2">Respect</span>
-          <span class="w3">Farewell</span>
-          <span class="w1">Support</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFA9">
-      <article class="cloud-card">
-        <header><span class="tag">PFA 9</span></header>
-        <p class="cloud">
-          <span class="w1">Routine</span>
-          <span class="w2">Dementia</span>
-          <span class="w3">Memory</span>
-          <span class="w1">Hobby</span>
-          <span class="w2">Culture</span>
-          <span class="w3">Home</span>
-          <span class="w1">Preferences</span>
-          <span class="w2">Company</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PFAP">
-      <article class="cloud-card">
-        <header><span class="tag">PFA P</span></header>
-        <p class="cloud">
-          <span class="w1">Acute Ward</span>
-          <span class="w2">Care Home</span>
-          <span class="w3">First Day</span>
-          <span class="w1">Placement</span>
-          <span class="w2">Report</span>
-          <span class="w3">Training Provider</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: Extras">
-      <article class="cloud-card">
-        <header><span class="tag">Extras</span></header>
-        <p class="cloud">
-          <span class="w2">Grammar</span>
-          <span class="w1">Tasks</span>
-          <span class="w2">Prompts</span>
-          <span class="w3">Feedback</span>
-          <span class="w3">Roleplay</span>
-          <span class="w3">Polite Requests</span>
-          <span class="w3">Quiz</span>
-          <span class="w1">Karten</span>
-          <span class="w1">Self-Study</span>
-          <span class="w3">AI Tools</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE01" aria-label="Zum Themenpool: CE01"><span class="lf-h"><span class="tag">CE01</span><b>Starting Your Training: Becoming A Nurse</b><small lang="de">Ausbildungsstart – Pflegefachfrau/Pflegefachmann werden</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Trainee</span> <span class="w1">Nursing School</span> <span class="w3">Shift</span> <span class="w3">Placement</span> <span class="w1">Mentor</span> <span class="w2">Career Change</span> <span class="w2">Duty</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE02" aria-label="Zum Themenpool: CE02"><span class="lf-h"><span class="tag">CE02</span><b>Supporting People With Movement And Self-Care</b><small lang="de">Zu pflegende Menschen in der Bewegung und Selbstversorgung unterstützen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Transfer</span> <span class="w3">Walker</span> <span class="w2">Wheelchair</span> <span class="w1">Bed Bath</span> <span class="w3">Repositioning</span> <span class="w3">Grooming</span> <span class="w3">Continence</span> <span class="w2">Hoist</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE03" aria-label="Zum Themenpool: CE03"><span class="lf-h"><span class="tag">CE03</span><b>Reflecting On First Care Experiences And Communicating To Understand</b><small lang="de">Erste Pflegeerfahrungen reflektieren – verständigungsorientiert kommunizieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Open Question</span> <span class="w1">Active Listening</span> <span class="w1">Empathy</span> <span class="w1">Reassure</span> <span class="w3">Feedback</span> <span class="w1">Clarify</span> <span class="w1">Body Language</span> <span class="w1">Consent</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE04" aria-label="Zum Themenpool: CE04"><span class="lf-h"><span class="tag">CE04</span><b>Promoting Health And Preventing Illness</b><small lang="de">Gesundheit fördern und präventiv handeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Prevention</span> <span class="w1">Vaccination</span> <span class="w2">Nutrition</span> <span class="w2">Screening</span> <span class="w3">Risk Factor</span> <span class="w2">Hygiene</span> <span class="w3">Counseling</span> <span class="w3">Blood Pressure</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE05" aria-label="Zum Themenpool: CE05"><span class="lf-h"><span class="tag">CE05</span><b>Supporting People In Curative Processes And Strengthening Patient Safety</b><small lang="de">Menschen in kurativen Prozessen pflegerisch unterstützen und Patientensicherheit stärken</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Vital Signs</span> <span class="w3">Pulse</span> <span class="w2">Wound Dressing</span> <span class="w1">Medication</span> <span class="w2">IV Drip</span> <span class="w1">Hand Hygiene</span> <span class="w1">Admission</span> <span class="w2">Care Plan</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE06" aria-label="Zum Themenpool: CE06"><span class="lf-h"><span class="tag">CE06</span><b>Acting Safely In Acute Situations</b><small lang="de">In Akutsituationen sicher handeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Emergency</span> <span class="w3">Resuscitation</span> <span class="w1">Unconscious</span> <span class="w1">Chest Pain</span> <span class="w1">Bleeding</span> <span class="w2">Shock</span> <span class="w1">Defibrillator</span> <span class="w1">Ambulance</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE07" aria-label="Zum Themenpool: CE07"><span class="lf-h"><span class="tag">CE07</span><b>Rehabilitation In The Interprofessional Team</b><small lang="de">Rehabilitatives Handeln im interprofessionellen Team</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Rehabilitation</span> <span class="w2">Physical Therapy</span> <span class="w3">Occupational Therapy</span> <span class="w1">Goal</span> <span class="w2">Recovery</span> <span class="w3">Cane</span> <span class="w3">Progress</span> <span class="w3">Independence</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE08" aria-label="Zum Themenpool: CE08"><span class="lf-h"><span class="tag">CE08</span><b>Accompanying People In Critical Life Situations And The Last Phase Of Life</b><small lang="de">Menschen in kritischen Lebenssituationen und in der letzten Lebensphase begleiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Pain Scale</span> <span class="w3">Palliative Care</span> <span class="w2">Hospice</span> <span class="w1">Grief</span> <span class="w3">Dignity</span> <span class="w3">Chronic Illness</span> <span class="w2">Last Wishes</span> <span class="w2">Condolences</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE09" aria-label="Zum Themenpool: CE09"><span class="lf-h"><span class="tag">CE09</span><b>Supporting People In Shaping Their Daily Lives</b><small lang="de">Menschen in der Lebensgestaltung lebensweltorientiert unterstützen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Daily Routine</span> <span class="w1">Activity</span> <span class="w1">Home Visit</span> <span class="w1">Independence</span> <span class="w2">Social Life</span> <span class="w3">Preferences</span> <span class="w3">Meal</span> <span class="w1">Companionship</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE10" aria-label="Zum Themenpool: CE10"><span class="lf-h"><span class="tag">CE10</span><b>Promoting Development And Health In Childhood And Adolescence</b><small lang="de">Entwicklung und Gesundheit in Kindheit und Jugend in Pflegesituationen fördern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Infant</span> <span class="w3">Toddler</span> <span class="w2">Teenager</span> <span class="w3">Parent</span> <span class="w3">Growth</span> <span class="w3">Fever</span> <span class="w3">Development</span> <span class="w3">Pediatric Unit</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="CE11" aria-label="Zum Themenpool: CE11"><span class="lf-h"><span class="tag">CE11</span><b>Supporting People With Mental Health Problems And Cognitive Impairments</b><small lang="de">Menschen mit psychischen Gesundheitsproblemen und kognitiven Beeinträchtigungen personenzentriert und lebensweltbezogen unterstützen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Dementia</span> <span class="w1">Depression</span> <span class="w1">Anxiety</span> <span class="w2">Delirium</span> <span class="w3">Confusion</span> <span class="w2">De-Escalation</span> <span class="w2">Memory Loss</span> <span class="w1">Calm Voice</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="AT" aria-label="Zum Themenpool: AT"><span class="lf-h"><span class="tag">AT</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Care Assistant</span> <span class="w1">Nursing Assistant</span> <span class="w2">Care Allowance</span> <span class="w1">Care Home</span> <span class="w3">Home Care</span> <span class="w3">Apprenticeship</span> <span class="w3">Qualification</span> <span class="w2">Registered Nurse</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="NE" aria-label="Zum Themenpool: NE"><span class="lf-h"><span class="tag">NE</span><b>Nursing English: Everyday Care Phrases</b><small lang="de">Pflegeenglisch: Alltagssätze in der Pflege</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Feeling Okay?</span> <span class="w2">Helping</span> <span class="w1">Deep Breath</span> <span class="w3">Any Pain?</span> <span class="w2">Call Button</span> <span class="w2">One Moment</span> <span class="w2">Sit Up</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="MT" aria-label="Zum Themenpool: MT"><span class="lf-h"><span class="tag">MT</span><b>Medical Terms And The Human Body</b><small lang="de">Medizinische Begriffe und der menschliche Körper</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Heart</span> <span class="w1">Lung</span> <span class="w2">Kidney</span> <span class="w1">Liver</span> <span class="w1">Bone</span> <span class="w1">Joint</span> <span class="w3">Symptom</span> <span class="w2">Diagnosis</span> <span class="w2">Prefix</span> <span class="w2">Suffix</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="HD" aria-label="Zum Themenpool: HD"><span class="lf-h"><span class="tag">HD</span><b>Handover, Documentation And Reports</b><small lang="de">Übergabe, Dokumentation und Berichte</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Handover</span> <span class="w2">SBAR</span> <span class="w1">Care Note</span> <span class="w2">Chart</span> <span class="w2">Report</span> <span class="w2">Incident</span> <span class="w3">Physician</span> <span class="w2">Orders</span> <span class="w3">Documentation</span> <span class="w2">Referral</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="HS" aria-label="Zum Themenpool: HS"><span class="lf-h"><span class="tag">HS</span><b>Safety, Hygiene And Workplace Health</b><small lang="de">Sicherheit, Hygiene und Gesundheit am Arbeitsplatz</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Hand Hygiene</span> <span class="w3">Gloves</span> <span class="w2">Face Mask</span> <span class="w2">Sharps</span> <span class="w1">Back Injury</span> <span class="w3">Lifting</span> <span class="w1">Disinfectant</span> <span class="w1">Fire Exit</span> <span class="w2">Hazard</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="IN" aria-label="Zum Themenpool: IN"><span class="lf-h"><span class="tag">IN</span><b>International Patients, Colleagues And Teams</b><small lang="de">Internationale Patientinnen, Patienten, Kolleginnen und Kollegen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Interpreter</span> <span class="w3">Translation App</span> <span class="w2">Plain English</span> <span class="w1">Culture</span> <span class="w1">Religion</span> <span class="w1">Diet</span> <span class="w2">Language Barrier</span> <span class="w1">Patient Rights</span> <span class="w1">Teamwork</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="WK" aria-label="Zum Themenpool: WK"><span class="lf-h"><span class="tag">WK</span><b>Applications, Placements And Working Abroad</b><small lang="de">Bewerbung, Praktikum und Arbeiten im Ausland</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">CV</span> <span class="w2">Cover Letter</span> <span class="w2">Interview</span> <span class="w2">Internship</span> <span class="w3">Reference</span> <span class="w1">Qualification</span> <span class="w2">Job Offer</span> <span class="w1">Continuing Education</span> <span class="w3">Exchange</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 1" aria-label="Zum Themenpool: PFA1"><span class="lf-h"><span class="tag">PFA 1</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Trainee</span> <span class="w2">Shift</span> <span class="w3">Team</span> <span class="w1">Ward</span> <span class="w2">Role</span> <span class="w3">Uniform</span> <span class="w1">Mentor</span> <span class="w2">Rules</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 2" aria-label="Zum Themenpool: PFA2"><span class="lf-h"><span class="tag">PFA 2</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Washing</span> <span class="w2">Dressing</span> <span class="w3">Walking Frame</span> <span class="w1">Turning</span> <span class="w2">Pressure Ulcer</span> <span class="w3">Fall</span> <span class="w1">Bedpan</span> <span class="w2">Meal</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 3" aria-label="Zum Themenpool: PFA3"><span class="lf-h"><span class="tag">PFA 3</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Listening</span> <span class="w2">Open Question</span> <span class="w3">Feedback</span> <span class="w1">Reflection</span> <span class="w2">Plain Language</span> <span class="w3">Interpreter</span> <span class="w1">Understood?</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 4" aria-label="Zum Themenpool: PFA4"><span class="lf-h"><span class="tag">PFA 4</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Hand Hygiene</span> <span class="w2">Prevention</span> <span class="w3">Vaccination</span> <span class="w1">Nutrition</span> <span class="w2">Fluids</span> <span class="w3">Exercise</span> <span class="w1">Screening</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 5" aria-label="Zum Themenpool: PFA5"><span class="lf-h"><span class="tag">PFA 5</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Blood Pressure</span> <span class="w2">Pulse</span> <span class="w3">Temperature</span> <span class="w1">Wound</span> <span class="w2">Dressing</span> <span class="w3">Pain Scale</span> <span class="w1">Medication</span> <span class="w2">Report</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 6" aria-label="Zum Themenpool: PFA6"><span class="lf-h"><span class="tag">PFA 6</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Emergency</span> <span class="w2">Call Button</span> <span class="w3">Help</span> <span class="w1">Resuscitation</span> <span class="w2">Calm</span> <span class="w3">Alarm</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 7" aria-label="Zum Themenpool: PFA7"><span class="lf-h"><span class="tag">PFA 7</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Rehab</span> <span class="w2">Exercise</span> <span class="w3">Therapist</span> <span class="w1">Aid</span> <span class="w2">Progress</span> <span class="w3">Goal</span> <span class="w1">Team</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 8" aria-label="Zum Themenpool: PFA8"><span class="lf-h"><span class="tag">PFA 8</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Palliative</span> <span class="w2">Comfort</span> <span class="w3">Relatives</span> <span class="w1">Grief</span> <span class="w2">Respect</span> <span class="w3">Farewell</span> <span class="w1">Support</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA 9" aria-label="Zum Themenpool: PFA9"><span class="lf-h"><span class="tag">PFA 9</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Routine</span> <span class="w2">Dementia</span> <span class="w3">Memory</span> <span class="w1">Hobby</span> <span class="w2">Culture</span> <span class="w3">Home</span> <span class="w1">Preferences</span> <span class="w2">Company</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="PFA P" aria-label="Zum Themenpool: PFAP"><span class="lf-h"><span class="tag">PFA P</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Acute Ward</span> <span class="w2">Care Home</span> <span class="w3">First Day</span> <span class="w1">Placement</span> <span class="w2">Report</span> <span class="w3">Training Provider</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/nursing/gateway/#f0-pool" target="_top" data-tag="Extras" aria-label="Zum Themenpool: Extras"><span class="lf-h"><span class="tag">Extras</span><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Grammar</span> <span class="w1">Tasks</span> <span class="w2">Prompts</span> <span class="w3">Feedback</span> <span class="w3">Roleplay</span> <span class="w3">Polite Requests</span> <span class="w3">Quiz</span> <span class="w1">Karten</span> <span class="w1">Self-Study</span> <span class="w3">AI Tools</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Nursing and Care English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Nursing and Care English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -823,4 +486,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 });
 </script>
 <script src="lesson-timer.js"></script>
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>

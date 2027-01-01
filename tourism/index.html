@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tourism and Travel English Learning Gateway</title>
 <meta name="claude:search" content="Start page of the Tourism and Travel English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23140E0B'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23E6620A'%3ETT%3C/text%3E%3C/svg%3E">
@@ -159,6 +159,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#E6620A"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -352,472 +417,51 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel TT">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1, Shaping Your Own Role In The Company">
-      <article class="cloud-card">
-        <header><span class="tag">LF1</span></header>
-        <p class="cloud">
-          <span class="w3">Contracts</span>
-          <span class="w2">Dual Training</span>
-          <span class="w3">Employment Rights</span>
-          <span class="w3">Payslips</span>
-          <span class="w2">Youth Protection</span>
-          <span class="w2">Social Security</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2, Representing A Tourism And Leisure Company">
-      <article class="cloud-card">
-        <header><span class="tag">LF2</span></header>
-        <p class="cloud">
-          <span class="w3">Company Goals</span>
-          <span class="w1">Environment</span>
-          <span class="w2">Leadership Styles</span>
-          <span class="w2">Legal Forms</span>
-          <span class="w1">Associations</span>
-          <span class="w3">Short Talk</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3, Analyzing The Framework Of National And Regional Tourism">
-      <article class="cloud-card">
-        <header><span class="tag">LF3</span></header>
-        <p class="cloud">
-          <span class="w2">Tourism Impact</span>
-          <span class="w1">Demographics</span>
-          <span class="w1">Climate</span>
-          <span class="w1">Transport Routes</span>
-          <span class="w3">Destinations</span>
-          <span class="w2">Attractions</span>
-          <span class="w1">Peak Times</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4, Advising Customers On Regional Products And Services">
-      <article class="cloud-card">
-        <header><span class="tag">LF4</span></header>
-        <p class="cloud">
-          <span class="w1">Communication</span>
-          <span class="w2">Sales Conversation</span>
-          <span class="w3">Needs Analysis</span>
-          <span class="w2">Terms</span>
-          <span class="w3">Agency Contracts</span>
-          <span class="w2">Objections</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5, Recording Business Processes In Tourism Companies">
-      <article class="cloud-card">
-        <header><span class="tag">LF5</span></header>
-        <p class="cloud">
-          <span class="w1">Stocktaking</span>
-          <span class="w3">Accounts</span>
-          <span class="w2">Currency Calculation</span>
-          <span class="w1">Profit Development</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6, Procuring And Managing Goods And Assets">
-      <article class="cloud-card">
-        <header><span class="tag">LF6</span></header>
-        <p class="cloud">
-          <span class="w2">Net Prices</span>
-          <span class="w2">Purchase Contracts</span>
-          <span class="w3">Order Quantity</span>
-          <span class="w3">Depreciation</span>
-          <span class="w3">Leasing</span>
-          <span class="w3">Collateral</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7, Analyzing Tourism Markets And Deriving Marketing Strategies">
-      <article class="cloud-card">
-        <header><span class="tag">LF7</span></header>
-        <p class="cloud">
-          <span class="w1">Innovation</span>
-          <span class="w2">Yield Management</span>
-          <span class="w2">Distribution</span>
-          <span class="w3">Public Relations</span>
-          <span class="w2">AIDA Model</span>
-          <span class="w2">Dilemma</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8, Planning And Designing Tourism And Leisure Products">
-      <article class="cloud-card">
-        <header><span class="tag">LF8</span></header>
-        <p class="cloud">
-          <span class="w3">Surveys</span>
-          <span class="w3">Certification</span>
-          <span class="w3">Eco Labels</span>
-          <span class="w3">Brokerage</span>
-          <span class="w3">Brochures</span>
-          <span class="w2">Package Tour</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9, Selling Tourism And Leisure Products">
-      <article class="cloud-card">
-        <header><span class="tag">LF9</span></header>
-        <p class="cloud">
-          <span class="w1">Price Labeling</span>
-          <span class="w3">Travel Contracts</span>
-          <span class="w2">Accommodation</span>
-          <span class="w2">Transport</span>
-          <span class="w3">Late Payment</span>
-          <span class="w2">Debt Collection</span>
-          <span class="w3">Booking</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10, Controlling Business Processes For Success">
-      <article class="cloud-card">
-        <header><span class="tag">LF10</span></header>
-        <p class="cloud">
-          <span class="w1">Equity Ratios</span>
-          <span class="w1">Liquidity</span>
-          <span class="w1">Return</span>
-          <span class="w2">Cost Centers</span>
-          <span class="w1">Mark-Up</span>
-          <span class="w3">Break-Even</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11, Planning, Running And Following Up Events">
-      <article class="cloud-card">
-        <header><span class="tag">LF11</span></header>
-        <p class="cloud">
-          <span class="w3">Event Reasons</span>
-          <span class="w2">Hygiene</span>
-          <span class="w1">First Aid</span>
-          <span class="w2">Waste</span>
-          <span class="w1">Permits</span>
-          <span class="w3">Checklists</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12, Analyzing External Influences On Tourism Companies">
-      <article class="cloud-card">
-        <header><span class="tag">LF12</span></header>
-        <p class="cloud">
-          <span class="w3">GDP</span>
-          <span class="w3">Policy</span>
-          <span class="w2">Business Cycle</span>
-          <span class="w3">Real Wages</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13, Planning, Running And Evaluating A Project">
-      <article class="cloud-card">
-        <header><span class="tag">LF13</span></header>
-        <p class="cloud">
-          <span class="w1">Conflicts</span>
-          <span class="w2">Feasibility</span>
-          <span class="w1">Milestones</span>
-          <span class="w1">Variance</span>
-          <span class="w3">Presenting</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK2, Setting Up Your Workplace And Organizing Workflows">
-      <article class="cloud-card">
-        <header><span class="tag">TK2</span></header>
-        <p class="cloud">
-          <span class="w1">Office Software</span>
-          <span class="w3">Priorities</span>
-          <span class="w1">Calendars</span>
-          <span class="w3">Data Protection</span>
-          <span class="w1">Checklists</span>
-          <span class="w3">Enquiries</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK3, Analyzing The Framework Of Tourism Services">
-      <article class="cloud-card">
-        <header><span class="tag">TK3</span></header>
-        <p class="cloud">
-          <span class="w1">Industry Structure</span>
-          <span class="w3">Careers</span>
-          <span class="w1">Travel Motives</span>
-          <span class="w3">Carriers</span>
-          <span class="w2">Sustainability</span>
-          <span class="w2">Tour Operators</span>
-          <span class="w1">Sources</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK4, Conducting Sales Conversations">
-      <article class="cloud-card">
-        <header><span class="tag">TK4</span></header>
-        <p class="cloud">
-          <span class="w3">Rapport</span>
-          <span class="w2">Needs</span>
-          <span class="w1">Benefits</span>
-          <span class="w3">Price Questions</span>
-          <span class="w2">Closing</span>
-          <span class="w2">Insurance</span>
-          <span class="w1">Phone, Email</span>
-          <span class="w1">Complaints</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK7, Booking Tour Operator Trips">
-      <article class="cloud-card">
-        <header><span class="tag">TK7</span></header>
-        <p class="cloud">
-          <span class="w1">Brochures</span>
-          <span class="w2">English Destinations</span>
-          <span class="w1">Entry Rules</span>
-          <span class="w2">Travel Warnings</span>
-          <span class="w3">Price Comparison</span>
-          <span class="w3">Customer Rights</span>
-          <span class="w1">Confirmation</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK8, Arranging Travel Services For Private And Business Travelers">
-      <article class="cloud-card">
-        <header><span class="tag">TK8</span></header>
-        <p class="cloud">
-          <span class="w1">Fares</span>
-          <span class="w2">Baggage</span>
-          <span class="w1">Check-In</span>
-          <span class="w3">Rail, Ferry</span>
-          <span class="w2">Special Rates</span>
-          <span class="w3">Expense Reports</span>
-          <span class="w2">Partners</span>
-          <span class="w2">Rebooking</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK9, Developing Your Own Tours">
-      <article class="cloud-card">
-        <header><span class="tag">TK9</span></header>
-        <p class="cloud">
-          <span class="w2">Target Groups</span>
-          <span class="w1">Research</span>
-          <span class="w2">Allotments</span>
-          <span class="w1">Tour Price</span>
-          <span class="w3">Itinerary</span>
-          <span class="w3">Tour Safety</span>
-          <span class="w1">Descriptions</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK10, Marketing And Evaluating Your Own Tours">
-      <article class="cloud-card">
-        <header><span class="tag">TK10</span></header>
-        <p class="cloud">
-          <span class="w2">Marketing Mix</span>
-          <span class="w1">Brochure Copy</span>
-          <span class="w1">Social Media</span>
-          <span class="w1">Early Booking</span>
-          <span class="w2">Feedback</span>
-          <span class="w1">Key Figures</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK11, Preparing And Reviewing The Annual Accounts">
-      <article class="cloud-card">
-        <header><span class="tag">TK11</span></header>
-        <p class="cloud">
-          <span class="w3">Year-End</span>
-          <span class="w3">Balance Sheet</span>
-          <span class="w3">Valuation</span>
-          <span class="w3">Accruals</span>
-          <span class="w1">Annual Accounts</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TK12, Shaping Entrepreneurial Action">
-      <article class="cloud-card">
-        <header><span class="tag">TK12</span></header>
-        <p class="cloud">
-          <span class="w1">Start-Ups</span>
-          <span class="w3">Competition</span>
-          <span class="w3">Business Models</span>
-          <span class="w1">Strategy</span>
-          <span class="w3">Loyalty</span>
-          <span class="w3">Digital Change</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WTF1, Elective: Keeping Leisure Facilities Running">
-      <article class="cloud-card">
-        <header><span class="tag">WTF1</span></header>
-        <p class="cloud">
-          <span class="w1">Safety</span>
-          <span class="w3">Opening Hours</span>
-          <span class="w1">Repairs</span>
-          <span class="w1">Visitor Announcements</span>
-          <span class="w3">Technicians</span>
-          <span class="w2">Incident Reports</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WTF2, Elective: Shaping The Destination">
-      <article class="cloud-card">
-        <header><span class="tag">WTF2</span></header>
-        <p class="cloud">
-          <span class="w2">Destination Profile</span>
-          <span class="w3">Cooperation</span>
-          <span class="w3">Branding</span>
-          <span class="w1">Tourist Information</span>
-          <span class="w3">Guest Cards</span>
-          <span class="w2">Visitor Websites</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WTK1, Elective: Selling Travel As An Agent">
-      <article class="cloud-card">
-        <header><span class="tag">WTK1</span></header>
-        <p class="cloud">
-          <span class="w2">Commission</span>
-          <span class="w2">Booking Platforms</span>
-          <span class="w1">Add-Ons</span>
-          <span class="w1">Vouchers</span>
-          <span class="w2">Refunds</span>
-          <span class="w1">Data Protection</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WTK2, Elective: Running Tours As A Tour Operator">
-      <article class="cloud-card">
-        <header><span class="tag">WTK2</span></header>
-        <p class="cloud">
-          <span class="w3">Operator Profit</span>
-          <span class="w2">Hotel Contracts</span>
-          <span class="w3">Capacity Planning</span>
-          <span class="w3">Catalogs</span>
-          <span class="w2">Tour Guides</span>
-          <span class="w1">Disruptions</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WTK3, Elective: Business Travel">
-      <article class="cloud-card">
-        <header><span class="tag">WTK3</span></header>
-        <p class="cloud">
-          <span class="w3">Travel Policy</span>
-          <span class="w2">Business Flights</span>
-          <span class="w2">Conferences</span>
-          <span class="w2">Travel Costs</span>
-          <span class="w3">Duty-Of-Care</span>
-          <span class="w3">Corporate Rates</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AT1, Austria: Travel Sales And Customer Advice">
-      <article class="cloud-card">
-        <header><span class="tag">AT1</span></header>
-        <p class="cloud">
-          <span class="w1">Customer Advice</span>
-          <span class="w1">Offers</span>
-          <span class="w2">Bookings</span>
-          <span class="w3">Deposits</span>
-          <span class="w2">Complaints</span>
-          <span class="w2">Travel Law</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AT2, Austria: Package Tours And Offer Development">
-      <article class="cloud-card">
-        <header><span class="tag">AT2</span></header>
-        <p class="cloud">
-          <span class="w1">Package Tours</span>
-          <span class="w1">Offer Development</span>
-          <span class="w2">Package Price</span>
-          <span class="w1">Providers</span>
-          <span class="w1">Descriptions</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AT3, Austria: Marketing, E-Commerce And Office Management">
-      <article class="cloud-card">
-        <header><span class="tag">AT3</span></header>
-        <p class="cloud">
-          <span class="w1">Agency Marketing</span>
-          <span class="w2">Online Booking</span>
-          <span class="w1">Calls, Emails</span>
-          <span class="w1">Appointments</span>
-          <span class="w3">Business Trips</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: AT4, Austria: Procurement And Business Accounting">
-      <article class="cloud-card">
-        <header><span class="tag">AT4</span></header>
-        <p class="cloud">
-          <span class="w2">Supplier Offers</span>
-          <span class="w3">Orders</span>
-          <span class="w1">Defects</span>
-          <span class="w3">Bookkeeping</span>
-          <span class="w1">Invoices</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: TRV, Supplement: Travel Agency And Transport">
-      <article class="cloud-card">
-        <header><span class="tag">TRV</span></header>
-        <p class="cloud">
-          <span class="w3">Airline Tickets</span>
-          <span class="w2">Hotel Types</span>
-          <span class="w1">Car Hire</span>
-          <span class="w2">Cruises</span>
-          <span class="w3">Visas</span>
-          <span class="w3">Travel Insurance</span>
-          <span class="w1">Business Travel</span>
-          <span class="w3">Booking Systems</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG, Workplace English In Tourism">
-      <article class="cloud-card">
-        <header><span class="tag">ENG</span></header>
-        <p class="cloud">
-          <span class="w1">Small Talk</span>
-          <span class="w3">Directions</span>
-          <span class="w3">Complaints</span>
-          <span class="w3">Destinations</span>
-          <span class="w2">Phone Bookings</span>
-          <span class="w2">Offer Emails</span>
-          <span class="w1">Guiding Tours</span>
-          <span class="w1">Emergencies</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: CERT, Exam Practice At B1 And B2">
-      <article class="cloud-card">
-        <header><span class="tag">CERT</span></header>
-        <p class="cloud">
-          <span class="w2">Listening</span>
-          <span class="w2">Reading</span>
-          <span class="w2">Writing</span>
-          <span class="w3">Mediation</span>
-          <span class="w2">Speaking</span>
-          <span class="w1">Role-Play</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: STUDY, Self-Study For Career Changers">
-      <article class="cloud-card">
-        <header><span class="tag">STUDY</span></header>
-        <p class="cloud">
-          <span class="w2">First Words</span>
-          <span class="w3">Dates, Times</span>
-          <span class="w1">Spelling Codes</span>
-          <span class="w2">Phone Calls</span>
-          <span class="w2">Itineraries</span>
-          <span class="w2">Phrasebook</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF1" aria-label="Zum Themenpool: LF1, Shaping Your Own Role In The Company"><span class="lf-h"><span class="tag">LF1</span><b>Shaping Your Own Role In The Company</b><small lang="de">Die eigene Rolle im Unternehmen selbstverantwortlich mitgestalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Contracts</span> <span class="w2">Dual Training</span> <span class="w3">Employment Rights</span> <span class="w3">Payslips</span> <span class="w2">Youth Protection</span> <span class="w2">Social Security</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF2" aria-label="Zum Themenpool: LF2, Representing A Tourism And Leisure Company"><span class="lf-h"><span class="tag">LF2</span><b>Representing A Tourism And Leisure Company</b><small lang="de">Ein Unternehmen der Tourismus- und Freizeitbranche repräsentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Company Goals</span> <span class="w1">Environment</span> <span class="w2">Leadership Styles</span> <span class="w2">Legal Forms</span> <span class="w1">Associations</span> <span class="w3">Short Talk</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF3" aria-label="Zum Themenpool: LF3, Analyzing The Framework Of National And Regional Tourism"><span class="lf-h"><span class="tag">LF3</span><b>Analyzing The Framework Of National And Regional Tourism</b><small lang="de">Rahmenbedingungen der nationalen und regionalen Tourismus- und Freizeitbranche analysieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Tourism Impact</span> <span class="w1">Demographics</span> <span class="w1">Climate</span> <span class="w1">Transport Routes</span> <span class="w3">Destinations</span> <span class="w2">Attractions</span> <span class="w1">Peak Times</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF4" aria-label="Zum Themenpool: LF4, Advising Customers On Regional Products And Services"><span class="lf-h"><span class="tag">LF4</span><b>Advising Customers On Regional Products And Services</b><small lang="de">Kunden über regionale Produkte und Leistungen zielorientiert beraten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Communication</span> <span class="w2">Sales Conversation</span> <span class="w3">Needs Analysis</span> <span class="w2">Terms</span> <span class="w3">Agency Contracts</span> <span class="w2">Objections</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF5" aria-label="Zum Themenpool: LF5, Recording Business Processes In Tourism Companies"><span class="lf-h"><span class="tag">LF5</span><b>Recording Business Processes In Tourism Companies</b><small lang="de">Geschäftsprozesse in Unternehmen der Tourismus- und Freizeitbranche erfassen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Stocktaking</span> <span class="w3">Accounts</span> <span class="w2">Currency Calculation</span> <span class="w1">Profit Development</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF6" aria-label="Zum Themenpool: LF6, Procuring And Managing Goods And Assets"><span class="lf-h"><span class="tag">LF6</span><b>Procuring And Managing Goods And Assets</b><small lang="de">Waren und Anlagegüter beschaffen und verwalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Net Prices</span> <span class="w2">Purchase Contracts</span> <span class="w3">Order Quantity</span> <span class="w3">Depreciation</span> <span class="w3">Leasing</span> <span class="w3">Collateral</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF7" aria-label="Zum Themenpool: LF7, Analyzing Tourism Markets And Deriving Marketing Strategies"><span class="lf-h"><span class="tag">LF7</span><b>Analyzing Tourism Markets And Deriving Marketing Strategies</b><small lang="de">Märkte der Tourismus- und Freizeitbranche analysieren und Marketingstrategien ableiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Innovation</span> <span class="w2">Yield Management</span> <span class="w2">Distribution</span> <span class="w3">Public Relations</span> <span class="w2">AIDA Model</span> <span class="w2">Dilemma</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF8" aria-label="Zum Themenpool: LF8, Planning And Designing Tourism And Leisure Products"><span class="lf-h"><span class="tag">LF8</span><b>Planning And Designing Tourism And Leisure Products</b><small lang="de">Touristische und freizeitwirtschaftliche Produkte und Leistungen planen und gestalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Surveys</span> <span class="w3">Certification</span> <span class="w3">Eco Labels</span> <span class="w3">Brokerage</span> <span class="w3">Brochures</span> <span class="w2">Package Tour</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF9" aria-label="Zum Themenpool: LF9, Selling Tourism And Leisure Products"><span class="lf-h"><span class="tag">LF9</span><b>Selling Tourism And Leisure Products</b><small lang="de">Touristische und freizeitwirtschaftliche Produkte und Leistungen verkaufen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Price Labeling</span> <span class="w3">Travel Contracts</span> <span class="w2">Accommodation</span> <span class="w2">Transport</span> <span class="w3">Late Payment</span> <span class="w2">Debt Collection</span> <span class="w3">Booking</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF10" aria-label="Zum Themenpool: LF10, Controlling Business Processes For Success"><span class="lf-h"><span class="tag">LF10</span><b>Controlling Business Processes For Success</b><small lang="de">Geschäftsprozesse in Unternehmen der Tourismus- und Freizeitbranche erfolgsorientiert steuern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Equity Ratios</span> <span class="w1">Liquidity</span> <span class="w1">Return</span> <span class="w2">Cost Centers</span> <span class="w1">Mark-Up</span> <span class="w3">Break-Even</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF11" aria-label="Zum Themenpool: LF11, Planning, Running And Following Up Events"><span class="lf-h"><span class="tag">LF11</span><b>Planning, Running And Following Up Events</b><small lang="de">Veranstaltungen planen, durchführen und nachbereiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Event Reasons</span> <span class="w2">Hygiene</span> <span class="w1">First Aid</span> <span class="w2">Waste</span> <span class="w1">Permits</span> <span class="w3">Checklists</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF12" aria-label="Zum Themenpool: LF12, Analyzing External Influences On Tourism Companies"><span class="lf-h"><span class="tag">LF12</span><b>Analyzing External Influences On Tourism Companies</b><small lang="de">Externe Einflüsse auf die wirtschaftliche Situation von Unternehmen der Freizeit- und Tourismusbranche analysieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">GDP</span> <span class="w3">Policy</span> <span class="w2">Business Cycle</span> <span class="w3">Real Wages</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="LF13" aria-label="Zum Themenpool: LF13, Planning, Running And Evaluating A Project"><span class="lf-h"><span class="tag">LF13</span><b>Planning, Running And Evaluating A Project</b><small lang="de">Ein Projekt in der Tourismus- und Freizeitbranche planen, durchführen und auswerten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Conflicts</span> <span class="w2">Feasibility</span> <span class="w1">Milestones</span> <span class="w1">Variance</span> <span class="w3">Presenting</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK2" aria-label="Zum Themenpool: TK2, Setting Up Your Workplace And Organizing Workflows"><span class="lf-h"><span class="tag">TK2</span><b>Setting Up Your Workplace And Organizing Workflows</b><small lang="de">Arbeitsplatz einrichten und Abläufe organisieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Office Software</span> <span class="w3">Priorities</span> <span class="w1">Calendars</span> <span class="w3">Data Protection</span> <span class="w1">Checklists</span> <span class="w3">Enquiries</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK3" aria-label="Zum Themenpool: TK3, Analyzing The Framework Of Tourism Services"><span class="lf-h"><span class="tag">TK3</span><b>Analyzing The Framework Of Tourism Services</b><small lang="de">Rahmenbedingungen touristischer Dienstleistungen analysieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Industry Structure</span> <span class="w3">Careers</span> <span class="w1">Travel Motives</span> <span class="w3">Carriers</span> <span class="w2">Sustainability</span> <span class="w2">Tour Operators</span> <span class="w1">Sources</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK4" aria-label="Zum Themenpool: TK4, Conducting Sales Conversations"><span class="lf-h"><span class="tag">TK4</span><b>Conducting Sales Conversations</b><small lang="de">Verkaufsgespräche zielorientiert führen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Rapport</span> <span class="w2">Needs</span> <span class="w1">Benefits</span> <span class="w3">Price Questions</span> <span class="w2">Closing</span> <span class="w2">Insurance</span> <span class="w1">Phone, Email</span> <span class="w1">Complaints</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK7" aria-label="Zum Themenpool: TK7, Booking Tour Operator Trips"><span class="lf-h"><span class="tag">TK7</span><b>Booking Tour Operator Trips</b><small lang="de">Veranstalterreisen vermitteln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Brochures</span> <span class="w2">English Destinations</span> <span class="w1">Entry Rules</span> <span class="w2">Travel Warnings</span> <span class="w3">Price Comparison</span> <span class="w3">Customer Rights</span> <span class="w1">Confirmation</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK8" aria-label="Zum Themenpool: TK8, Arranging Travel Services For Private And Business Travelers"><span class="lf-h"><span class="tag">TK8</span><b>Arranging Travel Services For Private And Business Travelers</b><small lang="de">Reiseleistungen für Privat- und Geschäftsreisende vermitteln und organisieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Fares</span> <span class="w2">Baggage</span> <span class="w1">Check-In</span> <span class="w3">Rail, Ferry</span> <span class="w2">Special Rates</span> <span class="w3">Expense Reports</span> <span class="w2">Partners</span> <span class="w2">Rebooking</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK9" aria-label="Zum Themenpool: TK9, Developing Your Own Tours"><span class="lf-h"><span class="tag">TK9</span><b>Developing Your Own Tours</b><small lang="de">Eigenveranstaltungen entwickeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Target Groups</span> <span class="w1">Research</span> <span class="w2">Allotments</span> <span class="w1">Tour Price</span> <span class="w3">Itinerary</span> <span class="w3">Tour Safety</span> <span class="w1">Descriptions</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK10" aria-label="Zum Themenpool: TK10, Marketing And Evaluating Your Own Tours"><span class="lf-h"><span class="tag">TK10</span><b>Marketing And Evaluating Your Own Tours</b><small lang="de">Eigenveranstaltungen vermarkten und auswerten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Marketing Mix</span> <span class="w1">Brochure Copy</span> <span class="w1">Social Media</span> <span class="w1">Early Booking</span> <span class="w2">Feedback</span> <span class="w1">Key Figures</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK11" aria-label="Zum Themenpool: TK11, Preparing And Reviewing The Annual Accounts"><span class="lf-h"><span class="tag">TK11</span><b>Preparing And Reviewing The Annual Accounts</b><small lang="de">Den Jahresabschluss vorbereiten und auswerten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Year-End</span> <span class="w3">Balance Sheet</span> <span class="w3">Valuation</span> <span class="w3">Accruals</span> <span class="w1">Annual Accounts</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TK12" aria-label="Zum Themenpool: TK12, Shaping Entrepreneurial Action"><span class="lf-h"><span class="tag">TK12</span><b>Shaping Entrepreneurial Action</b><small lang="de">Unternehmerisches Handeln mitgestalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Start-Ups</span> <span class="w3">Competition</span> <span class="w3">Business Models</span> <span class="w1">Strategy</span> <span class="w3">Loyalty</span> <span class="w3">Digital Change</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="WTF1" aria-label="Zum Themenpool: WTF1, Elective: Keeping Leisure Facilities Running"><span class="lf-h"><span class="tag">WTF1</span><b>Elective: Keeping Leisure Facilities Running</b><small lang="de">Wahlqualifikation: Funktionsfähigkeit von Tourismus- und Freizeiteinrichtungen gewährleisten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Safety</span> <span class="w3">Opening Hours</span> <span class="w1">Repairs</span> <span class="w1">Visitor Announcements</span> <span class="w3">Technicians</span> <span class="w2">Incident Reports</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="WTF2" aria-label="Zum Themenpool: WTF2, Elective: Shaping The Destination"><span class="lf-h"><span class="tag">WTF2</span><b>Elective: Shaping The Destination</b><small lang="de">Wahlqualifikation: Gestaltung der Destination</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Destination Profile</span> <span class="w3">Cooperation</span> <span class="w3">Branding</span> <span class="w1">Tourist Information</span> <span class="w3">Guest Cards</span> <span class="w2">Visitor Websites</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="WTK1" aria-label="Zum Themenpool: WTK1, Elective: Selling Travel As An Agent"><span class="lf-h"><span class="tag">WTK1</span><b>Elective: Selling Travel As An Agent</b><small lang="de">Wahlqualifikation: Reisevermittlung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Commission</span> <span class="w2">Booking Platforms</span> <span class="w1">Add-Ons</span> <span class="w1">Vouchers</span> <span class="w2">Refunds</span> <span class="w1">Data Protection</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="WTK2" aria-label="Zum Themenpool: WTK2, Elective: Running Tours As A Tour Operator"><span class="lf-h"><span class="tag">WTK2</span><b>Elective: Running Tours As A Tour Operator</b><small lang="de">Wahlqualifikation: Reiseveranstaltung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Operator Profit</span> <span class="w2">Hotel Contracts</span> <span class="w3">Capacity Planning</span> <span class="w3">Catalogs</span> <span class="w2">Tour Guides</span> <span class="w1">Disruptions</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="WTK3" aria-label="Zum Themenpool: WTK3, Elective: Business Travel"><span class="lf-h"><span class="tag">WTK3</span><b>Elective: Business Travel</b><small lang="de">Wahlqualifikation: Geschäftsreisen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Travel Policy</span> <span class="w2">Business Flights</span> <span class="w2">Conferences</span> <span class="w2">Travel Costs</span> <span class="w3">Duty-Of-Care</span> <span class="w3">Corporate Rates</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="AT1" aria-label="Zum Themenpool: AT1, Austria: Travel Sales And Customer Advice"><span class="lf-h"><span class="tag">AT1</span><b>Austria: Travel Sales And Customer Advice</b><small lang="de">Österreich: Reisevermittlung, Reiseverkauf und Kundenberatung</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Customer Advice</span> <span class="w1">Offers</span> <span class="w2">Bookings</span> <span class="w3">Deposits</span> <span class="w2">Complaints</span> <span class="w2">Travel Law</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="AT2" aria-label="Zum Themenpool: AT2, Austria: Package Tours And Offer Development"><span class="lf-h"><span class="tag">AT2</span><b>Austria: Package Tours And Offer Development</b><small lang="de">Österreich: Angebotsentwicklung und Pauschalreisen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Package Tours</span> <span class="w1">Offer Development</span> <span class="w2">Package Price</span> <span class="w1">Providers</span> <span class="w1">Descriptions</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="AT3" aria-label="Zum Themenpool: AT3, Austria: Marketing, E-Commerce And Office Management"><span class="lf-h"><span class="tag">AT3</span><b>Austria: Marketing, E-Commerce And Office Management</b><small lang="de">Österreich: Marketing, E-Commerce und Office-Management</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Agency Marketing</span> <span class="w2">Online Booking</span> <span class="w1">Calls, Emails</span> <span class="w1">Appointments</span> <span class="w3">Business Trips</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="AT4" aria-label="Zum Themenpool: AT4, Austria: Procurement And Business Accounting"><span class="lf-h"><span class="tag">AT4</span><b>Austria: Procurement And Business Accounting</b><small lang="de">Österreich: Beschaffung und betriebliches Rechnungswesen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Supplier Offers</span> <span class="w3">Orders</span> <span class="w1">Defects</span> <span class="w3">Bookkeeping</span> <span class="w1">Invoices</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="TRV" aria-label="Zum Themenpool: TRV, Supplement: Travel Agency And Transport"><span class="lf-h"><span class="tag">TRV</span><b>Supplement: Travel Agency And Transport</b><small lang="de">Ergänzung: Reisebüro und Reiseverkehr</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Airline Tickets</span> <span class="w2">Hotel Types</span> <span class="w1">Car Hire</span> <span class="w2">Cruises</span> <span class="w3">Visas</span> <span class="w3">Travel Insurance</span> <span class="w1">Business Travel</span> <span class="w3">Booking Systems</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="ENG" aria-label="Zum Themenpool: ENG, Workplace English In Tourism"><span class="lf-h"><span class="tag">ENG</span><b>Workplace English In Tourism</b><small lang="de">Arbeitsenglisch im Tourismus</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Small Talk</span> <span class="w3">Directions</span> <span class="w3">Complaints</span> <span class="w3">Destinations</span> <span class="w2">Phone Bookings</span> <span class="w2">Offer Emails</span> <span class="w1">Guiding Tours</span> <span class="w1">Emergencies</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="CERT" aria-label="Zum Themenpool: CERT, Exam Practice At B1 And B2"><span class="lf-h"><span class="tag">CERT</span><b>Exam Practice At B1 And B2</b><small lang="de">Prüfungsvorbereitung: Fremdsprachenzertifikat B1 und B2</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Listening</span> <span class="w2">Reading</span> <span class="w2">Writing</span> <span class="w3">Mediation</span> <span class="w2">Speaking</span> <span class="w1">Role-Play</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/tourism/gateway/#f0-pool" target="_top" data-tag="STUDY" aria-label="Zum Themenpool: STUDY, Self-Study For Career Changers"><span class="lf-h"><span class="tag">STUDY</span><b>Self-Study For Career Changers</b><small lang="de">Selbststudium für Quereinsteiger/innen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">First Words</span> <span class="w3">Dates, Times</span> <span class="w1">Spelling Codes</span> <span class="w2">Phone Calls</span> <span class="w2">Itineraries</span> <span class="w2">Phrasebook</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Tourism and Travel English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Tourism and Travel English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -848,4 +492,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 });
 </script>
 <script src="lesson-timer.js"></script>
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>

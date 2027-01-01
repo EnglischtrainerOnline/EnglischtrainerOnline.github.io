@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en" class="gwK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Chemical, Pharmaceutical and Laboratory English Learning Gateway</title>
 <meta name="claude:search" content="Start page of the Chemical, Pharmaceutical and Laboratory English Learning Gateway: a cover page with a short introduction, a top menu and a button that opens the gateway, plus a switcher that links to the other profession-specific English learning gateways. Landing page of a bilingual English-German learning site.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23100816'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='17' fill='%23AB55F1'%3ECL%3C/text%3E%3C/svg%3E">
@@ -159,6 +159,71 @@ footer a:hover { color: var(--text); }
 </style>
 <script src="https://englischtraineronline.github.io/gateway-bar.js" data-accent="#AB55F1"></script>
 <script src="gwlook-sub.js" data-part="cover"></script>
+<style data-kompakt>
+/* KOMPAKT (Kip, 1 Jan 2027): the cover in two screens, like the IT English Startseite. Made by tools/kompakt_covers.py.
+   The row .bar is still in the page (the Gateways switcher is built there) but is not shown; the script KOMPAKT moves the switcher next to the name. */
+html.gwK main.page>.bar{display:none!important}
+html.gwK .page{padding-top:8px}
+/* the horizon band of the shared look would add about 100 px between hero and chips */
+html.gwK .gwl-band{display:none!important}
+/* name in two lines, so that the Gateways icon fits beside it and the menu stays in one row */
+html.gwK nav.gnav .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}
+html.gwK nav.gnav .brand span{display:block}
+.gnav .kU{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gnav .kU .gwsw{margin:0;z-index:61}
+.gnav .kU .gwsw summary{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--lt-line,var(--line));border-radius:50%;background:var(--lt-surface,var(--surface));color:var(--lt-muted,var(--muted));cursor:pointer;transition:color .2s,border-color .2s}
+.gnav .kU .gwsw summary svg{width:18px;height:18px}
+.gnav .kU .gwsw summary:hover,.gnav .kU .gwsw details[open] summary{color:var(--lt-accent,var(--accent));border-color:var(--lt-accent,var(--accent))}
+.gnav .kU .gwsw summary>span,.gnav .kU .gwsw .gwsw-chev{display:none}
+.gnav .kU .gwsw .gwsw-menu{left:0;right:auto;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);overflow:hidden auto}
+.gnav .kU .gwsw .gwsw-menu .gwsw-item{white-space:normal}
+@media (max-width:720px){.gnav .kU .gwsw summary{width:34px;height:34px}html.gwK nav.gnav .brand{flex:1 1 0!important;min-width:0;padding-right:0!important}html.gwK nav.gnav .in{padding-right:128px}html.gwK nav.gnav ul{width:calc(100% + 112px);margin-right:-112px}}
+html.gwK .hero{margin-top:22px;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(24px,5vw,56px)}
+html.gwK h1{margin-top:10px;font-size:clamp(2rem,4.6vw,3.4rem)}
+html.gwK .lede{margin-top:16px;max-width:36em;font-size:1.02rem}
+html.gwK .enter{margin-top:24px;gap:10px;padding:12px 24px;font-size:.9rem;box-shadow:0 0 22px rgba(var(--accent-rgb),.18)}
+html.gwK .enter svg{width:18px;height:18px}
+.k-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.k-hd h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.k-hd p{font-size:.9rem;color:var(--muted)}
+html.gwK .clouds{margin-top:44px}
+.lf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.lf-chips button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 .8rem var(--mono);letter-spacing:.04em;cursor:pointer;transition:color .2s,border-color .2s}
+.lf-chips button:hover{color:var(--text);border-color:var(--accent)}
+.lf-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--ink);font-weight:600}
+.lf-chips button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.lf-ps{margin-top:10px;display:grid;gap:10px}
+.lf-p{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);align-items:center;gap:8px 28px;min-height:112px;padding:16px 22px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:inherit;text-decoration:none;transition:border-color .2s}
+.lf-p[hidden]{display:none}
+.lf-p:hover,.lf-p:focus-visible{border-color:var(--accent)}
+.lf-p:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.lf-h{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lf-h .tag{font:500 .8rem var(--mono);letter-spacing:.14em;color:var(--accent)}
+.lf-h b{font-size:1.1rem;font-weight:700;line-height:1.2;text-wrap:balance}
+.lf-h small{font-size:.84rem;line-height:1.35;color:var(--muted)}
+.lf-h i{margin-top:4px;font-style:normal;font-size:.84rem;font-weight:600;color:var(--accent)}
+.lf-p .cloud{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:2px 12px;margin:0;line-height:1.25}
+.lf-p .cloud span{white-space:nowrap}
+.lf-p .cloud .w1{font-size:.82rem;color:var(--muted)}
+.lf-p .cloud .w2{font-size:.96rem;color:var(--soft,var(--text))}
+.lf-p .cloud .w3{font-size:1.1rem;font-weight:600;color:var(--text)}
+.lf-p .cloud .w4{font-size:1.32rem;font-weight:700;color:var(--accent)}
+@media (max-width:720px){.lf-p{grid-template-columns:1fr;padding:14px 16px}.lf-p .cloud span{white-space:normal}}
+html.gwK footer{margin-top:44px}
+.k-eto{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:.84rem}
+.k-eto a{display:inline-flex;align-items:center;gap:6px}
+.k-eto svg{width:18px;height:18px;flex:none}
+.k-hw{max-width:60em;margin:12px auto 0;line-height:1.65}
+.k-hw summary{cursor:pointer;list-style:none}
+.k-hw summary::-webkit-details-marker{display:none}
+.k-hw summary u{color:var(--accent);text-underline-offset:2px}
+.k-hw[open] summary u{display:none}
+.k-hw summary:focus-visible{outline:2px solid var(--text);outline-offset:2px;border-radius:3px}
+.k-hw p{margin-top:6px}
+@media (max-width:860px){html.gwK .hero{grid-template-columns:minmax(0,1fr) clamp(150px,26vw,220px);gap:24px;margin-top:18px}html.gwK .pic{max-width:none;width:100%}html.gwK footer{margin-top:36px}}
+@media (max-width:620px){html.gwK .hero{grid-template-columns:1fr;gap:24px}html.gwK .pic{max-width:200px}html.gwK .clouds{margin-top:36px}}
+@media print{.gnav .kU{display:none!important}.lf-chips{display:none!important}.lf-p[hidden]{display:grid!important}}
+</style>
 </head>
 <body>
 <nav class="gnav" aria-label="Hauptnavigation"><div class="in">
@@ -352,685 +417,72 @@ l[(i+(down?1:l.length-1))%l.length].focus();
       <img src="learning-team.svg" width="400" height="400" alt="Rundes Emblem mit dem Kürzel CL">
     </figure>
   </section>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cloudShape" clipPathUnits="objectBoundingBox"><path d="M0.17 0.93 L0.83 0.93 A0.17 0.21 0 0 0 0.83 0.54 A0.19 0.27 0 0 0 0.60 0.19 A0.20 0.25 0 0 0 0.30 0.27 A0.17 0.20 0 0 0 0.12 0.53 A0.12 0.21 0 0 0 0.17 0.93 Z"/></clipPath></defs></svg>
-  <section class="clouds" aria-label="Vocabulary from every category">
-    <div class="cloud-grid">
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF1">
-      <article class="cloud-card">
-        <header><span class="tag">LF1</span></header>
-        <p class="cloud">
-          <span class="w3">Mixture</span>
-          <span class="w2">Solvent</span>
-          <span class="w1">Catalyst</span>
-          <span class="w3">Reactor</span>
-          <span class="w2">Safety Sheet</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF2">
-      <article class="cloud-card">
-        <header><span class="tag">LF2</span></header>
-        <p class="cloud">
-          <span class="w2">Filtration</span>
-          <span class="w3">Extraction</span>
-          <span class="w1">Purity</span>
-          <span class="w2">Yield</span>
-          <span class="w3">Waste</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF3">
-      <article class="cloud-card">
-        <header><span class="tag">LF3</span></header>
-        <p class="cloud">
-          <span class="w2">Pressure</span>
-          <span class="w3">Flow</span>
-          <span class="w1">Level</span>
-          <span class="w1">Gauges</span>
-          <span class="w2">Calibration</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF4">
-      <article class="cloud-card">
-        <header><span class="tag">LF4</span></header>
-        <p class="cloud">
-          <span class="w2">Pump</span>
-          <span class="w2">Valve</span>
-          <span class="w2">Lock-out</span>
-          <span class="w2">Rounds</span>
-          <span class="w3">Faults</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF5">
-      <article class="cloud-card">
-        <header><span class="tag">LF5</span></header>
-        <p class="cloud">
-          <span class="w3">Control System</span>
-          <span class="w2">Batch Record</span>
-          <span class="w1">Shift Log</span>
-          <span class="w1">Trends</span>
-          <span class="w1">Handover</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF6">
-      <article class="cloud-card">
-        <header><span class="tag">LF6</span></header>
-        <p class="cloud">
-          <span class="w1">Evaporation</span>
-          <span class="w2">Dryer</span>
-          <span class="w2">Heat Exchanger</span>
-          <span class="w3">Crystals</span>
-          <span class="w2">Energy</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF7">
-      <article class="cloud-card">
-        <header><span class="tag">LF7</span></header>
-        <p class="cloud">
-          <span class="w3">Alcohols</span>
-          <span class="w1">Hazards</span>
-          <span class="w1">Tank Farm</span>
-          <span class="w1">GHS Labels</span>
-          <span class="w1">Solvents</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF8">
-      <article class="cloud-card">
-        <header><span class="tag">LF8</span></header>
-        <p class="cloud">
-          <span class="w3">Sampling</span>
-          <span class="w1">Titration</span>
-          <span class="w1">Spectrum</span>
-          <span class="w2">Test Report</span>
-          <span class="w2">Chromatography</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF9">
-      <article class="cloud-card">
-        <header><span class="tag">LF9</span></header>
-        <p class="cloud">
-          <span class="w1">Centrifuge</span>
-          <span class="w2">Sieve</span>
-          <span class="w1">Filter Press</span>
-          <span class="w2">Settling</span>
-          <span class="w3">Parameters</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF10">
-      <article class="cloud-card">
-        <header><span class="tag">LF10</span></header>
-        <p class="cloud">
-          <span class="w2">Condenser</span>
-          <span class="w1">Boiling Point</span>
-          <span class="w3">Reflux</span>
-          <span class="w2">Distillate</span>
-          <span class="w1">Troubleshooting</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF11">
-      <article class="cloud-card">
-        <header><span class="tag">LF11</span></header>
-        <p class="cloud">
-          <span class="w2">Rectification</span>
-          <span class="w1">Trays</span>
-          <span class="w3">Equilibrium</span>
-          <span class="w2">Reflux Ratio</span>
-          <span class="w2">Optimization</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF12">
-      <article class="cloud-card">
-        <header><span class="tag">LF12</span></header>
-        <p class="cloud">
-          <span class="w1">Scale-Up</span>
-          <span class="w3">Raw Materials</span>
-          <span class="w3">Plant Safety</span>
-          <span class="w1">Product Quality</span>
-          <span class="w1">Capacity</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF13">
-      <article class="cloud-card">
-        <header><span class="tag">LF13</span></header>
-        <p class="cloud">
-          <span class="w1">Control Loop</span>
-          <span class="w1">PID</span>
-          <span class="w1">Setpoint</span>
-          <span class="w3">Alarms</span>
-          <span class="w2">Shutdown</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LF14">
-      <article class="cloud-card">
-        <header><span class="tag">LF14</span></header>
-        <p class="cloud">
-          <span class="w1">Run Plant</span>
-          <span class="w3">Radio Calls</span>
-          <span class="w3">Handover</span>
-          <span class="w3">Emergency</span>
-          <span class="w3">Round</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: WLF">
-      <article class="cloud-card">
-        <header><span class="tag">WLF</span></header>
-        <p class="cloud">
-          <span class="w2">Foreign Language</span>
-          <span class="w2">Culture</span>
-          <span class="w1">Partners</span>
-          <span class="w1">Sources</span>
-          <span class="w3">Email</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: LAB">
-      <article class="cloud-card">
-        <header><span class="tag">LAB</span></header>
-        <p class="cloud">
-          <span class="w3">Glassware</span>
-          <span class="w3">Pipetting</span>
-          <span class="w1">Lab Coat</span>
-          <span class="w2">Journal</span>
-          <span class="w3">GHS Symbols</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PHA">
-      <article class="cloud-card">
-        <header><span class="tag">PHA</span></header>
-        <p class="cloud">
-          <span class="w1">GMP</span>
-          <span class="w3">Cleanroom</span>
-          <span class="w2">Tablets</span>
-          <span class="w3">Batch Release</span>
-          <span class="w1">CAPA</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: ENG">
-      <article class="cloud-card">
-        <header><span class="tag">ENG</span></header>
-        <p class="cloud">
-          <span class="w3">Warnings</span>
-          <span class="w2">SOP</span>
-          <span class="w1">Handover</span>
-          <span class="w3">Reports</span>
-          <span class="w1">Phone Calls</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK4">
-      <article class="cloud-card">
-        <header><span class="tag">PK4</span></header>
-        <p class="cloud">
-          <span class="w1">Microbes</span>
-          <span class="w2">Aseptic</span>
-          <span class="w3">Agar</span>
-          <span class="w3">Incubator</span>
-          <span class="w1">Swab</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK5">
-      <article class="cloud-card">
-        <header><span class="tag">PK5</span></header>
-        <p class="cloud">
-          <span class="w1">Excipients</span>
-          <span class="w2">Monograph</span>
-          <span class="w2">Dispensing</span>
-          <span class="w2">Potent</span>
-          <span class="w1">Isolator</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK6">
-      <article class="cloud-card">
-        <header><span class="tag">PK6</span></header>
-        <p class="cloud">
-          <span class="w2">Granulate</span>
-          <span class="w2">Tablet Press</span>
-          <span class="w3">Coating</span>
-          <span class="w1">IPC</span>
-          <span class="w3">Yield</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK7">
-      <article class="cloud-card">
-        <header><span class="tag">PK7</span></header>
-        <p class="cloud">
-          <span class="w1">Parameters</span>
-          <span class="w2">Alarms</span>
-          <span class="w2">eBR</span>
-          <span class="w1">Audit Trail</span>
-          <span class="w3">ALCOA</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK8">
-      <article class="cloud-card">
-        <header><span class="tag">PK8</span></header>
-        <p class="cloud">
-          <span class="w3">GMP</span>
-          <span class="w3">SOP</span>
-          <span class="w3">Deviation</span>
-          <span class="w3">Change Control</span>
-          <span class="w2">Inspection</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK9">
-      <article class="cloud-card">
-        <header><span class="tag">PK9</span></header>
-        <p class="cloud">
-          <span class="w1">Blister</span>
-          <span class="w3">Leaflet</span>
-          <span class="w3">Line Clearance</span>
-          <span class="w3">Serialization</span>
-          <span class="w2">Cold Room</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK10">
-      <article class="cloud-card">
-        <header><span class="tag">PK10</span></header>
-        <p class="cloud">
-          <span class="w2">Tablets</span>
-          <span class="w3">Capsules</span>
-          <span class="w2">Blistering</span>
-          <span class="w3">Hardness</span>
-          <span class="w2">Powders</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK11">
-      <article class="cloud-card">
-        <header><span class="tag">PK11</span></header>
-        <p class="cloud">
-          <span class="w3">Ointment</span>
-          <span class="w3">Syrup</span>
-          <span class="w3">Suspension</span>
-          <span class="w1">Emulsion</span>
-          <span class="w2">Tubes</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK12">
-      <article class="cloud-card">
-        <header><span class="tag">PK12</span></header>
-        <p class="cloud">
-          <span class="w3">Injection</span>
-          <span class="w3">Aseptic Filling</span>
-          <span class="w2">Autoclave</span>
-          <span class="w2">Gowning</span>
-          <span class="w2">Vials</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK13">
-      <article class="cloud-card">
-        <header><span class="tag">PK13</span></header>
-        <p class="cloud">
-          <span class="w1">Assay</span>
-          <span class="w2">Dissolution</span>
-          <span class="w3">Microbial Limits</span>
-          <span class="w1">OOS</span>
-          <span class="w3">Content</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK14">
-      <article class="cloud-card">
-        <header><span class="tag">PK14</span></header>
-        <p class="cloud">
-          <span class="w3">Galenics</span>
-          <span class="w1">Excipients</span>
-          <span class="w1">Release</span>
-          <span class="w3">Scale-Up</span>
-          <span class="w3">Prototype</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK15">
-      <article class="cloud-card">
-        <header><span class="tag">PK15</span></header>
-        <p class="cloud">
-          <span class="w2">Stability</span>
-          <span class="w3">Preservatives</span>
-          <span class="w1">Viscosity</span>
-          <span class="w2">Containers</span>
-          <span class="w1">Shelf Life</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PK16">
-      <article class="cloud-card">
-        <header><span class="tag">PK16</span></header>
-        <p class="cloud">
-          <span class="w1">Isotonic</span>
-          <span class="w2">Particles</span>
-          <span class="w2">Closure</span>
-          <span class="w1">Stopper</span>
-          <span class="w3">Integrity</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PKW">
-      <article class="cloud-card">
-        <header><span class="tag">PKW</span></header>
-        <p class="cloud">
-          <span class="w3">Diagnostics</span>
-          <span class="w1">Biotech</span>
-          <span class="w1">Bioreactor</span>
-          <span class="w3">Patch</span>
-          <span class="w1">Inhaler</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA1">
-      <article class="cloud-card">
-        <header><span class="tag">KA1</span></header>
-        <p class="cloud">
-          <span class="w3">Pharmacy</span>
-          <span class="w3">Team</span>
-          <span class="w3">Opening Hours</span>
-          <span class="w2">Greeting</span>
-          <span class="w3">Services</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA2">
-      <article class="cloud-card">
-        <header><span class="tag">KA2</span></header>
-        <p class="cloud">
-          <span class="w1">Teamwork</span>
-          <span class="w3">Trainee</span>
-          <span class="w3">Schedule</span>
-          <span class="w3">Email</span>
-          <span class="w2">Information</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA3">
-      <article class="cloud-card">
-        <header><span class="tag">KA3</span></header>
-        <p class="cloud">
-          <span class="w3">Stock</span>
-          <span class="w3">Quotes</span>
-          <span class="w2">Suppliers</span>
-          <span class="w3">Order</span>
-          <span class="w2">Contract</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA4">
-      <article class="cloud-card">
-        <header><span class="tag">KA4</span></header>
-        <p class="cloud">
-          <span class="w1">Delivery</span>
-          <span class="w2">Invoice</span>
-          <span class="w2">Complaint</span>
-          <span class="w2">Returns</span>
-          <span class="w2">Cold Chain</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA5">
-      <article class="cloud-card">
-        <header><span class="tag">KA5</span></header>
-        <p class="cloud">
-          <span class="w1">Storage</span>
-          <span class="w1">Expiry</span>
-          <span class="w1">FEFO</span>
-          <span class="w1">Stock-Taking</span>
-          <span class="w1">Poison Cabinet</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA6">
-      <article class="cloud-card">
-        <header><span class="tag">KA6</span></header>
-        <p class="cloud">
-          <span class="w1">Range</span>
-          <span class="w2">Shelf</span>
-          <span class="w2">Display</span>
-          <span class="w3">Campaign</span>
-          <span class="w3">Price Label</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA7">
-      <article class="cloud-card">
-        <header><span class="tag">KA7</span></header>
-        <p class="cloud">
-          <span class="w2">OTC</span>
-          <span class="w1">Cosmetics</span>
-          <span class="w2">Supplements</span>
-          <span class="w1">Advice</span>
-          <span class="w3">Services</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA8">
-      <article class="cloud-card">
-        <header><span class="tag">KA8</span></header>
-        <p class="cloud">
-          <span class="w1">Invoice</span>
-          <span class="w1">Payment</span>
-          <span class="w3">Discount</span>
-          <span class="w1">Reminder</span>
-          <span class="w2">Cash</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA9">
-      <article class="cloud-card">
-        <header><span class="tag">KA9</span></header>
-        <p class="cloud">
-          <span class="w3">Prescription</span>
-          <span class="w2">E-Prescription</span>
-          <span class="w2">Insurance</span>
-          <span class="w1">Co-Payment</span>
-          <span class="w1">Billing</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA10">
-      <article class="cloud-card">
-        <header><span class="tag">KA10</span></header>
-        <p class="cloud">
-          <span class="w1">Terminology</span>
-          <span class="w3">Pricing</span>
-          <span class="w2">Compounding</span>
-          <span class="w2">Certificate</span>
-          <span class="w3">Batch</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA11">
-      <article class="cloud-card">
-        <header><span class="tag">KA11</span></header>
-        <p class="cloud">
-          <span class="w2">Complaint</span>
-          <span class="w1">Angry Customer</span>
-          <span class="w2">Privacy</span>
-          <span class="w1">Apology</span>
-          <span class="w1">English Talk</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA12">
-      <article class="cloud-card">
-        <header><span class="tag">KA12</span></header>
-        <p class="cloud">
-          <span class="w1">Marketing</span>
-          <span class="w3">Survey</span>
-          <span class="w3">Campaign</span>
-          <span class="w3">Flyer</span>
-          <span class="w1">Evaluation</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: KA13">
-      <article class="cloud-card">
-        <header><span class="tag">KA13</span></header>
-        <p class="cloud">
-          <span class="w2">Key Figures</span>
-          <span class="w1">Margin</span>
-          <span class="w3">Process</span>
-          <span class="w2">Audit</span>
-          <span class="w3">Quality</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT1">
-      <article class="cloud-card">
-        <header><span class="tag">PT1</span></header>
-        <p class="cloud">
-          <span class="w2">Healthcare</span>
-          <span class="w2">Pharmacy Law</span>
-          <span class="w1">Ethics</span>
-          <span class="w2">Rx</span>
-          <span class="w3">OTC</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT2">
-      <article class="cloud-card">
-        <header><span class="tag">PT2</span></header>
-        <p class="cloud">
-          <span class="w3">Dosage Forms</span>
-          <span class="w2">Compounding</span>
-          <span class="w2">Weighing</span>
-          <span class="w1">Label</span>
-          <span class="w2">Excipients</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT3">
-      <article class="cloud-card">
-        <header><span class="tag">PT3</span></header>
-        <p class="cloud">
-          <span class="w1">pH</span>
-          <span class="w3">Acids</span>
-          <span class="w1">Titration</span>
-          <span class="w1">Identity</span>
-          <span class="w1">Purity</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT4">
-      <article class="cloud-card">
-        <header><span class="tag">PT4</span></header>
-        <p class="cloud">
-          <span class="w2">Herbal Tea</span>
-          <span class="w3">Chamomile</span>
-          <span class="w2">Extract</span>
-          <span class="w3">Constituents</span>
-          <span class="w1">Drug ID</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT5">
-      <article class="cloud-card">
-        <header><span class="tag">PT5</span></header>
-        <p class="cloud">
-          <span class="w1">Dose</span>
-          <span class="w1">Dilution</span>
-          <span class="w3">Units</span>
-          <span class="w1">Percent</span>
-          <span class="w3">Ratio</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT6">
-      <article class="cloud-card">
-        <header><span class="tag">PT6</span></header>
-        <p class="cloud">
-          <span class="w1">Hazard Symbols</span>
-          <span class="w1">Storage</span>
-          <span class="w1">Disposal</span>
-          <span class="w1">Safety Sheet</span>
-          <span class="w1">GHS</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT7">
-      <article class="cloud-card">
-        <header><span class="tag">PT7</span></header>
-        <p class="cloud">
-          <span class="w1">Leaflet</span>
-          <span class="w3">Side Effects</span>
-          <span class="w3">Dispensing</span>
-          <span class="w1">Interactions</span>
-          <span class="w2">Advice</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT8">
-      <article class="cloud-card">
-        <header><span class="tag">PT8</span></header>
-        <p class="cloud">
-          <span class="w1">Thermometer</span>
-          <span class="w3">Blood Pressure</span>
-          <span class="w2">Bandage</span>
-          <span class="w3">Instructions</span>
-          <span class="w3">Fitting</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT9">
-      <article class="cloud-card">
-        <header><span class="tag">PT9</span></header>
-        <p class="cloud">
-          <span class="w2">Nutrients</span>
-          <span class="w1">Diet</span>
-          <span class="w2">Gluten-Free</span>
-          <span class="w2">Vitamins</span>
-          <span class="w2">Supplements</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT10">
-      <article class="cloud-card">
-        <header><span class="tag">PT10</span></header>
-        <p class="cloud">
-          <span class="w3">Skin Care</span>
-          <span class="w2">Shampoo</span>
-          <span class="w1">INCI</span>
-          <span class="w1">Sunscreen</span>
-          <span class="w1">SPF</span>
-        </p>
-      </article>
-      </a>
-      <a class="cloud-wrap" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" aria-label="Zum Themenpool: PT11">
-      <article class="cloud-card">
-        <header><span class="tag">PT11</span></header>
-        <p class="cloud">
-          <span class="w3">Pharmacy Day</span>
-          <span class="w2">Ordering</span>
-          <span class="w1">Quality</span>
-          <span class="w2">Software</span>
-          <span class="w2">Scanner</span>
-        </p>
-      </article>
-      </a>
+  <!-- TOPIC GROUPS: one row of chips; a click shows the word cloud of that group (script KOMPAKT). Without script all groups are listed. -->
+  <section class="clouds" aria-labelledby="lfH">
+    <div class="k-hd" lang="de"><h2 id="lfH">Themengruppen</h2><p>Wähle eine Gruppe und sieh ihre wichtigsten Begriffe.</p></div>
+    <div class="lf-chips" id="lfChips" lang="de" role="group" aria-label="Themengruppe wählen" hidden></div>
+    <div class="lf-ps" id="lfPs">
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF1" aria-label="Zum Themenpool: LF1"><span class="lf-h"><span class="tag">LF1</span><b>Combining Substances And Making Them React</b><small lang="de">Stoffe vereinigen und zur Reaktion bringen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Mixture</span> <span class="w2">Solvent</span> <span class="w1">Catalyst</span> <span class="w3">Reactor</span> <span class="w2">Safety Sheet</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF2" aria-label="Zum Themenpool: LF2"><span class="lf-h"><span class="tag">LF2</span><b>Separating And Purifying Substance Systems</b><small lang="de">Stoffsysteme trennen und reinigen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Filtration</span> <span class="w3">Extraction</span> <span class="w1">Purity</span> <span class="w2">Yield</span> <span class="w3">Waste</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF3" aria-label="Zum Themenpool: LF3"><span class="lf-h"><span class="tag">LF3</span><b>Recording Substance Quantities And States In The Plant</b><small lang="de">Stoffgrößen und Stoffzustände in der Produktionsanlage erfassen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Pressure</span> <span class="w3">Flow</span> <span class="w1">Level</span> <span class="w1">Gauges</span> <span class="w2">Calibration</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF4" aria-label="Zum Themenpool: LF4"><span class="lf-h"><span class="tag">LF4</span><b>Operating And Maintaining Equipment In The Plant</b><small lang="de">In der Produktionsanlage Arbeitsmittel bedienen und in Stand halten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Pump</span> <span class="w2">Valve</span> <span class="w2">Lock-out</span> <span class="w2">Rounds</span> <span class="w3">Faults</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF5" aria-label="Zum Themenpool: LF5"><span class="lf-h"><span class="tag">LF5</span><b>Monitoring And Documenting Processes</b><small lang="de">Prozesse kontrollieren und dokumentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Control System</span> <span class="w2">Batch Record</span> <span class="w1">Shift Log</span> <span class="w1">Trends</span> <span class="w1">Handover</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF6" aria-label="Zum Themenpool: LF6"><span class="lf-h"><span class="tag">LF6</span><b>Separating Substance Systems Thermally</b><small lang="de">Stoffsysteme thermisch trennen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Evaporation</span> <span class="w2">Dryer</span> <span class="w2">Heat Exchanger</span> <span class="w3">Crystals</span> <span class="w2">Energy</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF7" aria-label="Zum Themenpool: LF7"><span class="lf-h"><span class="tag">LF7</span><b>Handling Organic Basic Chemicals</b><small lang="de">Organische Grundchemikalien handhaben</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Alcohols</span> <span class="w1">Hazards</span> <span class="w1">Tank Farm</span> <span class="w1">GHS Labels</span> <span class="w1">Solvents</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF8" aria-label="Zum Themenpool: LF8"><span class="lf-h"><span class="tag">LF8</span><b>Performing Content Checks And Quality Tests</b><small lang="de">Gehaltskontrollen und Qualitätsprüfungen durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Sampling</span> <span class="w1">Titration</span> <span class="w1">Spectrum</span> <span class="w2">Test Report</span> <span class="w2">Chromatography</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF9" aria-label="Zum Themenpool: LF9"><span class="lf-h"><span class="tag">LF9</span><b>Separating Mixtures Mechanically</b><small lang="de">Stoffgemische mechanisch trennen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Centrifuge</span> <span class="w2">Sieve</span> <span class="w1">Filter Press</span> <span class="w2">Settling</span> <span class="w3">Parameters</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF10" aria-label="Zum Themenpool: LF10"><span class="lf-h"><span class="tag">LF10</span><b>Separating Substance Systems By Distillation</b><small lang="de">Stoffsysteme durch Destillation trennen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Condenser</span> <span class="w1">Boiling Point</span> <span class="w3">Reflux</span> <span class="w2">Distillate</span> <span class="w1">Troubleshooting</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF11" aria-label="Zum Themenpool: LF11"><span class="lf-h"><span class="tag">LF11</span><b>Separating Substance Systems By Rectification</b><small lang="de">Stoffsysteme durch Rektifikation trennen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Rectification</span> <span class="w1">Trays</span> <span class="w3">Equilibrium</span> <span class="w2">Reflux Ratio</span> <span class="w2">Optimization</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF12" aria-label="Zum Themenpool: LF12"><span class="lf-h"><span class="tag">LF12</span><b>Producing Products On An Industrial Scale</b><small lang="de">Produkte großtechnisch herstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Scale-Up</span> <span class="w3">Raw Materials</span> <span class="w3">Plant Safety</span> <span class="w1">Product Quality</span> <span class="w1">Capacity</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF13" aria-label="Zum Themenpool: LF13"><span class="lf-h"><span class="tag">LF13</span><b>Influencing Processes</b><small lang="de">Prozesse beeinflussen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Control Loop</span> <span class="w1">PID</span> <span class="w1">Setpoint</span> <span class="w3">Alarms</span> <span class="w2">Shutdown</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LF14" aria-label="Zum Themenpool: LF14"><span class="lf-h"><span class="tag">LF14</span><b>Running And Monitoring Production Processes</b><small lang="de">Produktionsprozesse fahren und überwachen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Run Plant</span> <span class="w3">Radio Calls</span> <span class="w3">Handover</span> <span class="w3">Emergency</span> <span class="w3">Round</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="WLF" aria-label="Zum Themenpool: WLF"><span class="lf-h"><span class="tag">WLF</span><b>Elective: Developing International Competence</b><small lang="de">Wahlpflicht: Internationale Kompetenz entwickeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Foreign Language</span> <span class="w2">Culture</span> <span class="w1">Partners</span> <span class="w1">Sources</span> <span class="w3">Email</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="LAB" aria-label="Zum Themenpool: LAB"><span class="lf-h"><span class="tag">LAB</span><b>Supplement: Laboratory Work</b><small lang="de">Ergänzung: Laborarbeit</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Glassware</span> <span class="w3">Pipetting</span> <span class="w1">Lab Coat</span> <span class="w2">Journal</span> <span class="w3">GHS Symbols</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PHA" aria-label="Zum Themenpool: PHA"><span class="lf-h"><span class="tag">PHA</span><b>Supplement: Pharmaceutical Production</b><small lang="de">Ergänzung: Pharmazeutische Produktion</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">GMP</span> <span class="w3">Cleanroom</span> <span class="w2">Tablets</span> <span class="w3">Batch Release</span> <span class="w1">CAPA</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="ENG" aria-label="Zum Themenpool: ENG"><span class="lf-h"><span class="tag">ENG</span><b>Workplace English In The Plant And Lab</b><small lang="de">Arbeitsenglisch in Anlage und Labor</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Warnings</span> <span class="w2">SOP</span> <span class="w1">Handover</span> <span class="w3">Reports</span> <span class="w1">Phone Calls</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK4" aria-label="Zum Themenpool: PK4"><span class="lf-h"><span class="tag">PK4</span><b>Applying Microbiological Techniques</b><small lang="de">Mikrobiologische Verfahren anwenden</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Microbes</span> <span class="w2">Aseptic</span> <span class="w3">Agar</span> <span class="w3">Incubator</span> <span class="w1">Swab</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK5" aria-label="Zum Themenpool: PK5"><span class="lf-h"><span class="tag">PK5</span><b>Handling Pharma-Specific Working Substances</b><small lang="de">Pharmaspezifische Arbeitsstoffe handhaben</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Excipients</span> <span class="w2">Monograph</span> <span class="w2">Dispensing</span> <span class="w2">Potent</span> <span class="w1">Isolator</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK6" aria-label="Zum Themenpool: PK6"><span class="lf-h"><span class="tag">PK6</span><b>Manufacturing Medicines</b><small lang="de">Arzneimittel herstellen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Granulate</span> <span class="w2">Tablet Press</span> <span class="w3">Coating</span> <span class="w1">IPC</span> <span class="w3">Yield</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK7" aria-label="Zum Themenpool: PK7"><span class="lf-h"><span class="tag">PK7</span><b>Recording And Influencing Process Data</b><small lang="de">Prozessdaten erfassen und beeinflussen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Parameters</span> <span class="w2">Alarms</span> <span class="w2">eBR</span> <span class="w1">Audit Trail</span> <span class="w3">ALCOA</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK8" aria-label="Zum Themenpool: PK8"><span class="lf-h"><span class="tag">PK8</span><b>Applying Quality Assurance Measures</b><small lang="de">Qualitätssichernde Maßnahmen anwenden</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">GMP</span> <span class="w3">SOP</span> <span class="w3">Deviation</span> <span class="w3">Change Control</span> <span class="w2">Inspection</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK9" aria-label="Zum Themenpool: PK9"><span class="lf-h"><span class="tag">PK9</span><b>Packaging And Storing Medicines</b><small lang="de">Arzneimittel verpacken und lagern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Blister</span> <span class="w3">Leaflet</span> <span class="w3">Line Clearance</span> <span class="w3">Serialization</span> <span class="w2">Cold Room</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK10" aria-label="Zum Themenpool: PK10"><span class="lf-h"><span class="tag">PK10</span><b>Making And Packaging Solid Dosage Forms</b><small lang="de">Feste Arzneiformen herstellen und verpacken</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Tablets</span> <span class="w3">Capsules</span> <span class="w2">Blistering</span> <span class="w3">Hardness</span> <span class="w2">Powders</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK11" aria-label="Zum Themenpool: PK11"><span class="lf-h"><span class="tag">PK11</span><b>Making And Packaging Semi-Solid And Liquid Dosage Forms</b><small lang="de">Halbfeste und flüssige Arzneiformen herstellen und verpacken</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Ointment</span> <span class="w3">Syrup</span> <span class="w3">Suspension</span> <span class="w1">Emulsion</span> <span class="w2">Tubes</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK12" aria-label="Zum Themenpool: PK12"><span class="lf-h"><span class="tag">PK12</span><b>Making And Packaging Sterile Dosage Forms</b><small lang="de">Sterile Arzneiformen herstellen und verpacken</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Injection</span> <span class="w3">Aseptic Filling</span> <span class="w2">Autoclave</span> <span class="w2">Gowning</span> <span class="w2">Vials</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK13" aria-label="Zum Themenpool: PK13"><span class="lf-h"><span class="tag">PK13</span><b>Performing Content Checks And Quality Tests On Medicines</b><small lang="de">Gehaltskontrollen und Qualitätsprüfungen an Arzneimitteln durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Assay</span> <span class="w2">Dissolution</span> <span class="w3">Microbial Limits</span> <span class="w1">OOS</span> <span class="w3">Content</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK14" aria-label="Zum Themenpool: PK14"><span class="lf-h"><span class="tag">PK14</span><b>Developing Galenics For Solid Dosage Forms</b><small lang="de">Galenik fester Arzneiformen entwickeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Galenics</span> <span class="w1">Excipients</span> <span class="w1">Release</span> <span class="w3">Scale-Up</span> <span class="w3">Prototype</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK15" aria-label="Zum Themenpool: PK15"><span class="lf-h"><span class="tag">PK15</span><b>Developing Galenics For Semi-Solid And Liquid Dosage Forms</b><small lang="de">Galenik halbfester und flüssiger Arzneiformen entwickeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Stability</span> <span class="w3">Preservatives</span> <span class="w1">Viscosity</span> <span class="w2">Containers</span> <span class="w1">Shelf Life</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PK16" aria-label="Zum Themenpool: PK16"><span class="lf-h"><span class="tag">PK16</span><b>Developing Galenics For Sterile Dosage Forms</b><small lang="de">Galenik steriler Arzneiformen entwickeln</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Isotonic</span> <span class="w2">Particles</span> <span class="w2">Closure</span> <span class="w1">Stopper</span> <span class="w3">Integrity</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PKW" aria-label="Zum Themenpool: PKW"><span class="lf-h"><span class="tag">PKW</span><b>Pharmakant Electives</b><small lang="de">Pharmakant: Wahlpflichtbereich</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Diagnostics</span> <span class="w1">Biotech</span> <span class="w1">Bioreactor</span> <span class="w3">Patch</span> <span class="w1">Inhaler</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA1" aria-label="Zum Themenpool: KA1"><span class="lf-h"><span class="tag">KA1</span><b>Presenting Your Own Pharmacy</b><small lang="de">Die eigene Apotheke präsentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Pharmacy</span> <span class="w3">Team</span> <span class="w3">Opening Hours</span> <span class="w2">Greeting</span> <span class="w3">Services</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA2" aria-label="Zum Themenpool: KA2"><span class="lf-h"><span class="tag">KA2</span><b>Shaping Your Role In The Business</b><small lang="de">Die eigene Rolle im Betrieb mitgestalten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Teamwork</span> <span class="w3">Trainee</span> <span class="w3">Schedule</span> <span class="w3">Email</span> <span class="w2">Information</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA3" aria-label="Zum Themenpool: KA3"><span class="lf-h"><span class="tag">KA3</span><b>Procuring Goods</b><small lang="de">Waren beschaffen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Stock</span> <span class="w3">Quotes</span> <span class="w2">Suppliers</span> <span class="w3">Order</span> <span class="w2">Contract</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA4" aria-label="Zum Themenpool: KA4"><span class="lf-h"><span class="tag">KA4</span><b>Processing Incoming Goods</b><small lang="de">Wareneingang bearbeiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Delivery</span> <span class="w2">Invoice</span> <span class="w2">Complaint</span> <span class="w2">Returns</span> <span class="w2">Cold Chain</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA5" aria-label="Zum Themenpool: KA5"><span class="lf-h"><span class="tag">KA5</span><b>Storing Goods</b><small lang="de">Waren lagern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Storage</span> <span class="w1">Expiry</span> <span class="w1">FEFO</span> <span class="w1">Stock-Taking</span> <span class="w1">Poison Cabinet</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA6" aria-label="Zum Themenpool: KA6"><span class="lf-h"><span class="tag">KA6</span><b>Designing The Range And Presenting Goods</b><small lang="de">Sortiment gestalten und Waren präsentieren</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Range</span> <span class="w2">Shelf</span> <span class="w2">Display</span> <span class="w3">Campaign</span> <span class="w3">Price Label</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA7" aria-label="Zum Themenpool: KA7"><span class="lf-h"><span class="tag">KA7</span><b>Advising On Pharmacy Goods And Offering Services</b><small lang="de">Apothekenübliche Waren beraten und Dienstleistungen anbieten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">OTC</span> <span class="w1">Cosmetics</span> <span class="w2">Supplements</span> <span class="w1">Advice</span> <span class="w3">Services</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA8" aria-label="Zum Themenpool: KA8"><span class="lf-h"><span class="tag">KA8</span><b>Securing Liquidity</b><small lang="de">Liquidität sichern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Invoice</span> <span class="w1">Payment</span> <span class="w3">Discount</span> <span class="w1">Reminder</span> <span class="w2">Cash</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA9" aria-label="Zum Themenpool: KA9"><span class="lf-h"><span class="tag">KA9</span><b>Handling Prescriptions From Healthcare Professionals</b><small lang="de">Verordnungen von Angehörigen der Heilberufe bearbeiten</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Prescription</span> <span class="w2">E-Prescription</span> <span class="w2">Insurance</span> <span class="w1">Co-Payment</span> <span class="w1">Billing</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA10" aria-label="Zum Themenpool: KA10"><span class="lf-h"><span class="tag">KA10</span><b>Contributing To Making And Testing Medicines</b><small lang="de">An der Herstellung und Prüfung von Arzneimitteln mitwirken</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Terminology</span> <span class="w3">Pricing</span> <span class="w2">Compounding</span> <span class="w2">Certificate</span> <span class="w3">Batch</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA11" aria-label="Zum Themenpool: KA11"><span class="lf-h"><span class="tag">KA11</span><b>Managing Difficult And Complex Conversations</b><small lang="de">Schwierige und komplexe Gespräche führen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Complaint</span> <span class="w1">Angry Customer</span> <span class="w2">Privacy</span> <span class="w1">Apology</span> <span class="w1">English Talk</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA12" aria-label="Zum Themenpool: KA12"><span class="lf-h"><span class="tag">KA12</span><b>Running A Marketing Project</b><small lang="de">Ein Marketingprojekt durchführen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Marketing</span> <span class="w3">Survey</span> <span class="w3">Campaign</span> <span class="w3">Flyer</span> <span class="w1">Evaluation</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="KA13" aria-label="Zum Themenpool: KA13"><span class="lf-h"><span class="tag">KA13</span><b>Recording And Controlling Business Processes</b><small lang="de">Betriebliche Prozesse erfassen und steuern</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Key Figures</span> <span class="w1">Margin</span> <span class="w3">Process</span> <span class="w2">Audit</span> <span class="w3">Quality</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT1" aria-label="Zum Themenpool: PT1"><span class="lf-h"><span class="tag">PT1</span><b>Healthcare System And Pharmacy Law</b><small lang="de">Gesundheitswesen und Apothekenrecht</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Healthcare</span> <span class="w2">Pharmacy Law</span> <span class="w1">Ethics</span> <span class="w2">Rx</span> <span class="w3">OTC</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT2" aria-label="Zum Themenpool: PT2"><span class="lf-h"><span class="tag">PT2</span><b>Galenics And Compounding</b><small lang="de">Galenik und Rezeptur</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Dosage Forms</span> <span class="w2">Compounding</span> <span class="w2">Weighing</span> <span class="w1">Label</span> <span class="w2">Excipients</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT3" aria-label="Zum Themenpool: PT3"><span class="lf-h"><span class="tag">PT3</span><b>General And Pharmaceutical Chemistry</b><small lang="de">Allgemeine und pharmazeutische Chemie</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">pH</span> <span class="w3">Acids</span> <span class="w1">Titration</span> <span class="w1">Identity</span> <span class="w1">Purity</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT4" aria-label="Zum Themenpool: PT4"><span class="lf-h"><span class="tag">PT4</span><b>Botany, Herbal Drugs And Phytopharmaceuticals</b><small lang="de">Botanik, Drogenkunde und Phytopharmaka</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Herbal Tea</span> <span class="w3">Chamomile</span> <span class="w2">Extract</span> <span class="w3">Constituents</span> <span class="w1">Drug ID</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT5" aria-label="Zum Themenpool: PT5"><span class="lf-h"><span class="tag">PT5</span><b>Pharmaceutical Mathematics</b><small lang="de">Pharmazeutische Rechnen</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Dose</span> <span class="w1">Dilution</span> <span class="w3">Units</span> <span class="w1">Percent</span> <span class="w3">Ratio</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT6" aria-label="Zum Themenpool: PT6"><span class="lf-h"><span class="tag">PT6</span><b>Hazardous Substances And Environmental Protection</b><small lang="de">Gefahrstoffe und Umweltschutz</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Hazard Symbols</span> <span class="w1">Storage</span> <span class="w1">Disposal</span> <span class="w1">Safety Sheet</span> <span class="w1">GHS</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT7" aria-label="Zum Themenpool: PT7"><span class="lf-h"><span class="tag">PT7</span><b>Medicines Knowledge, Counselling And Dispensing</b><small lang="de">Arzneimittelkunde, Beratung und Abgabe</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Leaflet</span> <span class="w3">Side Effects</span> <span class="w3">Dispensing</span> <span class="w1">Interactions</span> <span class="w2">Advice</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT8" aria-label="Zum Themenpool: PT8"><span class="lf-h"><span class="tag">PT8</span><b>Medical Devices</b><small lang="de">Medizinprodukte</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w1">Thermometer</span> <span class="w3">Blood Pressure</span> <span class="w2">Bandage</span> <span class="w3">Instructions</span> <span class="w3">Fitting</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT9" aria-label="Zum Themenpool: PT9"><span class="lf-h"><span class="tag">PT9</span><b>Nutrition And Diet</b><small lang="de">Ernährung und Diätetik</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w2">Nutrients</span> <span class="w1">Diet</span> <span class="w2">Gluten-Free</span> <span class="w2">Vitamins</span> <span class="w2">Supplements</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT10" aria-label="Zum Themenpool: PT10"><span class="lf-h"><span class="tag">PT10</span><b>Body Care</b><small lang="de">Körperpflege</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Skin Care</span> <span class="w2">Shampoo</span> <span class="w1">INCI</span> <span class="w1">Sunscreen</span> <span class="w1">SPF</span></span></a>
+      <a class="lf-p" href="https://englischtraineronline.github.io/chemical/gateway/#f0-pool" target="_top" data-tag="PT11" aria-label="Zum Themenpool: PT11"><span class="lf-h"><span class="tag">PT11</span><b>Pharmacy Practice And Quality Management</b><small lang="de">Apothekenpraxis und Qualitätsmanagement</small><i lang="de">Zum Themenpool →</i></span><span class="cloud"><span class="w3">Pharmacy Day</span> <span class="w2">Ordering</span> <span class="w1">Quality</span> <span class="w2">Software</span> <span class="w2">Scanner</span></span></a>
     </div>
   </section>
   <footer lang="de">
-    <p><b>Hinweis:</b> Das Chemical, Pharmaceutical and Laboratory English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p>
+    <p class="k-eto"><a href="https://www.englischtraineronline.com" target="_blank" rel="noopener"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>www.englischtraineronline.com</a><a href="https://my.visualcv.com/englischtraineronline/" target="_blank" rel="noopener" aria-label="Lebenslauf" title="Lebenslauf"><svg viewBox="2.5 2.5 19 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><circle cx="12" cy="12.5" r="1.8"/><path d="M8.8 18c.4-1.6 1.7-2.4 3.2-2.4s2.8.8 3.2 2.4"/></svg>Lebenslauf</a><a href="https://www.linkedin.com/in/englischtraineronline/" target="_blank" rel="noopener" aria-label="LinkedIn-Profil" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></p>
+    <details class="k-hw"><summary><b>Hinweis:</b> Das Chemical, Pharmaceutical and Laboratory English Learning Gateway und der Themenpool werden laufend erweitert und aktualisiert. Lizenz: CC BY-NC 4.0. <u>Mehr lesen</u></summary><p>Inhalte, Links und Struktur können sich daher jederzeit ändern. Alle Lerninhalte stehen unter der Creative-Commons-Lizenz <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">CC BY-NC 4.0</a> (Namensnennung, nicht kommerziell): Du darfst sie frei nutzen, kopieren, verändern, weiterentwickeln und in anderen Formaten weitergeben, solange das nicht kommerziell geschieht. Bitte nenne die Quelle (Englischtrainer Online, www.englischtraineronline.com) und kennzeichne Änderungen. Sharing is caring! 🤝</p></details>
   </footer>
 </main>
 <script>
@@ -1061,4 +513,16 @@ l[(i+(down?1:l.length-1))%l.length].focus();
 });
 </script>
 <script src="lesson-timer.js"></script>
+<script>/* KOMPAKT (1 Jan 2027): Gateways switcher next to the name, chips for the topic groups. Made by tools/kompakt_covers.py. */
+(function(){
+"use strict";
+var D=document;
+try{ var sw=D.querySelector(".bar .gwsw"), b=D.querySelector("nav.gnav .brand"); if(sw&&b){ var u=D.createElement("span"); u.className="kU"; u.id="kU"; u.lang="de"; b.parentNode.insertBefore(u,b.nextSibling); u.appendChild(sw); sw.classList.remove("gwsw--right"); var su=sw.querySelector("summary"); if(su) su.title="Gateway wechseln"; } }catch(e){}
+try{ var ps=[].slice.call(D.querySelectorAll("#lfPs .lf-p")), c=D.getElementById("lfChips"), bs=[];
+  var show=function(i){ ps.forEach(function(p,j){ p.hidden=j!==i; }); bs.forEach(function(x,j){ x.setAttribute("aria-pressed",j===i?"true":"false"); }); };
+  ps.forEach(function(p,i){ var x=D.createElement("button"); x.type="button"; x.textContent=p.dataset.tag; var t=p.querySelector(".lf-h b"); if(t) x.title=t.textContent; x.addEventListener("click",function(){ show(i); }); c.appendChild(x); bs.push(x); });
+  if(ps.length){ c.hidden=false; show(0); }
+}catch(e){}
+})();
+</script>
 </body></html>
