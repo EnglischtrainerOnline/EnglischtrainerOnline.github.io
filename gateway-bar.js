@@ -102,3 +102,40 @@ window.addEventListener("resize",place); window.addEventListener("hashchange",fu
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
 window.GWColor={get:function(){ return cur; },set:choose,favourites:FAV};
 })();
+
+/* KOMPAKTE SEITENKÖPFE (Wunsch von Kip, 1.1.2027, wie im IT English Gateway, dort gwlook.js Abschnitt 8):
+   Die Einleitung unter dem Titel (p.sub, p.disc) zeigt zwei Zeilen; „Mehr lesen“ öffnet den Rest. Am Text wird nichts gelöscht.
+   Breite Bildschirme mit dem Monitor neben dem Text: sechs Zeilen, weil dort der Monitor die Höhe des Kopfes bestimmt. Handy: der Monitor über dem Titel ist kleiner.
+   Gilt für alle Fach-Gateways, weil jede ihrer Seiten diese eine Datei lädt. Auf den Startseiten gibt es keine solchen Köpfe; dort tut der Teil nichts. */
+(function(){
+"use strict";
+var D=document;
+if(window.GWKopfKurz||!window.ResizeObserver) return; window.GWKopfKurz=1;
+var st=D.createElement("style"); st.dataset.nt="1";
+st.textContent=".gwl-hd .gwl-cl{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;padding-top:0!important;padding-bottom:0!important}.gwl-hd .gwl-cl[data-gp]{margin-top:var(--gwlt)!important;margin-bottom:var(--gwlb)!important}"
++".gwl-more{display:flex;width:max-content;align-items:center;min-height:30px;margin:2px 0 0;padding:0;border:0;border-radius:4px;background:none;box-shadow:none;color:var(--gwa,var(--accent,#00B2CA));font:600 14px/1.4 Outfit,'Segoe UI',system-ui,sans-serif;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.gwl-more[hidden]{display:none}.gwl-more:hover{filter:brightness(1.2)}.gwl-more:focus-visible{outline:2px solid currentColor;outline-offset:3px}"
++".gwl-hd .gwl-xh{display:none!important}"
++"@media(min-width:1001px){.gwl-hd.gwl-has .gwl-cl{-webkit-line-clamp:6;line-clamp:6}}"
++"@media(max-width:720px){.gwl-tv{width:min(64%,250px)!important;margin:12px auto 8px!important}}"
++"@media print{.gwl-hd .gwl-xh{display:revert!important}.gwl-hd .gwl-cl{display:block!important;-webkit-line-clamp:none;line-clamp:none;overflow:visible}.gwl-more{display:none!important}}";
+(D.head||D.documentElement).appendChild(st);
+var RO=new ResizeObserver(function(l){ l.forEach(function(e){ fit(e.target); }); }), n=0;
+function fit(p){ var b=p._gwlB; if(b&&p.classList.contains("gwl-cl")) b.hidden=!(p._gwlX.length||p.scrollHeight>p.clientHeight+2); }
+function clamp(h){ try{
+  var p=h.querySelector("p.sub,p.disc"); if(!p||p._gwlB||p.closest("dialog")) return;
+  var b=D.createElement("button"); b.type="button"; b.className="gwl-more"; b.lang="de"; b.hidden=true; b.textContent="Mehr lesen"; b.setAttribute("aria-expanded","false");
+  if(!p.id) p.id="gwlI"+(++n); b.setAttribute("aria-controls",p.id);
+  var cs=getComputedStyle(p), pt=parseFloat(cs.paddingTop)||0, pb=parseFloat(cs.paddingBottom)||0;
+  if(pt||pb){ p.style.setProperty("--gwlt",((parseFloat(cs.marginTop)||0)+pt)+"px"); p.style.setProperty("--gwlb",((parseFloat(cs.marginBottom)||0)+pb)+"px"); p.setAttribute("data-gp","1"); }
+  /* weitere Einleitungsblöcke hinter dem ersten Absatz (zweiter Absatz, Kasten „Grundlage“, Hinweis zum Abhaken; vor allem auf der Themenpool-Seite) öffnen und schließen mit demselben Knopf */
+  var X=[], s=p.nextElementSibling; for(;s;s=s.nextElementSibling) if(s.matches("p.sub,p.disc,.grundlage,p.hint")) X.push(s);
+  p._gwlX=X; X.forEach(function(x){ x.classList.add("gwl-xh"); });
+  p._gwlB=b; p.classList.add("gwl-cl"); p.parentNode.insertBefore(b,p.nextSibling);
+  b.addEventListener("click",function(){ var open=p.classList.toggle("gwl-cl")===false; X.forEach(function(x){ x.classList.toggle("gwl-xh",!open); }); b.textContent=open?"Weniger":"Mehr lesen"; b.setAttribute("aria-expanded",open?"true":"false"); });
+  RO.observe(p); fit(p);
+}catch(e){} }
+function all(){ var l=D.querySelectorAll(".gwl-hd"); for(var i=0;i<l.length;i++) clamp(l[i]); }
+function go(){ all(); [300,1200,3000].forEach(function(t){ setTimeout(all,t); }); }
+if(D.readyState==="loading") D.addEventListener("DOMContentLoaded",go); else go();
+window.addEventListener("hashchange",function(){ setTimeout(all,60); setTimeout(all,600); });
+})();
