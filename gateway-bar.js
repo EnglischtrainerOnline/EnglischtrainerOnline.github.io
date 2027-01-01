@@ -70,6 +70,8 @@ var st=document.createElement("style"); st.dataset.nt="1"; st.textContent=
 '.gwsw .gwsw-menu a.gwsw-item.gwsw-now{--gn:var(--th-a,'+ACC+')!important}.gwsw .gwsw-now .gwsw-dot{background:var(--th-a,'+ACC+')!important}'+
 /* Sieben Einträge in der Menüleiste (seit 1.1.2027 wie im IT English Gateway: Erstellen, Kursinfos, Lernweg, Sprache, Themenpool, Üben): schmalere Abstände, damit die Leiste neben Name und Reitern Platz hat */
 '@media(min-width:721px){:is(nav.gnav,nav.site) ul>li>a.nl{padding:0 9px!important}:is(nav.gnav,nav.site) .nlwrap a.nl{padding:0 0 0 9px!important}:is(nav.gnav,nav.site) .nl-caret{width:22px!important;padding:0 5px 0 0!important}}'+
+/* In den Gateways steht der Name zweizeilig (wie auf den Startseiten), damit die sieben Einträge daneben in eine Zeile passen */
+'@media(min-width:721px){nav.site .brand{flex:0 1 auto!important;white-space:normal!important;line-height:1.15!important}nav.site .brand span{display:block}}'+
 '@media(min-width:721px) and (max-width:899px){:is(nav.gnav,nav.site) ul>li>a.nl{padding:0 7px!important;font-size:14px!important}:is(nav.gnav,nav.site) .nlwrap a.nl{padding:0 0 0 7px!important;font-size:14px!important}}'+
 '@media(max-width:380px){.gwcG{grid-template-columns:repeat(2,minmax(0,1fr))}}@media print{.gwcP,.gwcTab{display:none!important}}';
 document.head.appendChild(st);
